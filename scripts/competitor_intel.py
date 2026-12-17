@@ -11,13 +11,16 @@ import hashlib
 import json
 import os
 import sqlite3
+import sys
 import time
 from pathlib import Path
 from typing import Any
 
-from scripts.skill_router import route_task
-
 REPO_ROOT = Path(os.environ.get("SHYAM_DECODE_ROOT", Path(__file__).resolve().parent.parent))
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from scripts.skill_router import route_task
 DEFAULT_RESEARCH_DB = REPO_ROOT / "research" / "competitor_intel.sqlite"
 
 
