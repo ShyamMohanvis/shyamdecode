@@ -14,7 +14,7 @@
     },
     "after-effects": {
       "name": "after-effects",
-      "computedHash": "2e57c2bd8a0791709c807d2ed9664c0efb547dbb240811222da9cd494a1e5471",
+      "computedHash": "548a61bec29acddb40f61d528495285fb6ec018aceb1709addfcfd3870fa3c5d",
       "description": "This skill should be used when the user asks anything about Adobe After Effects \u2014 to \"write an After Effects expressi..."
     },
     "animated-infographic": {
@@ -239,7 +239,7 @@
     },
     "no-ai-slop": {
       "name": "no-ai-slop",
-      "computedHash": "93593fc510cc31910b9b2dbab1ded6e486b526e10e77e060b56c27bec01177ae",
+      "computedHash": "aa11df11a8aab0f8faf1d2029f492f23af16563f88cddbadfe49defd822514e5",
       "description": "Edit drafts into sharper, more human writing while preserving the writer's personal voice, or detect AI-slop patterns..."
     },
     "page-transition-animation": {
@@ -294,7 +294,7 @@
     },
     "rossark-motion-skill": {
       "name": "rossark-motion-skill",
-      "computedHash": "9e72821556fdf95842b04e6b2d4bdb7792902cb3798f2f219876e437c4568d04",
+      "computedHash": "4b0d00f7b9a2ba7b879afa271aa95c23fe8bf6d99e7a74ecdbee9d502fb0592f",
       "description": "Bring anything drawn to life with calm, believable motion. It covers characters and creatures (gliding pupils, blinks..."
     },
     "rules-check-drift": {

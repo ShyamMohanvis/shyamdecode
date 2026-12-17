@@ -57,7 +57,7 @@ def compute_folder_hash(folder: Path) -> str:
             h.update(rel.encode("utf-8"))
             try:
                 raw = fpath.read_bytes()
-                if fpath.suffix.lower() in {".md", ".py", ".json", ".txt", ".js", ".mjs", ".ts", ".tsx", ".css", ".html", ".yml", ".yaml", ".sh", ".ps1"}:
+                if b"\x00" not in raw:
                     raw = raw.replace(b"\r\n", b"\n")
                 h.update(raw)
             except Exception:
