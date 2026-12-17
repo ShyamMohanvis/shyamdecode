@@ -1,0 +1,162 @@
+{
+  "schema": "sd_animation_library/1.0",
+  "brand_style_lock": "SHYAM_HYBRID_NAVY_KALLAWAY",
+  "sources_inspected": [
+    {"repo": "Tejashmakwana/motionmaxxing", "license": "Apache-2.0", "role": "CDP renderer, lint, look.py gates, audio-cut sync"},
+    {"repo": "Vincentwei1021/video-shotcraft", "license": "Apache-2.0", "role": "Depth parallax & hero product zoom"},
+    {"repo": "GovinduSasanka/opus-motion-library", "license": "MIT", "role": "Primitive motion taxonomy (odometer, wipes, split-screen)"},
+    {"repo": "howseen-ai/claude-motion-design", "license": "MIT", "role": "Pure-code HTML/SVG stroke-dashoffset & kinetic overshoot"},
+    {"repo": "heygen-com/hyperframes", "license": "Apache-2.0", "role": "Shared-element anchor morphing across beats"},
+    {"repo": "iart-ai/motion-skills", "license": "MIT", "role": "Bezier packet flow, liquid gauge, chart bead tracker"},
+    {"repo": "ayghri/i-have-adhd", "license": "MIT", "role": "Single-focal clarity & answer-first hook pacing"},
+    {"repo": "Breakthrough/PySceneDetect", "license": "BSD-3-Clause", "role": "Post-render cut-boundary verification reference"},
+    {"repo": "JohannesBuchner/imagehash", "license": "BSD-2-Clause", "role": "Perceptual dHash cross-episode visual novelty check"},
+    {"repo": "mlfoundations/open_clip", "license": "NOASSERTION", "role": "Rejected for runtime (heavy PyTorch weights); use dHash + semantic check"}
+  ],
+  "techniques": [
+    {
+      "id": "answer-first-kinetic-hook",
+      "name": "Answer-First Kinetic Typography Hook",
+      "source_repo": "ayghri/i-have-adhd + howseen-ai/claude-motion-design",
+      "license": "MIT",
+      "purpose": "Deliver the core claim or visual contrast within 0.0-2.5s without burying the point.",
+      "suitable_contexts": ["hook", "statement", "question", "surprising_result"],
+      "spatial_geometry": "full-bleed-hero-type",
+      "motion_behavior": "Spring-overshoot headline scale + single focal contrast badge.",
+      "implementation_ref": "CSS transform scale/translateY with cubic-bezier(0.34, 1.18, 0.64, 1) or ease_pop_subtle.",
+      "limitations": "Keep <= 2 focal elements; never stack paragraphs."
+    },
+    {
+      "id": "split-screen-before-after",
+      "name": "Split-Screen Before / After Contrast",
+      "source_repo": "GovinduSasanka/opus-motion-library",
+      "license": "MIT",
+      "purpose": "Visually prove difference between broken/manual state and automated/clean state.",
+      "suitable_contexts": ["comparison", "before_after", "problem_solution"],
+      "spatial_geometry": "dual-split-vertical-or-horizontal",
+      "motion_behavior": "Wipe divider or opposing card fracture with synced metric flip.",
+      "implementation_ref": "clip-path inset wipe or mirrored translateX/rotateZ fracture.",
+      "limitations": "Avoid repeating on consecutive beats."
+    },
+    {
+      "id": "shared-anchor-morph",
+      "name": "Shared-Element Anchor Continuity",
+      "source_repo": "heygen-com/hyperframes",
+      "license": "Apache-2.0",
+      "purpose": "Carry a core object (file, token, CLI badge) across scenes so transitions feel continuous.",
+      "suitable_contexts": ["transformation", "workflow", "solution"],
+      "spatial_geometry": "persistent-anchor-track",
+      "motion_behavior": "Interpolate anchor position/scale across beat boundary while surrounding context swaps.",
+      "implementation_ref": "Track element rect via camera or shared transform group.",
+      "limitations": "Use a cut instead if spatial travel exceeds 2.5x viewport."
+    },
+    {
+      "id": "bezier-pipeline-flow",
+      "name": "Connected Bezier Pipeline & Packet Flow",
+      "source_repo": "iart-ai/motion-skills",
+      "license": "MIT",
+      "purpose": "Visualize inputs -> execution -> outputs across connected system nodes.",
+      "suitable_contexts": ["workflow", "automation", "architecture", "cli_execution"],
+      "spatial_geometry": "node-wire-diagram",
+      "motion_behavior": "SVG stroke-dashoffset wire draw + traveling packet bead.",
+      "implementation_ref": "SVG path getPointAtLength(L * progress) with flush terminal port nodes.",
+      "limitations": "Attach wire endpoints flush to node edges; never leave floating gaps."
+    },
+    {
+      "id": "cursor-action-demo",
+      "name": "Genuine Interface Action & Cursor Ripple",
+      "source_repo": "Tejashmakwana/motionmaxxing",
+      "license": "Apache-2.0",
+      "purpose": "Demonstrate real software interaction (typing, clicking, toggling) cleanly on mobile.",
+      "suitable_contexts": ["software_tutorial", "product_demo", "cta"],
+      "spatial_geometry": "focused-ui-frame",
+      "motion_behavior": "Eased cursor travel -> click press scale(0.86) -> expanding ripple ring -> real state change.",
+      "implementation_ref": "Vector cursor SVG + CSS ring scale/opacity + exact frame-locked sound onset.",
+      "limitations": "Never fabricate fake verification states or non-existent UI buttons."
+    },
+    {
+      "id": "odometer-metric-roll",
+      "name": "Tabular Odometer & Speedup Counter",
+      "source_repo": "GovinduSasanka/opus-motion-library",
+      "license": "MIT",
+      "purpose": "Make numerical drops, payload savings, or latency speedups immediately visceral.",
+      "suitable_contexts": ["numerical", "speed_improvement", "benchmark"],
+      "spatial_geometry": "giant-numeral-spotlight",
+      "motion_behavior": "Eased numeric interpolation with font-variant-numeric: tabular-nums + unit badge.",
+      "implementation_ref": "Math.round(start + (end - start) * easeOut(t)) locked to benchmark JSON.",
+      "limitations": "Every number must trace to verified benchmark/source data."
+    },
+    {
+      "id": "progressive-mask-reveal",
+      "name": "Progressive Row / Mask Wipe Reveal",
+      "source_repo": "howseen-ai/claude-motion-design",
+      "license": "MIT",
+      "purpose": "Reveal complex multi-step tables, logs, or processes sequentially without wall-of-text.",
+      "suitable_contexts": ["complex_process", "technical_explanation", "code_output"],
+      "spatial_geometry": "staggered-layer-stack",
+      "motion_behavior": "Clipped width/height reveal per row timed to narration phrases.",
+      "implementation_ref": "overflow:hidden row-wipe or CSS clip-path polygon stagger.",
+      "limitations": "Cap at 3-4 visible rows per beat for mobile readability."
+    },
+    {
+      "id": "chart-bead-tracker",
+      "name": "Camera-Tracked Curve & Milestone Bead",
+      "source_repo": "iart-ai/motion-skills",
+      "license": "MIT",
+      "purpose": "Show growth, retention, or comparison trajectories with milestone callouts.",
+      "suitable_contexts": ["numerical", "comparison", "payoff"],
+      "spatial_geometry": "axes-curve-canvas",
+      "motion_behavior": "SVG curve stroke-dashoffset draw with glowing bead popping milestone pills.",
+      "implementation_ref": "getPointAtLength on primary curve + baseline dashed comparison curve.",
+      "limitations": "Keep axis labels minimal; <= 2 milestone badges."
+    },
+    {
+      "id": "laser-trap-gauge",
+      "name": "Diagnostic Scan & Threshold Toggle",
+      "source_repo": "iart-ai/motion-skills",
+      "license": "MIT",
+      "purpose": "Illustrate edge-case failures, hardware limits, or conditional requirements honestly.",
+      "suitable_contexts": ["problem", "warning", "caveat", "limitation"],
+      "spatial_geometry": "diagnostic-card-plus-gauge",
+      "motion_behavior": "Vertical scan sweep + red-to-emerald toggle flip when prerequisite is satisfied.",
+      "implementation_ref": "Oscillating scan bar + vertical fill rect + status pill swap.",
+      "limitations": "Use only when script explicitly states a limitation or prerequisite."
+    },
+    {
+      "id": "hero-product-zoom",
+      "name": "Focused Hero Zoom & Depth Parallax",
+      "source_repo": "Vincentwei1021/video-shotcraft",
+      "license": "Apache-2.0",
+      "purpose": "Direct viewer attention to a specific detail inside a product or diagram.",
+      "suitable_contexts": ["product_demo", "software_tutorial", "reveal"],
+      "spatial_geometry": "layered-depth-viewport",
+      "motion_behavior": "Subtle scale 1.0 -> 1.08 + background parallax drift.",
+      "implementation_ref": "World/camera transform scale + 0.3x parallax backdrop offset.",
+      "limitations": "Keep zoom smooth and bounded so text stays inside 90px safe margins."
+    },
+    {
+      "id": "smooth-world-pan",
+      "name": "Directional Infinite-Canvas Pan",
+      "source_repo": "Tejashmakwana/motionmaxxing",
+      "license": "Apache-2.0",
+      "purpose": "Connect related beats spatially across a continuous canvas without jarring cuts.",
+      "suitable_contexts": ["workflow", "progression", "transition"],
+      "spatial_geometry": "multi-station-canvas",
+      "motion_behavior": "12-frame easeInOut camera pan with optional +-0.5 deg micro-tilt.",
+      "implementation_ref": "sampleCamera keyframes in world coordinates.",
+      "limitations": "Do not force pans for unrelated topic pivots; use a clean cut instead."
+    },
+    {
+      "id": "perceptual-dhash-novelty",
+      "name": "Cross-Episode dHash Visual Novelty Check",
+      "source_repo": "JohannesBuchner/imagehash",
+      "license": "BSD-2-Clause",
+      "purpose": "Detect repetitive composition skeletons across consecutive episodes before rendering.",
+      "suitable_contexts": ["pre_render_qa", "post_render_qa"],
+      "spatial_geometry": "qa-metric",
+      "motion_behavior": "Compute 64-bit difference hash (dHash) on storyboard/frame thumbnails and flag high similarity.",
+      "implementation_ref": "Pure PIL/NumPy 9x8 grayscale horizontal gradient comparison.",
+      "limitations": "High similarity on intro/outro brand plates is expected; evaluate middle beats."
+    }
+  ]
+}

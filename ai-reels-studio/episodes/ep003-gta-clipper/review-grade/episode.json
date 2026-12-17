@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "brand": "1.0.0",
+  "id": "ep003-gta-clipper-grade",
+  "mode": "silent-proof",
+  "fps": 30,
+  "proof_frames": 300,
+  "screen_language": "en",
+  "script": "script.txt",
+  "approvals": {
+    "script": "pending",
+    "storyboard": "pending"
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "palette": "blue",
+      "component": "illustration",
+      "illustration": "v2-hook",
+      "spoken": "दो घंटे का gameplay record किया। अब best moments ढूँढने के लिए पूरी recording फिर से देखोगे?",
+      "purpose": "Show the clipping workflow",
+      "visual": "Long recording collapses into a question",
+      "support": "Original game-style simulation",
+      "headline": "A long recording",
+      "action": "Long recording collapses into a question",
+      "transition": "Cut on a new step",
+      "audio_cue": "Silent proof",
+      "understanding": "A long recording can hide a few good moments"
+    },
+    {
+      "frame": 60,
+      "palette": "green",
+      "component": "illustration",
+      "illustration": "v2-timeline",
+      "spoken": "इस demo में मैंने simulated gameplay पर एक अलग local detector चलाया। तीन candidates मिले। एक चुना, और उसी moment का vertical MP4 export हुआ।",
+      "purpose": "Show the clipping workflow",
+      "visual": "Three detected moments appear on one timeline",
+      "support": "Original game-style simulation",
+      "headline": "Find three moments",
+      "action": "Three detected moments appear on one timeline",
+      "transition": "Cut on a new step",
+      "audio_cue": "Silent proof",
+      "understanding": "Three audio peaks become candidates"
+    },
+    {
+      "frame": 150,
+      "palette": "violet",
+      "component": "illustration",
+      "illustration": "v2-transition",
+      "spoken": "इस demo में मैंने simulated gameplay पर एक अलग local detector चलाया। तीन candidates मिले। एक चुना, और उसी moment का vertical MP4 export हुआ।",
+      "purpose": "Show the clipping workflow",
+      "visual": "Highlight the actual selection and crop it vertically",
+      "support": "Original game-style simulation",
+      "headline": "Make the cut",
+      "action": "Highlight the actual selection and crop it vertically",
+      "transition": "Cut on a new step",
+      "audio_cue": "Silent proof",
+      "understanding": "Select one moment and crop vertically"
+    },
+    {
+      "frame": 240,
+      "palette": "teal",
+      "component": "illustration",
+      "illustration": "v2-result",
+      "spoken": "इस demo में मैंने simulated gameplay पर एक अलग local detector चलाया। तीन candidates मिले। एक चुना, और उसी moment का vertical MP4 export हुआ।",
+      "purpose": "Show the clipping workflow",
+      "visual": "Hold matched source and actual export side by side",
+      "support": "Original game-style simulation",
+      "headline": "One vertical short",
+      "action": "Hold matched source and actual export side by side",
+      "transition": "Cut on a new step",
+      "audio_cue": "Silent proof",
+      "understanding": "The same moment, ready to review"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 60,
+      "lines": [
+        "Hypothetical recording length",
+        "Original simulated gameplay"
+      ],
+      "accent": 1
+    },
+    {
+      "start": 60,
+      "end": 150,
+      "lines": [
+        "Simulated gameplay · Local detector",
+        "Three audio peaks become candidates"
+      ],
+      "accent": 1
+    },
+    {
+      "start": 150,
+      "end": 240,
+      "lines": [
+        "Simulated gameplay · Local detector",
+        "Select one moment and crop vertically"
+      ],
+      "accent": 1
+    },
+    {
+      "start": 240,
+      "end": 300,
+      "lines": [
+        "Simulated gameplay · Local detector",
+        "The same moment, ready to review"
+      ],
+      "accent": 1
+    }
+  ],
+  "grade_preset": "grade.v1.json"
+}

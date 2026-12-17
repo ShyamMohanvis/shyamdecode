@@ -1,0 +1,787 @@
+{
+  "fps": 30,
+  "events": {
+    "start": 510,
+    "compare": 540,
+    "select": 570,
+    "withdraw_end": 598,
+    "travel": 600,
+    "dock": 642,
+    "repeat": 750,
+    "end": 885,
+    "token": {
+      "id": "reply-01",
+      "text": "AI"
+    },
+    "candidates": [
+      "AI",
+      "models",
+      "it"
+    ],
+    "cycles": [
+      [
+        750,
+        770,
+        "can"
+      ],
+      [
+        772,
+        789,
+        "learn"
+      ],
+      [
+        790,
+        805,
+        "from"
+      ],
+      [
+        806,
+        819,
+        "examples"
+      ]
+    ],
+    "dock_sfx": {
+      "duration_samples": 3360,
+      "frequency_hz": 720,
+      "amplitude": 0.016
+    },
+    "platforms": {
+      "Instagram": [
+        [
+          0,
+          0,
+          1080,
+          220
+        ],
+        [
+          0,
+          1600,
+          1080,
+          1920
+        ],
+        [
+          920,
+          500,
+          1080,
+          1600
+        ]
+      ],
+      "YouTube": [
+        [
+          0,
+          0,
+          1080,
+          210
+        ],
+        [
+          0,
+          1640,
+          1080,
+          1920
+        ],
+        [
+          930,
+          530,
+          1080,
+          1640
+        ]
+      ],
+      "Facebook": [
+        [
+          0,
+          0,
+          1080,
+          200
+        ],
+        [
+          0,
+          1590,
+          1080,
+          1920
+        ],
+        [
+          930,
+          520,
+          1080,
+          1590
+        ]
+      ],
+      "TikTok": [
+        [
+          0,
+          0,
+          1080,
+          250
+        ],
+        [
+          0,
+          1590,
+          1080,
+          1920
+        ],
+        [
+          910,
+          520,
+          1080,
+          1590
+        ]
+      ]
+    },
+    "anchors": [
+      [
+        340,
+        282
+      ],
+      [
+        740,
+        282
+      ],
+      [
+        540,
+        1545
+      ]
+    ],
+    "result_title": 682
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 3.5,
+      "label": "IMPOSSIBLE SPEED",
+      "narration": "Poora jawab ek saath nahin. Reply itni jaldi kaise?",
+      "visual": "question becomes a giant glyph and fires into depth"
+    },
+    {
+      "id": "s02",
+      "start": 3.5,
+      "end": 7.0,
+      "label": "INPUT AS DATA",
+      "narration": "Sawal bhejo. Text tokens mein baant-ta hai.",
+      "visual": "prompt card peels into ordered strips and arcs into a token aperture"
+    },
+    {
+      "id": "s03",
+      "start": 7.0,
+      "end": 10.5,
+      "label": "TOKENS BREAK APART",
+      "narration": "Text toot kar chhote pieces ban sakta hai.",
+      "visual": "one clear sentence fractures into large illustrative token chips"
+    },
+    {
+      "id": "s04",
+      "start": 10.5,
+      "end": 14.0,
+      "label": "ENTER THE MODEL",
+      "narration": "Token kabhi poora word hota hai, kabhi word ka ek hissa.",
+      "visual": "token ribbon flies through a layered computation tunnel"
+    },
+    {
+      "id": "s05",
+      "start": 14.0,
+      "end": 17.5,
+      "label": "PREDICTION SPACE",
+      "narration": "Ye example sirf samajhane ke liye hai.",
+      "visual": "camera exits tunnel into candidate selection space"
+    },
+    {
+      "id": "s06",
+      "start": 17.5,
+      "end": 21.0,
+      "label": "ILLUSTRATIVE CHOICE",
+      "narration": "Model context se agle token ke options estimate karta hai.",
+      "visual": "candidate options orbit a selection field"
+    },
+    {
+      "id": "s07",
+      "start": 21.0,
+      "end": 25.0,
+      "label": "FIRST TOKEN LOCKS",
+      "narration": "Ek token output mein judta hai.",
+      "visual": "selected candidate physically docks into the reply"
+    },
+    {
+      "id": "s08",
+      "start": 25.0,
+      "end": 29.5,
+      "label": "REPEAT THE CYCLE",
+      "narration": "Uske baad wahi process repeat hota hai. Token by token.",
+      "visual": "accelerating token cycles assemble one continuous answer ribbon"
+    },
+    {
+      "id": "s09",
+      "start": 29.5,
+      "end": 33.5,
+      "label": "ANSWER REVEAL",
+      "narration": "Is tarah tumhara reply banta jaata hai.",
+      "visual": "assembled ribbon resolves into a bright answer page"
+    },
+    {
+      "id": "s10",
+      "start": 33.5,
+      "end": 38.0,
+      "label": "CONFIDENT NOT PROOF",
+      "narration": "Lekin fluent answer hamesha sahi nahin hota.",
+      "visual": "confidence mark fractures into a coral warning"
+    },
+    {
+      "id": "s11",
+      "start": 38.0,
+      "end": 43.0,
+      "label": "VERIFY IN REAL LIFE",
+      "narration": "Important facts ko reliable sources se verify karo.",
+      "visual": "source, date and cross-check become oversized evidence actions"
+    },
+    {
+      "id": "s12",
+      "start": 43.0,
+      "end": 48.0,
+      "label": "RECAP AND BRAND",
+      "narration": "Prompt se tokens, prediction se reply, aur verification zaroori. Shyam Decoded.",
+      "visual": "recap objects converge into the premium animated SHYAM.DECODED end card"
+    }
+  ],
+  "caption_cues": [
+    {
+      "start": 0.12,
+      "end": 1.78,
+      "text": "Poora jawab ek saath nahin",
+      "words": 5
+    },
+    {
+      "start": 1.78,
+      "end": 3.44,
+      "text": "Reply itni jaldi kaise?",
+      "words": 4
+    },
+    {
+      "start": 3.62,
+      "end": 4.2,
+      "text": "Sawal bhejo.",
+      "words": 2
+    },
+    {
+      "start": 4.2,
+      "end": 6.352,
+      "text": "Text tokens mein baant-ta hai.",
+      "words": 5
+    },
+    {
+      "start": 7.12,
+      "end": 8.55,
+      "text": "Text toot kar chhote pieces",
+      "words": 5
+    },
+    {
+      "start": 8.55,
+      "end": 9.39,
+      "text": "ban sakta hai.",
+      "words": 3
+    },
+    {
+      "start": 10.62,
+      "end": 12.3,
+      "text": "Token kabhi poora word hota hai",
+      "words": 6
+    },
+    {
+      "start": 12.3,
+      "end": 13.945,
+      "text": "kabhi word ka ek hissa.",
+      "words": 5
+    },
+    {
+      "start": 14.12,
+      "end": 15.55,
+      "text": "Ye example sirf samajhane",
+      "words": 4
+    },
+    {
+      "start": 15.55,
+      "end": 16.529,
+      "text": "ke liye hai.",
+      "words": 3
+    },
+    {
+      "start": 17.62,
+      "end": 19.3,
+      "text": "Model context se agle token",
+      "words": 5
+    },
+    {
+      "start": 19.3,
+      "end": 20.948,
+      "text": "ke options estimate karta hai.",
+      "words": 5
+    },
+    {
+      "start": 21.12,
+      "end": 23.067,
+      "text": "Ek token output mein judta hai.",
+      "words": 6
+    },
+    {
+      "start": 25.12,
+      "end": 27.2,
+      "text": "Uske baad wahi process repeat hota hai.",
+      "words": 7
+    },
+    {
+      "start": 27.2,
+      "end": 28.642,
+      "text": "Token by token.",
+      "words": 3
+    },
+    {
+      "start": 29.62,
+      "end": 31.2,
+      "text": "Is tarah tumhara reply",
+      "words": 4
+    },
+    {
+      "start": 31.2,
+      "end": 31.89,
+      "text": "banta jaata hai.",
+      "words": 3
+    },
+    {
+      "start": 33.62,
+      "end": 35.2,
+      "text": "Lekin fluent answer hamesha",
+      "words": 4
+    },
+    {
+      "start": 35.2,
+      "end": 36.263,
+      "text": "sahi nahin hota.",
+      "words": 3
+    },
+    {
+      "start": 38.12,
+      "end": 40.1,
+      "text": "Important facts ko reliable",
+      "words": 4
+    },
+    {
+      "start": 40.1,
+      "end": 41.226,
+      "text": "sources se verify karo.",
+      "words": 4
+    },
+    {
+      "start": 43.12,
+      "end": 45.6,
+      "text": "Prompt se tokens, prediction se reply,",
+      "words": 6
+    },
+    {
+      "start": 45.6,
+      "end": 47.941,
+      "text": "aur verification zaroori.",
+      "words": 3
+    }
+  ],
+  "boundaries": [
+    {
+      "frame": 510,
+      "episode_time": 17.0,
+      "shot": "s05",
+      "local_time": 3.0,
+      "caption": null,
+      "token_id": "reply-01",
+      "token_box": [
+        148,
+        489,
+        932,
+        645
+      ],
+      "reply": [],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 555,
+      "episode_time": 18.5,
+      "shot": "s06",
+      "local_time": 1.0,
+      "caption": "Model context se agle token",
+      "token_id": "reply-01",
+      "token_box": [
+        148,
+        489,
+        932,
+        645
+      ],
+      "reply": [],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 578,
+      "episode_time": 19.266666666666666,
+      "shot": "s06",
+      "local_time": 1.7666666666666666,
+      "caption": "Model context se agle token",
+      "token_id": "reply-01",
+      "token_box": [
+        148,
+        489,
+        932,
+        645
+      ],
+      "reply": [],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 600,
+      "episode_time": 20.0,
+      "shot": "s06",
+      "local_time": 2.5,
+      "caption": "ke options estimate karta hai.",
+      "token_id": "reply-01",
+      "token_box": [
+        148,
+        489,
+        932,
+        645
+      ],
+      "reply": [],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 627,
+      "episode_time": 20.9,
+      "shot": "s06",
+      "local_time": 3.4,
+      "caption": "ke options estimate karta hai.",
+      "token_id": "reply-01",
+      "token_box": [
+        476,
+        955,
+        907,
+        1101
+      ],
+      "reply": [],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 629,
+      "episode_time": 20.966666666666665,
+      "shot": "s06",
+      "local_time": 3.466666666666667,
+      "caption": null,
+      "token_id": "reply-01",
+      "token_box": [
+        501,
+        998,
+        900,
+        1143
+      ],
+      "reply": [],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 630,
+      "episode_time": 21.0,
+      "shot": "s07",
+      "local_time": 0.0,
+      "caption": null,
+      "token_id": "reply-01",
+      "token_box": [
+        512,
+        1017,
+        896,
+        1162
+      ],
+      "reply": [],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 631,
+      "episode_time": 21.033333333333335,
+      "shot": "s07",
+      "local_time": 0.03333333333333333,
+      "caption": null,
+      "token_id": "reply-01",
+      "token_box": [
+        521,
+        1035,
+        891,
+        1179
+      ],
+      "reply": [],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 641,
+      "episode_time": 21.366666666666667,
+      "shot": "s07",
+      "local_time": 0.36666666666666664,
+      "caption": "Ek token output mein judta hai.",
+      "token_id": "reply-01",
+      "token_box": [
+        556,
+        1125,
+        849,
+        1267
+      ],
+      "reply": [],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 642,
+      "episode_time": 21.4,
+      "shot": "s07",
+      "local_time": 0.4,
+      "caption": "Ek token output mein judta hai.",
+      "token_id": "reply-01",
+      "token_box": [
+        556,
+        1126,
+        848,
+        1268
+      ],
+      "reply": [
+        "AI"
+      ],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 643,
+      "episode_time": 21.433333333333334,
+      "shot": "s07",
+      "local_time": 0.43333333333333335,
+      "caption": "Ek token output mein judta hai.",
+      "token_id": "reply-01",
+      "token_box": [
+        556,
+        1126,
+        848,
+        1268
+      ],
+      "reply": [
+        "AI"
+      ],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 659,
+      "episode_time": 21.966666666666665,
+      "shot": "s07",
+      "local_time": 0.9666666666666667,
+      "caption": "Ek token output mein judta hai.",
+      "token_id": "reply-01",
+      "token_box": [
+        556,
+        1126,
+        848,
+        1268
+      ],
+      "reply": [
+        "AI"
+      ],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 660,
+      "episode_time": 22.0,
+      "shot": "s07",
+      "local_time": 1.0,
+      "caption": "Ek token output mein judta hai.",
+      "token_id": "reply-01",
+      "token_box": [
+        556,
+        1126,
+        848,
+        1268
+      ],
+      "reply": [
+        "AI"
+      ],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 661,
+      "episode_time": 22.033333333333335,
+      "shot": "s07",
+      "local_time": 1.0333333333333334,
+      "caption": "Ek token output mein judta hai.",
+      "token_id": "reply-01",
+      "token_box": [
+        556,
+        1126,
+        848,
+        1268
+      ],
+      "reply": [
+        "AI"
+      ],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 695,
+      "episode_time": 23.166666666666668,
+      "shot": "s07",
+      "local_time": 2.1666666666666665,
+      "caption": null,
+      "token_id": "reply-01",
+      "token_box": [
+        556,
+        1126,
+        848,
+        1268
+      ],
+      "reply": [
+        "AI"
+      ],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 696,
+      "episode_time": 23.2,
+      "shot": "s07",
+      "local_time": 2.2,
+      "caption": null,
+      "token_id": "reply-01",
+      "token_box": [
+        556,
+        1126,
+        848,
+        1268
+      ],
+      "reply": [
+        "AI"
+      ],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 697,
+      "episode_time": 23.233333333333334,
+      "shot": "s07",
+      "local_time": 2.2333333333333334,
+      "caption": null,
+      "token_id": "reply-01",
+      "token_box": [
+        556,
+        1126,
+        848,
+        1268
+      ],
+      "reply": [
+        "AI"
+      ],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 749,
+      "episode_time": 24.966666666666665,
+      "shot": "s07",
+      "local_time": 3.966666666666667,
+      "caption": null,
+      "token_id": "reply-01",
+      "token_box": [
+        556,
+        1126,
+        848,
+        1268
+      ],
+      "reply": [
+        "AI"
+      ],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    },
+    {
+      "frame": 750,
+      "episode_time": 25.0,
+      "shot": "s08",
+      "local_time": 0.0,
+      "caption": null,
+      "token_id": "reply-01",
+      "token_box": [
+        556,
+        1126,
+        848,
+        1268
+      ],
+      "reply": [
+        "AI"
+      ],
+      "camera": "fixed",
+      "brand_anchor": [
+        340,
+        282
+      ]
+    }
+  ],
+  "voice": "Phrase timing only for fitted source"
+}

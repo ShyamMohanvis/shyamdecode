@@ -1,0 +1,5 @@
+{
+  "episode": "EP018",
+  "baseline": {"video": "baseline.mp4", "captions": null, "review": null, "report": "runs/baseline.json"},
+  "candidate": {"video": "candidate.mp4", "captions": "candidate.srt", "review": "candidate_review.json"}
+}

@@ -1,0 +1,24 @@
+{
+  "hook": "Paying $200/month for proprietary models when frontier open weights are accessible free?",
+  "post_text": "Paying $200/month for proprietary models when frontier open weights are accessible free?\n\nFrontierSWE coding score of 74.4 trailing Claude Opus by only 0.7 points, at $0 cost.\n\nBenchmark results reflect specific SWE-bench tasks. Daily token drop available via Z.ai CLI with MIT-licensed model weights.\n\nOfficial resources\nZ.ai Platform: https://z.ai\nGLM Official Repository: https://github.com/THUDM/GLM-4\nTHUDM Models on Hugging Face: https://huggingface.co/THUDM",
+  "takeaway": "Get 300 million free tokens daily and run GLM 5.2 (744B MoE) via Z.ai CLI.",
+  "resource_links": [
+    "https://z.ai",
+    "https://github.com/THUDM/GLM-4",
+    "https://huggingface.co/THUDM"
+  ],
+  "language": "hi",
+  "format": "reel",
+  "cover": {
+    "headline": "300M FREE|TOKENS / DAY",
+    "palette": "blue",
+    "design": "stack",
+    "labels": [
+      "300M Tokens",
+      "744B MoE",
+      "MIT License"
+    ],
+    "layout": "Kinetic numerical ticker above safe margins"
+  },
+  "cover_file": "cover-1.png"
+}

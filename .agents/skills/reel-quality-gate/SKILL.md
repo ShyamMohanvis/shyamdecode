@@ -1,0 +1,8 @@
+---
+name: reel-quality-gate
+description: Audit, repair and benchmark Shyam Decode reels against fixed release criteria; fail closed on missing evidence.
+---
+# Reel Quality Gate
+Use on every reel before production approval and after every final encode. Locate kit root (contains qa.py and policy.json). Read README, REPAIR_PLAYBOOK and fixtures/EP018_findings.json. Do not edit baseline or relax thresholds after seeing candidate. Run audit, generate plan, repair source via existing renderer, then rerun and compare. Review actual final video; attach per-check notes, timecodes and SHA256 evidence. Never label a mockup a live demo or a scheduled record published. Do not auto-post. Keep approved original VO unless factual/ending defect requires an explicitly logged correction. Unknown blocks release. Stop after 3 repair cycles if no material improvement or evidence unavailable. Do not report success simply because pixels change more often. Track separate audience test; no audience data means untested. Output one best candidate only if release gate passes, otherwise provide actionable blocker report. See workflow for commands.
+
+V2: freeze policy, engine, baseline video and baseline report hashes under independent reviewer control before repair. The final gate is `qa.py release` using `release_manifest_template.json` and the trusted pins described in README; cached `compare` is only diagnostic. All nonzero exit codes block. If the immutable baseline differs on replay, investigate, never weaken the gate. Same video hash is not a video improvement. Audience provenance requires distinct variants and real source records.

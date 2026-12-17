@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Shotboard Director"
+  short_description: "Timed boards with visual locks, state handoffs, and audio continuity"
+  default_prompt: "Use $video-shotboard-director to create a timed shotboard with master visual locks, panel state handoffs, cut logic, unified audio/music continuity, image/keyframe prompts, and precision emotion micro-beats for this scene."

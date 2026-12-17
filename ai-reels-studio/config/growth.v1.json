@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "brand": {
+    "name": "Shyam Decode",
+    "handle": "@shyam.decode",
+    "mission": "Engineering-first AI and tech explainers in natural Hinglish with code-accurate visuals."
+  },
+  "narrative_structure": [
+    "HOOK",
+    "PROBLEM",
+    "DEMONSTRATION",
+    "PAYOFF",
+    "ACTION"
+  ],
+  "hook_types": [
+    "VISIBLE_RESULT_FIRST",
+    "UNEXPECTED_COMPARISON",
+    "COMMON_EXPENSIVE_MISTAKE",
+    "TIME_SAVING_DEMO",
+    "SURPRISING_TECHNICAL_FACT",
+    "PRACTICAL_DEVELOPER_SHORTCUT"
+  ],
+  "content_lock_policy": {
+    "locked_script_rule": "Spoken narration audio and script words are immutable once approved. Optimization occurs strictly via on-screen typography, first-frame illustration, animation pacing, captions, covers, and metadata.",
+    "silence_removal_rule": "Remove unnecessary pauses (>500ms unexplained) safely without clipping speech phonemes or breathing. Outro 72-frame hold remains silent."
+  },
+  "platform_specs": {
+    "instagram": {
+      "aspect_ratio": "9:16",
+      "resolution": [1080, 1920],
+      "max_hashtags": 5,
+      "max_caption_chars": 2200,
+      "title_count": 3,
+      "dm_automation": "TESTING_STAGING"
+    },
+    "youtube_shorts": {
+      "aspect_ratio": "9:16",
+      "resolution": [1080, 1920],
+      "title_count": 5,
+      "max_title_chars": 100,
+      "category_id": "28",
+      "made_for_kids": false
+    },
+    "facebook_reels": {
+      "aspect_ratio": "9:16",
+      "resolution": [1080, 1920],
+      "format": "reel",
+      "language": "hi"
+    }
+  },
+  "diagnostics_thresholds": {
+    "low_early_retention_dropoff_pct": 35.0,
+    "low_share_to_view_ratio": 0.015,
+    "low_follow_conversion_ratio": 0.005,
+    "low_resource_delivery_ratio": 0.20
+  },
+  "cost_controls": {
+    "max_allowed_api_budget": 0.00,
+    "dataforseo_paid_enabled": false,
+    "openrouter_paid_enabled": false
+  }
+}

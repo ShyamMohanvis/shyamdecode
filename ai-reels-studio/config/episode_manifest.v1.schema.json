@@ -1,0 +1,421 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shyam.Decoded completed episode manifest",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "brand": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^ep[0-9]+-[a-z0-9-]+$"
+    },
+    "fps": {
+      "const": 30
+    },
+    "script": {
+      "type": "string",
+      "minLength": 1
+    },
+    "narration": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "narrated",
+        "silent-proof"
+      ]
+    },
+    "proof_frames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "screen_language": {
+      "enum": [
+        "en",
+        "hi"
+      ]
+    },
+    "approvals": {
+      "type": "object",
+      "properties": {
+        "script": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "voice": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "storyboard": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "proof": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "animatic": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "beats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "spoken": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "visual": {
+            "type": "string",
+            "minLength": 1
+          },
+          "support": {
+            "type": "string",
+            "minLength": 1
+          },
+          "headline": {
+            "type": "string",
+            "minLength": 1
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "transition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "audio_cue": {
+            "type": "string",
+            "minLength": 1
+          },
+          "understanding": {
+            "type": "string",
+            "minLength": 1
+          },
+          "frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "component": {
+            "enum": [
+              "before_after",
+              "cause_effect",
+              "comparison",
+              "counter",
+              "diagram",
+              "document",
+              "evidence",
+              "headline",
+              "illustration",
+              "process",
+              "question"
+            ]
+          },
+          "palette": {
+            "enum": [
+              "ink",
+              "neutral",
+              "secondary",
+              "accent",
+              "warning",
+              "highlight",
+              "caption_text",
+              "caption_bg",
+              "blue",
+              "green",
+              "violet",
+              "teal",
+              "amber",
+              "coral"
+            ]
+          },
+          "labels": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "maxItems": 4
+          },
+          "annotation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "illustration": {
+            "type": "string",
+            "minLength": 1
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "spoken",
+          "purpose",
+          "visual",
+          "support",
+          "headline",
+          "action",
+          "transition",
+          "audio_cue",
+          "understanding",
+          "frame",
+          "component",
+          "palette"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "objects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "xy": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "visible": {
+            "type": "boolean"
+          },
+          "scale": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "text": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "shape": {
+            "enum": [
+              "disc",
+              "tile",
+              "label"
+            ]
+          },
+          "color": {
+            "enum": [
+              "ink",
+              "neutral",
+              "secondary",
+              "accent",
+              "warning",
+              "highlight",
+              "caption_text",
+              "caption_bg",
+              "blue",
+              "green",
+              "violet",
+              "teal",
+              "amber",
+              "coral"
+            ]
+          },
+          "radius": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "shape",
+          "color",
+          "xy"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "object": {
+            "type": "string",
+            "minLength": 1
+          },
+          "meaning": {
+            "type": "string",
+            "minLength": 1
+          },
+          "to": {
+            "type": "object",
+            "properties": {
+              "xy": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "visible": {
+                "type": "boolean"
+              },
+              "scale": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "motion": {
+            "enum": [
+              "enter",
+              "exit",
+              "reveal",
+              "connect",
+              "transform",
+              "dock",
+              "emphasize",
+              "reframe",
+              "settle",
+              "hold"
+            ]
+          },
+          "duration": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "frame",
+          "object",
+          "meaning",
+          "to"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "captions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "lines": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "maxItems": 2
+          },
+          "accent": {
+            "enum": [
+              0,
+              1
+            ]
+          }
+        },
+        "required": [
+          "start",
+          "end",
+          "lines"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "grade_preset": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema",
+    "brand",
+    "id",
+    "fps",
+    "script",
+    "mode",
+    "screen_language",
+    "approvals",
+    "beats"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "silent-proof"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "proof_frames"
+        ]
+      },
+      "else": {
+        "required": [
+          "narration"
+        ],
+        "properties": {
+          "narration": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}

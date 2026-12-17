@@ -1,0 +1,15 @@
+{
+  "episode": "ep003-gta-clipper",
+  "revision": "review-script-v3",
+  "script": "script-approved.txt",
+  "status": "script-approved",
+  "approvals": {
+    "script": "approved"
+  },
+  "planned_voice_config": "../../../config/voice.json",
+  "resource": "https://github.com/utkualsir/sharkyclips",
+  "cta": "comment-gta-for-setup-guide-and-link",
+  "comment_to_dm": "unconfigured-or-unverified",
+  "narration_synthesized": false,
+  "video_rendered": false
+}

@@ -1,0 +1,16 @@
+{
+  "episode":"EP018", "duration":40.866666, "source":"Descript transcript and Agent Underlord eight-frame inspection; not a locally decoded MP4", "source_project":"https://web.descript.com/8059cdb1-582e-480f-aae7-a02ff8f04ff3/56e80",
+  "sample_times":[0,5.8,11.6,17.5,23.3,29.1,34.9,40.8],
+  "regressions":[
+    {"id":"EP018-01","check":"hook_proof","time":"0–8.8","status":"FAIL","problem":"Dual-page comparison shows content but does not establish autonomous execution.","fix":"Show actual output and identify scope; no blanket stop-manual-editing promise."},
+    {"id":"EP018-02","check":"claim_evidence","time":"11.6","status":"FAIL","problem":"5+ hours wasted and zero re-prompting unsupported","fix":"Remove numeric/absolute claim or attach timed run logs with representative sample and methodology."},
+    {"id":"EP018-03","check":"motion_purpose","time":"17.5","status":"UNKNOWN","problem":"One frame has about 60% empty area; full motion not inspected.","fix":"Inspect surrounding frames, replace idle waiting with relevant process evidence; intentional whitespace acceptable."},
+    {"id":"EP018-04","check":"real_execution","time":"17.5–25.96","status":"FAIL","problem":"Command and diagram do not establish actual pipeline run.","fix":"Show genuine run record, brand configs and stages with output artifacts; redact secrets."},
+    {"id":"EP018-05","check":"mobile_layout","time":"29.1","status":"FAIL","problem":"Dim YouTube screenshot, white crop strips, small labels; footer close to platform overlays.","fix":"Recrop source with preserved aspect ratio, mobile preview with actual overlay template, enlarge evidence excerpt."},
+    {"id":"EP018-06","check":"claim_evidence","time":"26–34.28","status":"FAIL","problem":"One scheduled YouTube video does not prove automatic Instagram/Facebook/YouTube publishing or golden time.","fix":"Separate scheduled/published/delivered; supply official platform records and timing rationale for each, or narrow wording."},
+    {"id":"EP018-07","check":"caption_alignment","time":"5.8","status":"UNKNOWN","problem":"Potential caption timing mismatch; Romanized vs Devanagari is not itself an error.","fix":"Export actual rendered caption SRT and transcribe final narration; human bilingual listening review at cue boundaries."},
+    {"id":"EP018-08","check":"narration_complete","time":"38–40.87","status":"UNKNOWN","problem":"ASR ends with incomplete phrase; actual audio not heard.","fix":"Listen to tail, compare approved script, trim/re-record at complete thought if confirmed."},
+    {"id":"EP018-09","check":"cta_fulfillment","time":"30–40.87","status":"FAIL","problem":"Follow/comment mock-up does not prove DM fulfillment; repeated blueprint promise.","fix":"Single WORKFLOW instruction; verify follow gate, eligible delivery and resource access via authorized test records."},
+    {"id":"EP018-10","check":"audio_listening","time":"0–40.87","status":"UNKNOWN","problem":"No loudness, clipping or audible tail measurements from Descript frame audit.","fix":"Audit downloaded MP4 locally, listen on phone and check music masking."}
+  ],"audience_validation":"UNTESTED", "release":"FAIL"
+}

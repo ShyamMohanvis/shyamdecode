@@ -1,0 +1,11 @@
+दो घंटे का GTA 6 gameplay… और चाहिए एक vertical clip?
+
+पहले result देखो। लंबी recording से एक छोटा clip, सीधे 9:16 में।
+
+इस छोटे simulated demo में audio peaks से तीन moments मिले। हमने एक चुना और उसे vertical MP4 में export किया।
+
+SharkyClips एक open-source tool है। ये highlights shortlist करने और captions के साथ vertical clips बनाने में मदद कर सकता है।
+
+लेकिन crop में action गायब हो गया, तो clip बेकार। 
+
+Setup चाहिए? GitHub पर SharkyClips का README देखो।

@@ -1,0 +1,154 @@
+{
+  "audio": "EP001_Viraj_Full.wav",
+  "speech_duration": 36.13024943310658,
+  "planned_duration": 38.530249433106576,
+  "timing_source": "EP001_Viraj_Full_Provider_Timing.json",
+  "notes": "Draft caption groups use provider word onsets. Check by ear before picture lock. Educational scenes are unbranded.",
+  "beats": [
+    {
+      "start": 0,
+      "end": 6.084,
+      "title": "Hook",
+      "direction": "Lead with the ChatGPT question in oversized type. On the spoken answer, reveal that the text builds one piece at a time."
+    },
+    {
+      "start": 6.084,
+      "end": 9.497,
+      "title": "Rain prompt",
+      "direction": "Hard cut to a close-cropped printed rain question. Save the cloud illustration for the completed example."
+    },
+    {
+      "start": 9.497,
+      "end": 13.317,
+      "title": "Tokenization",
+      "direction": "Show whole-word and partial-word examples. Mark the split illustrative and keep it separate from actual tokenizer output."
+    },
+    {
+      "start": 13.317,
+      "end": 17.902,
+      "title": "Context",
+      "direction": "Combine the question and partial reply in one split composition. Then direct the eye to the space for the next piece."
+    },
+    {
+      "start": 17.902,
+      "end": 22.663,
+      "title": "Next piece",
+      "direction": "Show one conceptual piece joining. Expand the context grouping, then suggest the next piece in a new slot."
+    },
+    {
+      "start": 22.663,
+      "end": 27.283,
+      "title": "Reply builds",
+      "direction": "Widen to cloud and droplets. The rain sentence is a readable example continuation, separate from the token graphic."
+    },
+    {
+      "start": 27.283,
+      "end": 36.13024943310658,
+      "title": "Warning and verification",
+      "direction": "Strike the false claim, reveal the correction, then land on the verify instruction at 33.332 s."
+    },
+    {
+      "start": 36.13024943310658,
+      "end": 38.530249433106576,
+      "title": "Outro",
+      "direction": "Reveal SHYAM.DECODED and @shyamdecoded. No speech captions during the 2.40-second outro."
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 2.496,
+      "text": "ChatGPT इतनी जल्दी जवाब कैसे देता"
+    },
+    {
+      "start": 2.554,
+      "end": 2.798,
+      "text": "है?"
+    },
+    {
+      "start": 3.274,
+      "end": 4.899,
+      "text": "क्योंकि ये पूरा जवाब एक साथ"
+    },
+    {
+      "start": 5.016,
+      "end": 5.677,
+      "text": "नहीं लिखता!"
+    },
+    {
+      "start": 6.084,
+      "end": 8.15,
+      "text": "मान लो तुमने पूछा, “बारिश कैसे"
+    },
+    {
+      "start": 8.173,
+      "end": 8.742,
+      "text": "होती है?”"
+    },
+    {
+      "start": 9.102,
+      "end": 10.971,
+      "text": "तुम्हारा सवाल छोटे हिस्सों में बँटता"
+    },
+    {
+      "start": 11.029,
+      "end": 12.759,
+      "text": "है, जिन्हें tokens कहते हैं।"
+    },
+    {
+      "start": 13.317,
+      "end": 15.105,
+      "text": "फिर AI तुम्हारे सवाल का context"
+    },
+    {
+      "start": 15.128,
+      "end": 17.543,
+      "text": "देखकर अगला token predict करता है।"
+    },
+    {
+      "start": 17.902,
+      "end": 19.807,
+      "text": "एक token जुड़ता है, context बदलता"
+    },
+    {
+      "start": 19.865,
+      "end": 20.224,
+      "text": "है…"
+    },
+    {
+      "start": 20.782,
+      "end": 22.105,
+      "text": "फिर अगला token आता है।"
+    },
+    {
+      "start": 22.663,
+      "end": 25.136,
+      "text": "और ऐसे ही, एक-एक हिस्सा जुड़कर"
+    },
+    {
+      "start": 25.356,
+      "end": 26.726,
+      "text": "पूरा जवाब बन जाता है।"
+    },
+    {
+      "start": 27.283,
+      "end": 30.163,
+      "text": "लेकिन ट्विस्ट ये है—जवाब कितना भी"
+    },
+    {
+      "start": 30.221,
+      "end": 32.148,
+      "text": "confident लगे, वो गलत भी हो"
+    },
+    {
+      "start": 32.206,
+      "end": 32.775,
+      "text": "सकता है।"
+    },
+    {
+      "start": 33.332,
+      "end": 36.13,
+      "text": "इसलिए ज़रूरी जानकारी हमेशा verify करो।"
+    }
+  ]
+}

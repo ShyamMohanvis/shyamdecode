@@ -1,0 +1,5 @@
+{
+  "episode":"EP018", "approved_script_sha256":"", "voice_master_sha256":"", "brand_profile":"shyam-decode/editorial", "scenes":[{"id":"S01","start_seconds":0,"end_seconds":4,"intent":"show verified tangible result","approved_speech":"","claim_ids":[],"evidence_asset_paths":[],"visual_state_change":"","meaningful_hold_reason":"","completion_condition":"","caption_mode":"verbatim or labeled key points","reviewed":false}],
+  "claims":[{"id":"C01","exact_claim":"","scope":"","evidence_type":"actual_run | platform_record | primary_source | illustrative_only","artifact_path":"","sha256":"","source_timestamp":"","limitations":"","review_status":"UNKNOWN"}],
+  "cta":{"keyword":"WORKFLOW","resource_url":"","authorized_test_cases":[{"case":"eligible follower","expected":"one DM, correct resource","observed":"UNKNOWN"},{"case":"not following","expected":"no resource until eligible","observed":"UNKNOWN"},{"case":"duplicate comment","expected":"deduplicated","observed":"UNKNOWN"}]}
+}

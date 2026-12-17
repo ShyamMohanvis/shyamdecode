@@ -1,0 +1,5 @@
+तीन AI tools, तीन अलग काम। App का workflow बनाना, editor में code लिखना, और एक बड़ा model समझना।
+पहला, ChatDev। एक task planner का idea लो। Visual canvas पर agents जोड़ो। एक plan बनाए, दूसरा design, फिर coding और testing। एक ही workflow में।
+दूसरा, CodeGeeX। VS Code में ये code suggestions देता है। Python का function JavaScript में चाहिए? इसका draft लो, फिर दोनों पर वही test inputs चलाओ।
+तीसरा, DeepSeek V3। कुल 671 billion parameters हैं, लेकिन हर token पर सिर्फ़ कुछ experts activate होते हैं। Original weights download कर सकते हो।
+तीनों के official links और setup checklist चाहिए? Comment करो “AI TOOLS”।

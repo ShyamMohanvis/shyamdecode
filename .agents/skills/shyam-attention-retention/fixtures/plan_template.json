@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "episode": "EXAMPLE",
+  "variant": "candidate",
+  "format": "tutorial",
+  "duration_seconds": 40,
+  "timeline_basis": "planned",
+  "promise": "Show a verified example result and explain how to reproduce it.",
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0,
+      "end": 4,
+      "purpose": "orient",
+      "focus": "Actual result",
+      "narration": "Show what the result is.",
+      "events": [
+        {
+          "time": 0.5,
+          "kind": "proof",
+          "detail": "Visible result excerpt",
+          "claim_id": "C1"
+        }
+      ],
+      "hold_reason": "Result reading window",
+      "exit_condition": "Result identifiable",
+      "opens": [
+        "L1"
+      ],
+      "resolves": []
+    },
+    {
+      "id": "S2",
+      "start": 4,
+      "end": 30,
+      "purpose": "operate",
+      "focus": "Real task execution",
+      "narration": "Explain and demonstrate the steps.",
+      "events": [
+        {
+          "time": 5,
+          "kind": "action",
+          "detail": "Show input"
+        },
+        {
+          "time": 12,
+          "kind": "response",
+          "detail": "Show processing"
+        },
+        {
+          "time": 22,
+          "kind": "proof",
+          "detail": "Show output",
+          "claim_id": "C1"
+        }
+      ],
+      "hold_reason": "Read each instruction; break into more scenes in production",
+      "exit_condition": "Output verified",
+      "opens": [],
+      "resolves": [
+        "L1"
+      ]
+    },
+    {
+      "id": "S3",
+      "start": 30,
+      "end": 40,
+      "purpose": "close",
+      "focus": "Recap",
+      "narration": "Complete the thought and recap.",
+      "events": [
+        {
+          "time": 31,
+          "kind": "payoff",
+          "detail": "Summarize result"
+        }
+      ],
+      "hold_reason": "Recap reading time",
+      "exit_condition": "Narration complete",
+      "opens": [],
+      "resolves": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Example result exists",
+      "status": "UNKNOWN",
+      "evidence_type": "actual_run",
+      "artifact_path": "",
+      "limitations": "Template only; replace with real verified evidence"
+    }
+  ],
+  "cta": {
+    "mode": "none",
+    "keyword": "",
+    "fulfillment": "UNKNOWN"
+  },
+  "review": {
+    "narration_complete": "UNKNOWN",
+    "caption_alignment": "UNKNOWN",
+    "mobile_layout": "UNKNOWN",
+    "motion_purpose": "UNKNOWN"
+  }
+}

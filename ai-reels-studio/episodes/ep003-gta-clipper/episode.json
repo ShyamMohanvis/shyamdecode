@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "brand": "1.0.0",
+  "id": "ep003-gta-clipper",
+  "fps": 30,
+  "mode": "silent-proof",
+  "proof_frames": 590,
+  "script": "script.txt",
+  "screen_language": "en",
+  "approvals": {
+    "script": "approved",
+    "storyboard": "approved"
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "spoken": "GTA 6 आ गया! लेकिन अगर तुम घंटों gameplay record करते हो, तो हर मज़ेदार moment ढूँढोगे कैसे?",
+      "purpose": "hook",
+      "visual": "GTA 6 footage? Find the moment",
+      "support": "Actual run data",
+      "headline": "GTA 6 footage?|Find the moment",
+      "action": "An original driving recording establishes the source.",
+      "transition": "Cut as the viewer question changes",
+      "audio_cue": "Silent proof; final cues follow approved Viraj take",
+      "understanding": "A long recording can hide one useful moment.",
+      "component": "illustration",
+      "palette": "blue",
+      "illustration": "gta-input"
+    },
+    {
+      "frame": 72,
+      "spoken": "ये gameplay के audio, reactions और दूसरे signals से highlight moments ढूँढने में मदद करता है।",
+      "purpose": "detection",
+      "visual": "Find likely highlights",
+      "support": "Actual run data",
+      "headline": "Find likely|highlights",
+      "action": "The measured audio peaks rise from their actual timestamps.",
+      "transition": "Cut as the viewer question changes",
+      "audio_cue": "Silent proof; final cues follow approved Viraj take",
+      "understanding": "Signals suggest where to look.",
+      "component": "illustration",
+      "palette": "green",
+      "illustration": "gta-detection"
+    },
+    {
+      "frame": 141,
+      "spoken": "ये gameplay के audio, reactions और दूसरे signals से highlight moments ढूँढने में मदद करता है।",
+      "purpose": "shortlist",
+      "visual": "Rank the candidates",
+      "support": "Actual run data",
+      "headline": "Rank the|candidates",
+      "action": "Use the real ranker output and hold the selected timestamp.",
+      "transition": "Cut as the viewer question changes",
+      "audio_cue": "Silent proof; final cues follow approved Viraj take",
+      "understanding": "The loudest candidate is 8.65 seconds.",
+      "component": "illustration",
+      "palette": "violet",
+      "illustration": "gta-shortlist"
+    },
+    {
+      "frame": 210,
+      "spoken": "फिर उन moments को vertical clips में बदल सकता है, subtitles और titles के साथ.",
+      "purpose": "transform",
+      "visual": "Wide recording. Vertical clip.",
+      "support": "Actual run data",
+      "headline": "Wide recording.|Vertical clip.",
+      "action": "Compare the synchronized wide source and its real vertical export.",
+      "transition": "Cut as the viewer question changes",
+      "audio_cue": "Silent proof; final cues follow approved Viraj take",
+      "understanding": "A pick becomes a vertical MP4.",
+      "component": "illustration",
+      "palette": "teal",
+      "illustration": "gta-export"
+    },
+    {
+      "frame": 300,
+      "spoken": "GitHub पर एक open-source project है—SharkyClips.",
+      "purpose": "tool discovery",
+      "visual": "SharkyClips Open-source clipper",
+      "support": "Plain editorial typography",
+      "headline": "SharkyClips|Open-source clipper",
+      "action": "Introduce the repository name without implying it powered the demo.",
+      "transition": "Cut as the viewer question changes",
+      "audio_cue": "Silent proof; final cues follow approved Viraj take",
+      "understanding": "SharkyClips is a separate tool with documented features.",
+      "component": "headline",
+      "palette": "blue"
+    },
+    {
+      "frame": 371,
+      "spoken": "मतलब लंबी recording से Instagram Reel या YouTube Short बनाने का काफी काम automate हो सकता है।",
+      "purpose": "payoff",
+      "visual": "Review-ready short clips",
+      "support": "Plain editorial typography",
+      "headline": "Review-ready|short clips",
+      "action": "Distinguish candidate selection, reframing and subtitles from final review.",
+      "transition": "Cut as the viewer question changes",
+      "audio_cue": "Silent proof; final cues follow approved Viraj take",
+      "understanding": "Automation removes some editing work.",
+      "component": "headline",
+      "palette": "amber"
+    },
+    {
+      "frame": 444,
+      "spoken": "लेकिन हर clip perfect नहीं होगा। Final selection, crop और copyright तुम्हें check करना है।",
+      "purpose": "trust",
+      "visual": "Check the crop, captions and rights",
+      "support": "Plain editorial typography",
+      "headline": "Check the crop,|captions and rights",
+      "action": "Switch to a human review checklist.",
+      "transition": "Cut as the viewer question changes",
+      "audio_cue": "Silent proof; final cues follow approved Viraj take",
+      "understanding": "A candidate is still a draft.",
+      "component": "headline",
+      "palette": "coral"
+    },
+    {
+      "frame": 518,
+      "spoken": "Comment करो “GTA”.",
+      "purpose": "CTA",
+      "visual": "Comment GTA for the setup guide",
+      "support": "Plain editorial typography",
+      "headline": "Comment GTA|for the setup guide",
+      "action": "Hold an accurate viewer resource promise.",
+      "transition": "Cut as the viewer question changes",
+      "audio_cue": "Silent proof; final cues follow approved Viraj take",
+      "understanding": "A repository and setup notes are available.",
+      "component": "headline",
+      "palette": "blue"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 72,
+      "lines": [
+        "Simulated gameplay",
+        "Original driving test"
+      ],
+      "accent": 1
+    },
+    {
+      "start": 72,
+      "end": 141,
+      "lines": [
+        "Local fallback demo",
+        "Audio peaks mark candidates"
+      ],
+      "accent": 1
+    },
+    {
+      "start": 141,
+      "end": 210,
+      "lines": [
+        "Local fallback demo",
+        "Selected: 8.65 seconds"
+      ],
+      "accent": 1
+    },
+    {
+      "start": 210,
+      "end": 300,
+      "lines": [
+        "Local fallback demo",
+        "The selected clip exports as MP4"
+      ],
+      "accent": 1
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "version": "shyam-decode-warm-red-editorial-v2",
+  "reference": {
+    "source": "brand/shyam_decode_editorial_v2/reference_source_landscape.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "video_duration_seconds": 51.0
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "pixel_format": "yuv420p",
+    "video_codec": "libx264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000
+  },
+  "colors": {
+    "cream_base": "#ECD794",
+    "cream_light": "#F2DEA3",
+    "cream_surface": "#F8E8BF",
+    "cream_shadow": "#DABF82",
+    "red_primary": "#AE0805",
+    "red_deep": "#930000",
+    "red_bright": "#B70000",
+    "ink_dark": "#240806",
+    "coral_icon": "#E76C43"
+  },
+  "typography": {
+    "hero_font_candidates": [
+      "Inter Display Black",
+      "Archivo Black"
+    ],
+    "eyebrow_candidate": "Inter SemiBold",
+    "hero_size_px_range": [
+      110,
+      158
+    ],
+    "secondary_px_range": [
+      60,
+      100
+    ],
+    "eyebrow_px_range": [
+      24,
+      34
+    ],
+    "ui_px_range": [
+      24,
+      32
+    ],
+    "tracking_uppercase_em": 0.13,
+    "font_identity_verified": false
+  },
+  "safe_area": {
+    "horizontal_margin_px": 92,
+    "key_content_top_px": 180,
+    "key_content_bottom_px": 1540,
+    "footer_rail_y_px": 1495
+  },
+  "components": [
+    "cream_paper_plate",
+    "deep_red_plate",
+    "oversized_left_hero",
+    "eyebrow_pill",
+    "raised_icon_tile",
+    "red_corner_brackets",
+    "rounded_ui_card",
+    "three_stage_progress_rail",
+    "underlined_emphasis"
+  ],
+  "negative_prompts": [
+    "blue_neon_only",
+    "excessive_3d",
+    "whip_zoom_every_cut",
+    "glassmorphism_everywhere",
+    "glitch_chaos",
+    "fake_app_state",
+    "missing_glyphs"
+  ],
+  "scope": "All Shyam Decode/Shyam Decoded educational short-form video projects; per-episode script and source footage remain separate.",
+  "policy": {
+    "default_style": true,
+    "must_use_original_voice": true,
+    "lock_per_episode_script": true,
+    "per_episode_content_not_global": true,
+    "old_cyber_style_prohibited_unless_explicitly_requested": true,
+    "third_party_logos_requires_asset_provenance": true
+  }
+}

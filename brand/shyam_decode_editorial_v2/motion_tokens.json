@@ -1,0 +1,80 @@
+{
+  "version": "shyam-decode-warm-red-editorial-v2",
+  "note": "Production approximations reconstructed by inspecting encoded video, not original keyframes",
+  "eases": {
+    "headline": "cubic-bezier(0.22,1,0.36,1)",
+    "ui_card": "cubic-bezier(0.16,1,0.3,1)",
+    "progress": "cubic-bezier(0.4,0,0.2,1)"
+  },
+  "durations_ms": {
+    "eyebrow": [
+      120,
+      180
+    ],
+    "hero_word": [
+      170,
+      260
+    ],
+    "highlight_fill": [
+      100,
+      180
+    ],
+    "support_line": [
+      180,
+      300
+    ],
+    "card_entrance": [
+      220,
+      360
+    ],
+    "tap": [
+      100,
+      170
+    ],
+    "progress_advance": [
+      350,
+      700
+    ],
+    "underline": [
+      200,
+      420
+    ],
+    "icon_entrance": [
+      260,
+      420
+    ],
+    "palette_cut": [
+      0,
+      120
+    ],
+    "palette_simple_wipe": [
+      180,
+      260
+    ],
+    "final_hold": [
+      450,
+      900
+    ]
+  },
+  "transform": {
+    "hero_reveal_y_from_px": 28,
+    "ui_card_y_from_px": 28,
+    "ui_card_scale_from": 0.94,
+    "icon_scale_from": 0.92,
+    "max_camera_push": 1.03,
+    "max_icon_rotation_degrees": 3
+  },
+  "audio": {
+    "voice_master_unchanged": true,
+    "mix_target_lufs_range": [
+      -16,
+      -14
+    ],
+    "true_peak_max_dbtp": -1.0
+  },
+  "safety": {
+    "avoid_strobing": true,
+    "keep_important_visual_hold_ms_min": 800,
+    "avoid_caption_occlusion": true
+  }
+}

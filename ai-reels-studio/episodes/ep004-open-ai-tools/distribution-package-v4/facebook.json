@@ -1,0 +1,24 @@
+{
+  "hook": "Which AI tool fits your next development task",
+  "post_text": "Which AI tool fits your next development task\n\nCompare ChatDev’s visual workflows, CodeGeeX in VS Code, and DeepSeek V3’s downloadable weights.\n\nRepository access, model licenses, hardware requirements, and inference fees differ by tool. The visual examples are illustrative.\n\nOfficial resources\nChatDev: https://github.com/OpenBMB/ChatDev\nCodeGeeX for VS Code: https://marketplace.visualstudio.com/items?itemName=aminer.codegeex\nDeepSeek V3 original weights: https://huggingface.co/deepseek-ai/DeepSeek-V3",
+  "takeaway": "Three developer tools for three different jobs: agent workflows, coding assistance, and model inference.",
+  "resource_links": [
+    "https://github.com/OpenBMB/ChatDev",
+    "https://marketplace.visualstudio.com/items?itemName=aminer.codegeex",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V3"
+  ],
+  "language": "hi",
+  "format": "reel",
+  "cover": {
+    "headline": "3 AI TOOLS|FOR DEVELOPERS",
+    "palette": "blue",
+    "design": "stack",
+    "labels": [
+      "Workflow",
+      "Code",
+      "Model"
+    ],
+    "layout": "Headline and diagonal tool slabs inside mobile-safe region"
+  },
+  "cover_file": "cover-1.png"
+}

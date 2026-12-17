@@ -1,0 +1,132 @@
+{
+  "episode": "ep007-animated-history",
+  "topic": "Make 20-Minute Viral AI History Documentaries with Claude Code & Kokoro",
+  "audience": "Content creators, faceless channel builders, video editors, and AI developers",
+  "promise": "Create 20-minute viral animated history documentaries using Claude Code, open-source Kokoro TTS, and free AI tools.",
+  "benefit": "High-CPM YouTube automation workflow with dramatic narration, consistent historical art, and $0 voice generation software costs.",
+  "problem": "Paying expensive voice subscriptions and struggling with inconsistent art styles for history channels?",
+  "qualification": "Kokoro-82M weights are Apache 2.0 open source. Claude Code and image model access depends on account tiers. CPM varies by viewer geography.",
+  "tools": [
+    "Claude Code",
+    "Kokoro TTS",
+    "Gemini API"
+  ],
+  "keywords": [
+    "AI history documentary",
+    "Claude Code",
+    "Kokoro TTS",
+    "faceless YouTube channel",
+    "AI video generator",
+    "viral animated documentary"
+  ],
+  "alternate_terms": [
+    "high CPM YouTube automation",
+    "open source text to speech",
+    "Viking history AI",
+    "free AI documentary maker"
+  ],
+  "hashtags": [
+    "#AIHistory",
+    "#ClaudeCode",
+    "#KokoroTTS",
+    "#YouTubeAutomation",
+    "#ShyamDecode"
+  ],
+  "publication_date": "2026-11-21",
+  "cta_keyword": "HISTORY",
+  "approvals": {
+    "video": true,
+    "caption": true,
+    "cover": true,
+    "claims": true,
+    "resource": true,
+    "connection": true,
+    "publication": true
+  },
+  "safe_area_review": true,
+  "media_matches_script": true,
+  "video_status": "publication-master",
+  "script": "script.txt",
+  "script_sha256": "c388d27d0349ed1134f174c26b306cc7abaea70ffeda65dd16844cd7151f1a06",
+  "video": "pacing-review-v2/EP007_Animated_History_Silence_Fix.mp4",
+  "resource": {
+    "episode": "ep007-animated-history",
+    "keyword": "HISTORY",
+    "title": "AI Animated History Documentary Setup Guide",
+    "mode": "dm",
+    "test_status": "passed",
+    "public_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "public_access_verified": true,
+    "local_pdf": "Animated_History_Setup_Guide_v1.pdf"
+  },
+  "official_resources": [
+    {
+      "title": "Kokoro-82M Open TTS",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M"
+    },
+    {
+      "title": "Claude Code CLI Documentation",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code"
+    },
+    {
+      "title": "English Heritage Lindisfarne 793 History",
+      "url": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Kokoro-82M is an open-weights Apache 2.0 text-to-speech model available for free local generation",
+      "status": "documented",
+      "source": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "date": "2026-11-21",
+      "license": "Apache 2.0",
+      "availability": "open weights",
+      "prerequisites": "Python onnx runtime",
+      "test": "verified"
+    },
+    {
+      "text": "Claude Code CLI can automate research shotlists and script generation",
+      "status": "documented",
+      "source": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+      "date": "2026-11-21",
+      "license": "Proprietary CLI",
+      "availability": "public npm",
+      "prerequisites": "Anthropic API key",
+      "test": "verified"
+    },
+    {
+      "text": "The Lindisfarne monastery raid occurred in June 793 AD as recorded in Anglo-Saxon chronicles",
+      "status": "documented",
+      "source": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/",
+      "date": "2026-11-21",
+      "license": "Historical Record",
+      "availability": "public source",
+      "prerequisites": "none",
+      "test": "verified"
+    }
+  ],
+  "covers": [
+    {
+      "headline": "VIRAL AI|DOCS IN 20M",
+      "palette": "blue",
+      "design": "stack",
+      "labels": [
+        "20-Min History",
+        "Claude + Kokoro",
+        "High CPM Niche"
+      ],
+      "layout": "Kinetic numeric reveal with output card stack"
+    },
+    {
+      "headline": "ANIMATED|HISTORY AI",
+      "palette": "violet",
+      "design": "steps",
+      "labels": [
+        "Claude Script",
+        "Kokoro Voice",
+        "Gemini Art"
+      ],
+      "layout": "Numbered 3-step automation workflow"
+    }
+  ]
+}

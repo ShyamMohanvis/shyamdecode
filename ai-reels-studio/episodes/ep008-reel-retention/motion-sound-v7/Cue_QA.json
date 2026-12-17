@@ -1,0 +1,49 @@
+{
+  "cues": [
+    {
+      "event_id": "retention.select",
+      "episode_id": "EP008",
+      "scene_id": "retention",
+      "global_frame": 25,
+      "event_type": "select",
+      "object_id": "retention-graph",
+      "action": "Select the three-second drop",
+      "category": "soft",
+      "priority": 1,
+      "duration_seconds": 0.09,
+      "requires_sound": true,
+      "sample_offset": 40000,
+      "attack_ms_after_frame": 3.0,
+      "settings": {
+        "trim_start": 0.16341666666666665,
+        "peak_db": -21,
+        "fade_in": 0.001,
+        "fade_out": 0.055
+      }
+    },
+    {
+      "event_id": "comparison.play",
+      "episode_id": "EP008",
+      "scene_id": "comparison",
+      "global_frame": 162,
+      "event_type": "play",
+      "object_id": "comparison-playheads",
+      "action": "Start the original and revised openings",
+      "category": "medium",
+      "priority": 1,
+      "duration_seconds": 0.095,
+      "requires_sound": true,
+      "sample_offset": 259200,
+      "attack_ms_after_frame": 2.77,
+      "settings": {
+        "trim_start": 0.10379166666666667,
+        "peak_db": -18,
+        "fade_in": 0.001,
+        "fade_out": 0.055
+      }
+    }
+  ],
+  "decoded_peak_dbfs": -17.994691133499146,
+  "perceptual_review": "NOT VERIFIED",
+  "source_manifest": "assets\\sound\\keyboard-v1\\manifest.json"
+}

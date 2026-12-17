@@ -1,0 +1,35 @@
+{
+  "fps": 30,
+  "first_frame": 825,
+  "end_frame_exclusive": 1127,
+  "events": [
+    {
+      "event_id": "codegeex.code_transform",
+      "episode_id": "EP002",
+      "scene_id": "codegeex",
+      "global_frame": 896,
+      "event_type": "transform",
+      "object_id": "double(x)",
+      "action": "Python switches to JavaScript",
+      "category": "soft",
+      "priority": 1,
+      "duration_seconds": 0.18,
+      "requires_sound": true,
+      "local_frame": 71
+    },
+    {
+      "event_id": "codegeex.test_pass",
+      "episode_id": "EP002",
+      "scene_id": "codegeex",
+      "global_frame": 1054,
+      "event_type": "settle",
+      "object_id": "double(x)",
+      "action": "Final matching result appears",
+      "category": "medium",
+      "priority": 2,
+      "duration_seconds": 0.24,
+      "requires_sound": true,
+      "local_frame": 229
+    }
+  ]
+}

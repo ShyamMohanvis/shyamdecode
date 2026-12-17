@@ -1,0 +1,250 @@
+{
+  "fps": 30,
+  "timing": "Nominal mapped cue positions, burned-in captions travel with picture",
+  "cues": [
+    {
+      "lines": [
+        "Three free, open-source tools",
+        "from China."
+      ],
+      "source_frames": [
+        0,
+        174
+      ],
+      "output_frames": [
+        0,
+        174
+      ],
+      "paced_frames": [
+        0,
+        150
+      ]
+    },
+    {
+      "lines": [
+        "For developers, software engineers,",
+        "and anyone building with AI."
+      ],
+      "source_frames": [
+        174,
+        348
+      ],
+      "output_frames": [
+        174,
+        348
+      ],
+      "paced_frames": [
+        150,
+        300
+      ]
+    },
+    {
+      "lines": [
+        "Number one: ChatDev."
+      ],
+      "source_frames": [
+        348,
+        398
+      ],
+      "output_frames": [
+        348,
+        398
+      ],
+      "paced_frames": [
+        300,
+        343
+      ]
+    },
+    {
+      "lines": [
+        "Explain your idea in one prompt."
+      ],
+      "source_frames": [
+        398,
+        549
+      ],
+      "output_frames": [
+        398,
+        549
+      ],
+      "paced_frames": [
+        343,
+        474
+      ]
+    },
+    {
+      "lines": [
+        "Watch multiple AI agents",
+        "work on your idea."
+      ],
+      "source_frames": [
+        549,
+        747
+      ],
+      "output_frames": [
+        549,
+        741
+      ],
+      "paced_frames": [
+        474,
+        640
+      ]
+    },
+    {
+      "lines": [
+        "Planning, design, coding,",
+        "and testing."
+      ],
+      "source_frames": [
+        747,
+        831
+      ],
+      "output_frames": [
+        741,
+        825
+      ],
+      "paced_frames": [
+        640,
+        712
+      ]
+    },
+    {
+      "lines": [
+        "Number two: CodeGeeX."
+      ],
+      "source_frames": [
+        831,
+        865
+      ],
+      "output_frames": [
+        825,
+        859
+      ],
+      "paced_frames": [
+        712,
+        741
+      ]
+    },
+    {
+      "lines": [
+        "Translate code from one",
+        "programming language to another."
+      ],
+      "source_frames": [
+        865,
+        1027
+      ],
+      "output_frames": [
+        859,
+        1021
+      ],
+      "paced_frames": [
+        741,
+        881
+      ]
+    },
+    {
+      "lines": [
+        "Use it with VS Code, too."
+      ],
+      "source_frames": [
+        1027,
+        1133
+      ],
+      "output_frames": [
+        1021,
+        1127
+      ],
+      "paced_frames": [
+        881,
+        973
+      ]
+    },
+    {
+      "lines": [
+        "Number three: DeepSeek V3."
+      ],
+      "source_frames": [
+        1133,
+        1217
+      ],
+      "output_frames": [
+        1127,
+        1211
+      ],
+      "paced_frames": [
+        973,
+        1045
+      ]
+    },
+    {
+      "lines": [
+        "671 billion total parameters."
+      ],
+      "source_frames": [
+        1217,
+        1383
+      ],
+      "output_frames": [
+        1211,
+        1369
+      ],
+      "paced_frames": [
+        1045,
+        1182
+      ]
+    },
+    {
+      "lines": [
+        "Direct links and step-by-step setup",
+        "for all three tools."
+      ],
+      "source_frames": [
+        1383,
+        1627
+      ],
+      "output_frames": [
+        1369,
+        1605
+      ],
+      "paced_frames": [
+        1182,
+        1385
+      ]
+    },
+    {
+      "lines": [
+        "I\u2019ll send the PDF in your DMs."
+      ],
+      "source_frames": [
+        1627,
+        1691
+      ],
+      "output_frames": [
+        1605,
+        1669
+      ],
+      "paced_frames": [
+        1385,
+        1440
+      ]
+    },
+    {
+      "lines": [
+        "Comment \u201cAI TOOLS\u201d."
+      ],
+      "source_frames": [
+        1691,
+        1760
+      ],
+      "output_frames": [
+        1669,
+        1738
+      ],
+      "paced_frames": [
+        1440,
+        1500
+      ]
+    }
+  ]
+}

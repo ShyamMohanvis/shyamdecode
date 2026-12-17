@@ -1,0 +1,110 @@
+{
+  "metrics": {
+    "A.mp4": {
+      "input_i": "-20.77",
+      "input_tp": "-4.08",
+      "input_lra": "2.90",
+      "input_thresh": "-31.03",
+      "output_i": "-24.36",
+      "output_tp": "-8.06",
+      "output_lra": "1.10",
+      "output_thresh": "-34.45",
+      "normalization_type": "dynamic",
+      "target_offset": "0.36"
+    },
+    "B.mp4": {
+      "input_i": "-20.77",
+      "input_tp": "-4.08",
+      "input_lra": "2.90",
+      "input_thresh": "-31.03",
+      "output_i": "-24.36",
+      "output_tp": "-8.06",
+      "output_lra": "1.10",
+      "output_thresh": "-34.45",
+      "normalization_type": "dynamic",
+      "target_offset": "0.36"
+    },
+    "C.mp4": {
+      "input_i": "-20.77",
+      "input_tp": "-4.08",
+      "input_lra": "2.90",
+      "input_thresh": "-31.03",
+      "output_i": "-24.36",
+      "output_tp": "-8.06",
+      "output_lra": "1.10",
+      "output_thresh": "-34.45",
+      "normalization_type": "dynamic",
+      "target_offset": "0.36"
+    },
+    "Mastering_Trial.wav": {
+      "input_i": "-16.83",
+      "input_tp": "-1.62",
+      "input_lra": "2.80",
+      "input_thresh": "-27.30",
+      "output_i": "-24.33",
+      "output_tp": "-9.13",
+      "output_lra": "1.00",
+      "output_thresh": "-34.42",
+      "normalization_type": "dynamic",
+      "target_offset": "0.33"
+    }
+  },
+  "events": [
+    {
+      "id": "codegeex.code_transform",
+      "source_frame": 902,
+      "global_frame": 896,
+      "local_frame": 71,
+      "seconds": 2.3666666666666667,
+      "B_peak_ms": 125.0,
+      "C_peak_ms": 1.58,
+      "trim_start": 0.16483333333333333,
+      "peak_db": -18,
+      "fade_in": 0.0008,
+      "fade_out": 0.1
+    },
+    {
+      "id": "codegeex.test_pass",
+      "source_frame": 1060,
+      "global_frame": 1054,
+      "local_frame": 229,
+      "seconds": 7.633333333333334,
+      "B_peak_ms": 5.42,
+      "C_peak_ms": 1.35,
+      "trim_start": 0.1054375,
+      "peak_db": -20,
+      "fade_in": 0.0008,
+      "fade_out": 0.215
+    }
+  ],
+  "protected_source_hashes": {
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\sound-review-v3\\A.mp4": "cad3e340d5a8e98357a762d2fcde0ad683fc2d98f13a4ac7d9ac75b24d03f6e3",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\sound-review-v3\\Attribution.txt": "e3feb1b26c6a6eb1a0525046065d69f9220a75c52d487a3e73bcb6d0c3d2a406",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\sound-review-v3\\B.mp4": "f5acd609624b83c117b84e1e5245ac1a5657f5389d825f7cce6331bb9c3c9a97",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\sound-review-v3\\license-manifest.json": "ed22b2b317eaa3977410f533a69412b9b9e3ee0370c9f529cd624b7586c39495",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\sound-review-v3\\metrics.json": "247185d63bab65a3f47164821825b1c0f4085672eec06ebaa819b5d59d36249e",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\sound-review-v3\\Mixed.wav": "0f185fe67b6a83daacfb12ac76c7742e7a12cd24353f0f5e96187d1258edf094",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\sound-review-v3\\Narration.wav": "218deb8942fb3a0d4d6629c19d5dc3563d6d1ae052ea6fc8145ae1934e577c57",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\sound-review-v3\\SFX.wav": "d608454be63e0f3f630a236b81a38429aaadfea9ca7355fe43eb4ccd4633e8da",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\sound-review-v3\\sound-cues.json": "b4852f87849884282b9bdd1a07d1f9203c84856de36b2cfc32bf288944f7d651",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\sound-review-v3\\Sound_QA_and_Compatibility.md": "55d6e57d57ae130fc3d8d35191dd8787f0275ad76562401b20f0efa1b1661d8d",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\quality-review-v3\\Before_After.png": "50b1f264718ab4f71ca99e5477ba3cb2498dafa4a559be0c3cf0eca2ef44a0b3",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\quality-review-v3\\caption-cues.json": "409d63da948f21d906be88c956fbc2b9b311ac2949606dc66ff9026acd3b8812",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\quality-review-v3\\Decoded_boundaries.png": "3a5c6d871fbe8ec3c4e406b7208bffc7e18333ec4ad52a32e1503d2261fbe9b9",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\quality-review-v3\\edit-decisions.json": "9c0e95a06024cb85cdfefad87f181223274a89eed8f0ff660951df2173976020",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\quality-review-v3\\edited-alignment.json": "eeb24640db39db7d7e805c5fa362320ee01cd724f2f081f3063e53d4ca370370",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\quality-review-v3\\EP002_Pause_Repaired_Review.mp4": "6a0e9599650f1b6be4777d95485b627b1a289146f2269797a07e0f578c485c2b",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\quality-review-v3\\overview.png": "aae3b10260f578d5fd87042a93b73ede085644215b3ec07c7c66cfcd2eff02bb",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\quality-review-v3\\Quality_Report.md": "02541e6e85d24cdfdff64172d03a972e06d81cc864084fb3c804a9029a9e18db",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\quality-review-v3\\regression.json": "226ea1576de6fef3f53f4a05a338cab83b90b66ead48559b12d7cec739a8cf5d",
+    "D:\\AI Reel\\ai-reels-studio\\assets\\sound\\keyboard-v1\\manifest.json": "ed22b2b317eaa3977410f533a69412b9b9e3ee0370c9f529cd624b7586c39495",
+    "D:\\AI Reel\\ai-reels-studio\\assets\\sound\\keyboard-v1\\medium.mp3": "0d77e862bf86e23525154344b1131446261d686d1a5f361d1528d10c22d357b2",
+    "D:\\AI Reel\\ai-reels-studio\\assets\\sound\\keyboard-v1\\soft.mp3": "a347dc90986db8b8ee90fc01b0657501b3f549e04545c1743bf1a0623e7d279e",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\exact-transcript-review\\narration\\cc7d341b1233038dc6e5acdd96dc155710c51d982ba7d014495d48f6ae0c33fe\\listening.wav": "f8b517879f92216592fb27d246e77dc5725e3d21ff90cff63bed23bbd4ca8015",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\exact-transcript-review\\narration\\cc7d341b1233038dc6e5acdd96dc155710c51d982ba7d014495d48f6ae0c33fe\\original.mp3": "30d8c215590ff2587af229b982b55206616539e77e32747a3249914a69a17a1b",
+    "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\exact-transcript-review\\narration\\cc7d341b1233038dc6e5acdd96dc155710c51d982ba7d014495d48f6ae0c33fe\\timing.json": "0523c2697cadfd6220dafc58d84cf6f227d6f2670a27a549818756c92876ccff"
+  },
+  "outro_peak": 9.747374463131564e-09,
+  "C_decode_correlation": 0.9999870320156976,
+  "mastering_correlation": 0.9996519546519835
+}

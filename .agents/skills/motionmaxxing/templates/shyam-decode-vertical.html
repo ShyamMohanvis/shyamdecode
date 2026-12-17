@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shyam Decode — 1080x1920 Vertical Editorial Template (Motionmaxxing)</title>
+<meta name="viewport" content="width=1080, height=1920">
+<!-- RUNTIME PATHS: copy this file to <project>/index.html and runtime/ to <project>/runtime/ (or point at ../../runtime/).
+     fonts.css loads Inter Variable (SIL OFL 1.1) relative to itself. -->
+<link rel="stylesheet" href="../runtime/fonts.css">
+<style>
+/* SHYAM_WARM_RED_EDITORIAL_V2 locked tokens (brand/shyam_decode_editorial_v2/brand_tokens.json) */
+:root {
+  --cream-base: #ECD794;
+  --cream-surface: #F8E8BF;
+  --shadow-tan: #D2B97D;
+  --red-primary: #AE0805;
+  --red-deep: #930000;
+  --ink-dark: #240806;
+  --ink-muted: #5E3A30;
+  --gold-accent: #EBAF1E;
+  --green-accent: #168A35;
+  --font: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000;
+}
+#main {
+  position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden;
+  font-family: var(--font); color: var(--ink-dark);
+  background: var(--cream-base);
+}
+
+/* Tactile paper plates: 100% clean, ZERO decorative ghost lettering */
+.plate-cream {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 72% 48% at 50% 42%, #F6E6AF 0%, #ECD794 58%, #DFC67C 100%);
+}
+.plate-red {
+  position: absolute; inset: 0; color: var(--cream-surface);
+  background:
+    radial-gradient(ellipse 68% 46% at 50% 42%, #C41410 0%, #AE0805 56%, #7D0402 100%);
+}
+#paperGrain {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  opacity: 0.045; mix-blend-mode: multiply; pointer-events: none; z-index: 45;
+}
+.scene { position: absolute; inset: 0; overflow: hidden; }
+.cam { position: absolute; inset: 0; }
+#gl { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; pointer-events: none; z-index: 15; }
+
+/* Strict Vertical Zones (1080x1920): Headline 160..340 | Hero 380..1340 | Gap 1340..1515 | Sub 1517..1643 | Rail 1750 */
+.headline-zone {
+  position: absolute; left: 72px; top: 170px; width: 936px; text-align: center;
+  font-weight: 850; font-size: 74px; line-height: 84px; letter-spacing: -0.03em;
+  white-space: pre; z-index: 25;
+}
+.hero-zone {
+  position: absolute; left: 60px; top: 380px; width: 960px; height: 940px; z-index: 20;
+}
+.editorial-card {
+  border-radius: 24px; background: var(--cream-surface);
+  border: 3px solid var(--ink-dark);
+  box-shadow: 10px 16px 0 var(--shadow-tan);
+}
+.editorial-card-dark {
+  border-radius: 24px; background: #2D0B09;
+  border: 3px solid var(--gold-accent);
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.38);
+}
+
+/* Latin Hinglish Subtitle Banner (cy = 1580, >= 175px clear below Hero Y=1340) */
+.sub-banner {
+  position: absolute; left: 60px; top: 1525px; width: 960px; height: 110px;
+  border-radius: 22px; background: rgba(36, 8, 6, 0.96);
+  border: 2px solid var(--gold-accent);
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  padding: 0 32px; z-index: 50;
+  font-family: "Segoe UI", var(--font); font-size: 34px; font-weight: 700; line-height: 1.25;
+  color: var(--cream-surface);
+}
+.sub-banner .hi { color: var(--gold-accent); }
+
+/* Footer Navigation Rail (Y = 1750) + @shyam.decode handle (Y = 1785) */
+.footer-rail {
+  position: absolute; left: 290px; top: 1744px; width: 500px; height: 76px; z-index: 50;
+}
+.rail-track {
+  position: absolute; left: 40px; top: 8px; width: 420px; height: 4px; border-radius: 2px;
+  background: rgba(36, 8, 6, 0.22);
+}
+.rail-dots {
+  position: absolute; left: 40px; top: 1px; width: 420px; display: flex; justify-content: space-between;
+}
+.rail-dot {
+  width: 18px; height: 18px; border-radius: 50%; background: var(--shadow-tan);
+}
+.rail-dot.on { background: var(--red-primary); transform: scale(1.22); }
+.footer-handle {
+  position: absolute; left: 0; top: 38px; width: 500px; text-align: center;
+  font-size: 22px; font-weight: 700; letter-spacing: 0.01em; color: var(--ink-dark);
+}
+.on-red .rail-track { background: rgba(248, 232, 191, 0.26); }
+.on-red .rail-dot { background: rgba(248, 232, 191, 0.35); }
+.on-red .rail-dot.on { background: var(--gold-accent); }
+.on-red .footer-handle { color: var(--cream-surface); }
+
+/* Interactive CTA input (M.type + M.cursor + M.press) */
+.cta-box {
+  position: absolute; left: 90px; top: 470px; width: 900px; height: 610px;
+  padding: 44px; border-radius: 28px;
+  background: var(--cream-surface); color: var(--ink-dark);
+  border: 3px solid var(--gold-accent); box-shadow: 0 28px 64px rgba(0, 0, 0, 0.36);
+}
+.cta-input-row {
+  position: relative; margin-top: 28px; height: 112px; border-radius: 56px;
+  background: #FFFFFF; border: 3px solid var(--ink-dark);
+  display: flex; align-items: center; padding: 0 20px 0 36px;
+}
+.cta-typed {
+  position: relative; font-size: 46px; font-weight: 800; color: var(--ink-dark); white-space: pre;
+}
+.cta-caret {
+  position: absolute; top: 24px; width: 5px; height: 60px; background: var(--red-primary); border-radius: 3px;
+}
+.cta-post-btn {
+  position: absolute; right: 16px; top: 16px; width: 170px; height: 76px; border-radius: 38px;
+  background: var(--red-primary); color: var(--cream-surface);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px; font-weight: 800;
+}
+#cursor { position: absolute; left: 0; top: 0; overflow: visible; z-index: 55; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="main">
+  <!-- SVG Paper Grain -->
+  <svg id="paperGrain" viewBox="0 0 1080 1920" preserveAspectRatio="none" aria-hidden="true">
+    <filter id="grainF"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="7"/></filter>
+    <rect width="100%" height="100%" filter="url(#grainF)"/>
+  </svg>
+
+  <!-- BEAT 1: RED HOOK (Frame-0 3:4 safe inside X:90..990, Y:300..1580) -->
+  <section id="s1" class="scene plate-red">
+    <div id="h1" class="headline-zone" style="top:330px;color:#F8E8BF">Phone Mic To Studio</div>
+    <div class="hero-zone" style="top:540px;height:740px">
+      <div id="hookCard" class="editorial-card" data-ui="true" style="position:absolute;left:90px;top:40px;width:780px;height:420px;padding:38px">
+        <div style="font-size:32px;font-weight:800;color:#AE0805">1-Click AI Audio Clean</div>
+        <div id="hookVal" style="margin-top:26px;font-size:138px;font-weight:900;line-height:1;color:#240806">0</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEAT 2: CREAM PROOF / 3D HERO -->
+  <section id="s2" class="scene plate-cream" style="visibility:hidden">
+    <div id="h2" class="headline-zone" style="color:#240806">Free Studio Clarity</div>
+  </section>
+
+  <!-- BEAT 3: RED CTA -->
+  <section id="s3" class="scene plate-red" style="visibility:hidden">
+    <div id="h3" class="headline-zone" style="color:#F8E8BF">Follow + Comment</div>
+    <div id="ctaBox" class="cta-box" data-ui="true">
+      <div style="font-size:34px;font-weight:800;color:#AE0805">Direct Link In DM</div>
+      <div class="cta-input-row">
+        <div id="ctaTyped" class="cta-typed">AUDIO</div>
+        <div id="ctaCaret" class="cta-caret"></div>
+        <div id="ctaPost" class="cta-post-btn">POST</div>
+      </div>
+    </div>
+    <svg id="cursor" width="38" height="54" viewBox="0 0 32 46" style="visibility:hidden">
+      <path d="M0 0 L0 38 L10 29 L17 45 L25 41 L18 26 L31 26 Z" fill="#240806" stroke="#F8E8BF" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+    </svg>
+  </section>
+
+  <!-- Shared 3D Hero Layer (optional; driven on Beat 2 only) -->
+  <canvas id="gl"></canvas>
+
+  <!-- Persistent Latin Hinglish Subtitle Banner (cy = 1580) -->
+  <div id="subBanner" class="sub-banner" data-ui="true">
+    <span id="sub0">Abhi jo aawaz sun rahe ho, wo <span class="hi">RAW MIC</span> hai!</span>
+    <span id="sub1" style="display:none">Aur ye wahi clip, <span class="hi">1-CLICK AI</span> ke baad!</span>
+    <span id="sub2" style="display:none">Follow karke comment karo <span class="hi">AUDIO</span>.</span>
+  </div>
+
+  <!-- 3-Stage Editorial Footer Rail + @shyam.decode -->
+  <div id="footerRail" class="footer-rail on-red">
+    <div class="rail-track"></div>
+    <div class="rail-dots">
+      <div id="dot0" class="rail-dot on"></div>
+      <div id="dot1" class="rail-dot"></div>
+      <div id="dot2" class="rail-dot"></div>
+    </div>
+    <div class="footer-handle">@shyam.decode</div>
+  </div>
+</div>
+
+<script src="../runtime/vendor/gsap.min.js"></script>
+<script src="../runtime/motion.js"></script>
+<script>
+const M = Motion.film({ fps: 30, duration: 15, width: 1080, height: 1920, clock: 'smooth' });
+
+// Beat 1 (0..150 f): Kinetic headline + count + motion into cut
+M.words('#h1', { at: 0, mech: 'rise', dist: 64, gaps: [4, 3, 5], frames: 12, smear: true, accent: { color: '#EBAF1E', frames: 18, word: -1 } });
+M.enter('#hookCard', { at: 4, frames: 12, ease: 'softLand', from: { y: 48, scale: 0.94 } });
+M.count('#hookVal', { at: 24, from: 20000, to: 0, frames: 28, format: (v) => 'Rs ' + Math.round(v).toLocaleString('en-IN') });
+
+// Beat 2 (150..320 f): Cream editorial world + 3D hero disc
+M.cut(150, { hide: ['#s1', '#sub0'], show: ['#s2', '#gl', '#sub1'] });
+M.words('#h2', { at: 150, mech: 'rise', dist: 56, gaps: [5, 4], frames: 12, smear: true, accent: { color: '#AE0805', frames: 20, word: 0 } });
+M.hero3d('#gl', {
+  envMap: 'studio', toneMapping: 'neutral', exposure: 1.12,
+  key: { position: [-4, 6, 7], intensity: 2.3 },
+  rim: { position: [5, 3, -5], intensity: 3.4 },
+  ground: { y: -1.8, opacity: 0.28 },
+  camera: { fov: 30, position: [0, 0.25, 11.2], target: [0, -0.15, 0] },
+  objects: [
+    { id: 'disc', kind: 'coin', radius: 1.75, thickness: 0.34, material: 'brandPlastic', color: '#AE0805' },
+    { id: 'ring', kind: 'coin', radius: 1.25, thickness: 0.40, material: 'satin', color: '#EBAF1E' },
+  ],
+  state: (t, o, { key }) => ({
+    objects: {
+      disc: {
+        visible: t >= M.f(150) && t < M.f(320),
+        rotation: key(t, [[M.f(150), [0.35, -1.4, 0.15]], [M.f(182), [0.15, -0.35, 0.04], 'snapSettle'], [M.f(320), [0.08, 0.15, 0], 'cruise']]),
+      },
+      ring: {
+        visible: t >= M.f(150) && t < M.f(320),
+        rotation: key(t, [[M.f(150), [0.35, -1.4, 0.15]], [M.f(182), [0.15, -0.35, 0.04], 'snapSettle'], [M.f(320), [0.08, 0.15, 0], 'cruise']]),
+      },
+    },
+  }),
+});
+
+// Beat 3 (320..450 f): Interactive Comment CTA (M.type + M.cursor + M.press)
+M.cut(320, { hide: ['#s2', '#gl', '#sub1'], show: ['#s3', '#sub2'] });
+M.words('#h3', { at: 320, mech: 'rise', dist: 50, gaps: [4, 4], frames: 11, accent: { color: '#EBAF1E', frames: 16, word: -1 } });
+M.type('#ctaTyped', { at: 336, style: 'compose', seed: 7, caret: '#ctaCaret', caretGap: 6, accentNewest: { color: '#AE0805', frames: 2 } });
+M.cursor('#cursor', { keys: [[355, 980, 1280, 2.8, -22], [385, 860, 680, 1.0, 0]], ease: 'glide' });
+M.press('#cursor', '#ctaPost', { at: 392, cursorDepth: 0.82, targetDepth: 0.86, lag: 1, frames: 3, release: true });
+
+window.__ready = Motion.loaded().then(() => { if (/selftest/.test(location.search)) Motion.selfTest(M, { samples: 24 }); });
+</script>
+</body>
+</html>

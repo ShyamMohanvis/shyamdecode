@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "brand": "1.0.0",
+  "id": "ep003-gta-final",
+  "mode": "narrated",
+  "fps": 30,
+  "screen_language": "en",
+  "script": "script.txt",
+  "approvals": {
+    "script": "approved"
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "headline": "Long gameplay to short clips",
+      "component": "illustration",
+      "illustration": "reset-splash",
+      "palette": "blue",
+      "spoken": "दो",
+      "purpose": "Long gameplay to short clips",
+      "visual": "reset-splash",
+      "support": "Original simulation",
+      "action": "Long gameplay to short clips",
+      "transition": "Spoken cue",
+      "audio_cue": "Viraj narration",
+      "understanding": "Long gameplay to short clips"
+    },
+    {
+      "frame": 84,
+      "headline": "Two hours. One short.",
+      "component": "illustration",
+      "illustration": "reset-problem",
+      "palette": "coral",
+      "spoken": "और",
+      "purpose": "Two hours. One short.",
+      "visual": "reset-problem",
+      "support": "Original simulation",
+      "action": "Two hours. One short.",
+      "transition": "Spoken cue",
+      "audio_cue": "Viraj narration",
+      "understanding": "Two hours. One short."
+    },
+    {
+      "frame": 150,
+      "headline": "See the result",
+      "component": "illustration",
+      "illustration": "gta-export",
+      "palette": "teal",
+      "spoken": "पहले",
+      "purpose": "See the result",
+      "visual": "gta-export",
+      "support": "Original simulation",
+      "action": "See the result",
+      "transition": "Spoken cue",
+      "audio_cue": "Viraj narration",
+      "understanding": "See the result"
+    },
+    {
+      "frame": 334,
+      "headline": "Three moments",
+      "component": "illustration",
+      "illustration": "gta-detection",
+      "palette": "blue",
+      "spoken": "इस",
+      "purpose": "Three moments",
+      "visual": "gta-detection",
+      "support": "Original simulation",
+      "action": "Three moments",
+      "transition": "Spoken cue",
+      "audio_cue": "Viraj narration",
+      "understanding": "Three moments"
+    },
+    {
+      "frame": 453,
+      "headline": "Select. Crop. Export.",
+      "component": "illustration",
+      "illustration": "reset-demo",
+      "palette": "violet",
+      "spoken": "हमने",
+      "purpose": "Select. Crop. Export.",
+      "visual": "reset-demo",
+      "support": "Original simulation",
+      "action": "Select. Crop. Export.",
+      "transition": "Spoken cue",
+      "audio_cue": "Viraj narration",
+      "understanding": "Select. Crop. Export."
+    },
+    {
+      "frame": 573,
+      "headline": "The open-source tool",
+      "component": "illustration",
+      "illustration": "reset-project",
+      "palette": "blue",
+      "spoken": "SharkyClips",
+      "purpose": "The open-source tool",
+      "visual": "reset-project",
+      "support": "Original simulation",
+      "action": "The open-source tool",
+      "transition": "Spoken cue",
+      "audio_cue": "Viraj narration",
+      "understanding": "The open-source tool"
+    },
+    {
+      "frame": 800,
+      "headline": "Check the crop",
+      "component": "illustration",
+      "illustration": "reset-check",
+      "palette": "teal",
+      "spoken": "लेकिन",
+      "purpose": "Check the crop",
+      "visual": "reset-check",
+      "support": "Original simulation",
+      "action": "Check the crop",
+      "transition": "Spoken cue",
+      "audio_cue": "Viraj narration",
+      "understanding": "Check the crop"
+    },
+    {
+      "frame": 928,
+      "headline": "Get the setup guide",
+      "component": "illustration",
+      "illustration": "reset-cta",
+      "palette": "amber",
+      "spoken": "Setup",
+      "purpose": "Get the setup guide",
+      "visual": "reset-cta",
+      "support": "Original simulation",
+      "action": "Get the setup guide",
+      "transition": "Spoken cue",
+      "audio_cue": "Viraj narration",
+      "understanding": "Get the setup guide"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 62,
+      "lines": [
+        "Two hours of GTA 6 gameplay…"
+      ]
+    },
+    {
+      "start": 84,
+      "end": 128,
+      "lines": [
+        "And you need one vertical clip?"
+      ]
+    },
+    {
+      "start": 150,
+      "end": 183,
+      "lines": [
+        "See the result first."
+      ]
+    },
+    {
+      "start": 205,
+      "end": 319,
+      "lines": [
+        "A short clip from a long recording,",
+        "straight to 9:16."
+      ]
+    },
+    {
+      "start": 334,
+      "end": 446,
+      "lines": [
+        "Local simulation: audio peaks",
+        "flagged three moments."
+      ]
+    },
+    {
+      "start": 453,
+      "end": 558,
+      "lines": [
+        "We picked one and exported",
+        "a vertical MP4."
+      ]
+    },
+    {
+      "start": 573,
+      "end": 638,
+      "lines": [
+        "SharkyClips is open source."
+      ]
+    },
+    {
+      "start": 640,
+      "end": 792,
+      "lines": [
+        "It can shortlist highlights",
+        "and export captioned vertical clips."
+      ]
+    },
+    {
+      "start": 800,
+      "end": 910,
+      "lines": [
+        "If the crop misses the action,",
+        "the clip is useless."
+      ]
+    },
+    {
+      "start": 928,
+      "end": 957,
+      "lines": [
+        "Want the setup guide?"
+      ]
+    },
+    {
+      "start": 972,
+      "end": 1058,
+      "lines": [
+        "Comment GTA",
+        "for the setup guide and link."
+      ]
+    }
+  ],
+  "narration": "narration/34f5fdb51ce52369c3704c924df1290984ce991c1b213d9ed7ca650b70293def/listening.wav"
+}

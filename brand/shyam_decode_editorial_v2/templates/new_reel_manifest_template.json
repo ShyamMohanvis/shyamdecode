@@ -1,0 +1,46 @@
+{
+  "schema_version": "2",
+  "style_id": "SHYAM_WARM_RED_EDITORIAL_V2",
+  "episode_id": "REPLACE",
+  "title": "REPLACE",
+  "platforms": [
+    "instagram_reels",
+    "youtube_shorts"
+  ],
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "audio": {
+    "source_file": "REPLACE_WITH_VERIFIED_VO_PATH",
+    "sha256": "FILL_AFTER_HASH",
+    "lock_original_spoken_dialogue": true,
+    "word_alignment": "REQUIRES_MEASUREMENT"
+  },
+  "primary_overlays": [
+    "REPLACE_WITH_EXACT_USER_SUPPLIED_LINES"
+  ],
+  "claims_status": "NEEDS_FACT_CHECK",
+  "reference_video": "brand/shyam_decode_editorial_v2/reference_source_landscape.mp4",
+  "scenes": [
+    {
+      "id": "S01",
+      "in_sec": 0,
+      "out_sec": 5,
+      "plate": "cream",
+      "voiceover": "REPLACE EXACT",
+      "overlay_ids": [
+        0
+      ],
+      "visual_action": "ONE CLEAR ACTION",
+      "verified_asset_ids": [],
+      "chapter_stage": 0
+    }
+  ],
+  "release": {
+    "script_locked": true,
+    "studio_style_default": true,
+    "qa_report_path": "REPLACE"
+  }
+}

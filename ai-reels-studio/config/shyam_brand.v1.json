@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "name": "Shyam Decode",
+  "canvas": [720, 1280],
+  "fps": 30,
+  "type": {"family": "Nirmala UI", "file": "Nirmala.ttc", "headline": 76, "emphasis": 88, "label": 32, "caption": 38, "handle": 63},
+  "palette": {"ink": "#0A0F1A", "neutral": "#F4EBD4", "secondary": "#17253E", "accent": "#83BBFF", "warning": "#FF9E9A", "highlight": "#FFCE73", "caption_text": "#F3F6FF", "caption_bg": "#080D18", "blue": "#102543", "green": "#112C24", "violet": "#24183E", "teal": "#0E3039", "amber": "#302615", "coral": "#382028"},
+  "layout": {"safe": [46, 98, 659, 1210], "hero": [54, 280, 650, 960], "annotation": [54, 820, 650, 966], "caption": [62, 1040, 632, 1189], "phone_width": 360, "overlay_simulation": [[663, 565, 720, 1110], [0, 1200, 720, 1280]]},
+  "motion": {"enter": [12, "out"], "exit": [9, "in"], "reveal": [16, "out"], "connect": [10, "smooth"], "transform": [16, "smooth"], "dock": [18, "smooth"], "emphasize": [8, "out"], "reframe": [14, "smooth"], "settle": [9, "out"], "hold": [1, "linear"]},
+  "outro": {"handle": "@shyam.decode", "duration_frames": 72, "pre_roll_frames": 9, "reveal": "reveal", "approved_sound": null}
+}

@@ -1,0 +1,141 @@
+{
+  "rules_version": "2.0",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "safe_zone": {
+    "top": 180,
+    "bottom": 832,
+    "left": 48,
+    "right": 632
+  },
+  "colors": {
+    "ink": "#0E1117",
+    "paper": "#F4EBD4",
+    "text_ivory": "#F5F2EB",
+    "text_ink": "#10141D",
+    "coral": "#FF5A36",
+    "emerald": "#0B6E59",
+    "muted_light": "#8A909D",
+    "muted_dark": "#606674"
+  },
+  "factual_checks": {
+    "original_headline_assertion": {
+      "text": "WHY 82% OF TECH REELS FLOP",
+      "status": "UNSUPPORTED_CREATOR_HEURISTIC",
+      "publication_gate": "BLOCKED_PENDING_SCRIPT_CORRECTION",
+      "proposed_script_replacement": "WHY TECH REELS DROP VIEWERS",
+      "note": "Replaced on canvas with factually sound headline 'WHY TECH REELS DROP VIEWERS' and direct disclosure 'ILLUSTRATIVE RETENTION MODEL'. Release gated pending editorial script correction."
+    },
+    "proof_first_guarantee": {
+      "status": "EDITORIAL_HYPOTHESIS",
+      "note": "Presented as an editorial storytelling principle rather than an algorithmic guarantee."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01-retention-cliff",
+      "type": "causal_diagram",
+      "claim": "Illustrative retention model: 0:03 preamble cliff drop",
+      "viewer_takeaway": "Early preamble drops retention",
+      "evidence": "illustrative_approved",
+      "claim_status": "SCRIPT_LOCKED_PENDING_REVIEW",
+      "subject_id": "retention-cliff-geometry",
+      "template_id": "editorial-cliff",
+      "duration_frames": 90,
+      "readable_hold_ms": 1467,
+      "safe_zone_profile": "ig_reels_review",
+      "motion_justification": "Animate single retention curve to show the exact 0:03 preamble cliff drop, then hold static",
+      "events": [
+        {
+          "id": "unmask-headline",
+          "purpose": "Introduce the investigative retention analysis headline",
+          "object_id": "headline-text",
+          "effect": "crop-reveal",
+          "role": "secondary",
+          "start_frame": 0,
+          "duration_frames": 12
+        },
+        {
+          "id": "draw-cliff-drop",
+          "purpose": "Visualize 100% to 18% cliff drop occurring at the 0:03 preamble mark on the illustrative model",
+          "object_id": "retention-path",
+          "effect": "transform",
+          "role": "primary",
+          "start_frame": 12,
+          "duration_frames": 24,
+          "long_motion_reason": "continuous drawing of retention telemetry path across timeline"
+        },
+        {
+          "id": "reveal-drop-annotation",
+          "purpose": "Display the exact -82% drop metric on the hypothetical model",
+          "object_id": "drop-callout",
+          "effect": "crop-reveal",
+          "role": "secondary",
+          "start_frame": 36,
+          "duration_frames": 10
+        }
+      ]
+    },
+    {
+      "id": "s02-editorial-fix",
+      "type": "editorial_type",
+      "claim": "Front-loading the outcome stabilizes retention before explanation begins",
+      "viewer_takeaway": "Restructure the sequence: PROOF FIRST, MECHANICS SECOND, CONTEXT THIRD",
+      "evidence": "illustrative_approved",
+      "claim_status": "APPROVED_EDITORIAL_RULE",
+      "subject_id": "structural-shift",
+      "template_id": "editorial-inversion",
+      "duration_frames": 120,
+      "readable_hold_ms": 2033,
+      "safe_zone_profile": "ig_reels_review",
+      "motion_justification": "Hard cut to warm cream paper followed by simplified single-action PROOF reorder to front",
+      "events": [
+        {
+          "id": "cut-reveal-solution",
+          "purpose": "Present the foundational editorial rule: front-load outcome",
+          "object_id": "rule-headline",
+          "effect": "line-highlight",
+          "role": "secondary",
+          "start_frame": 0,
+          "duration_frames": 10
+        },
+        {
+          "id": "reorder-proof-to-front",
+          "purpose": "Move PROOF card along clear lower transit lane to Slot 1 while Mechanics & Context slide right (0.0 px^2 collision)",
+          "object_id": "narrative-blocks",
+          "effect": "transform",
+          "role": "primary",
+          "start_frame": 25,
+          "duration_frames": 24,
+          "long_motion_reason": "simplified single-card transit and slot shift to prevent all typographic collisions"
+        },
+        {
+          "id": "reveal-takeaway-panel",
+          "purpose": "Sequential reveal of takeaway principle followed by 2.033s static reading hold",
+          "object_id": "takeaway-card",
+          "effect": "crop-reveal",
+          "role": "secondary",
+          "start_frame": 59,
+          "duration_frames": 6
+        }
+      ]
+    },
+    {
+      "id": "s03-approved-outro",
+      "type": "static_evidence",
+      "claim": "Channel identity @shyam.decode",
+      "viewer_takeaway": "Follow for code-driven editorial motion engineering",
+      "evidence": "verified_demo",
+      "claim_status": "BRAND_LOCKED",
+      "source_ref": "config/shyam_brand.v1.json",
+      "subject_id": "channel-outro",
+      "template_id": "shared-outro",
+      "duration_frames": 30,
+      "readable_hold_ms": 1000,
+      "safe_zone_profile": "ig_reels_review",
+      "motion_justification": "Approved left-to-right mask reveal for handle; strictly silent per brand audio config",
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "shared_import": "PASS",
+  "compatibility_inventory": "PASS",
+  "canonical_integrity": {
+    "status": "PASS",
+    "exit_code": 0,
+    "command": [
+      "C:\\Python315\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "tests.test_skills_integrity",
+      "-q"
+    ]
+  },
+  "claude_sync": {
+    "status": "PASS",
+    "exit_code": 0,
+    "command": [
+      "C:\\Python315\\python.exe",
+      "-B",
+      "tools/sync_claude_skills.py"
+    ]
+  },
+  "security_fixtures": {
+    "status": "PASS",
+    "exit_code": 0,
+    "command": [
+      "C:\\Python315\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "tests.test_provider_boundary",
+      "-q"
+    ]
+  },
+  "python_regression": {
+    "status": "PASS",
+    "exit_code": 0,
+    "command": [
+      "C:\\Python315\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-q"
+    ]
+  },
+  "typescript": {
+    "status": "PASS",
+    "exit_code": 0,
+    "command": [
+      "node",
+      "node_modules/typescript/bin/tsc",
+      "--noEmit"
+    ]
+  },
+  "eslint": {
+    "status": "PASS",
+    "exit_code": 0,
+    "command": [
+      "node",
+      "node_modules/eslint/bin/eslint.js",
+      "src",
+      "--ext",
+      ".ts,.tsx"
+    ]
+  },
+  "motion_preflight": {
+    "status": "PASS",
+    "exit_code": 0,
+    "command": [
+      "node",
+      "tools/lint-motion.mjs",
+      "production/scene-manifest.json",
+      "src"
+    ]
+  }
+}

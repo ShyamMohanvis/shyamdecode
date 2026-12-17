@@ -1,0 +1,8 @@
+# EP007 release checks
+
+- The Lindisfarne raid is dated to 793. The dragon imagery comes from language attributed to the Anglo-Saxon Chronicle. The borrowed footage shows an illustration. [English Heritage](https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/)
+- The uploaded Reel shows a player at 9:13 / 20:04 and displays a montage of documentary examples. These images establish what the upload depicts. The complete documentary, its production workflow and the displayed channel totals were not independently verified.
+- The script's free-workflow claim remains open. Claude Code access depends on the plan or account, and the image model and compute can incur costs. The upload's setup visuals do not establish eligibility. [Claude pricing](https://claude.com/pricing) · [Claude Code plan access](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan) · [Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- Kokoro weights are open under Apache 2.0. Installation success and hosting costs depend on the environment. FreeGPT in the script does not identify a unique version or provider, so its availability and rights remain unverified. [Kokoro model card](https://huggingface.co/hexgrad/Kokoro-82M)
+- Viewer geography can affect CPM. Switching to English does not establish a US audience, a particular CPM or higher creator earnings. [YouTube ad revenue analytics](https://support.google.com/youtube/answer/9314357)
+- The setup guide and prompts exist as a local artifact. Verify the episode's intended comment delivery and public access before release. Rights to republish the cropped source illustrations and screen captures also require confirmation.

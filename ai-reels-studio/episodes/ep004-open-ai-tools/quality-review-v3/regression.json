@@ -1,0 +1,24 @@
+{
+  "before_frames": 1841,
+  "after_frames": 1819,
+  "source_narration_seconds": 58.65360544217687,
+  "cuts": [
+    [
+      641,
+      647
+    ],
+    [
+      1285,
+      1293
+    ],
+    [
+      1442,
+      1450
+    ]
+  ],
+  "word_count": 157,
+  "tested_word_correlations": 157,
+  "minimum_correlation": 0.9998436348965838,
+  "peak_dbfs": -2.99121230840683,
+  "all_retained_frames_pixel_identical": true
+}

@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "python_tests": 60,
+  "fingerprint": "01d112af25cebdc303b07357164be6d591a891f2183944874d62779fa535aca9",
+  "fingerprint_scope": {
+    "src/provider_boundary.py": "6d3ffc760c804debc6bcb44417aca96368c79f767a3795cfe6673e338f15c9c0",
+    "src/overhaul/editorial/speech.py": "4981e6e2f143c287ee57cc163d374994b69f83f53a12520ddc28caf2c2956476",
+    "src/overhaul/narration.py": "8af94610c744586b166a2376816c2fc42e38fd84f4413f8d5f1d51bd3a29d8d0",
+    "src/generate_voice_elevenlabs.py": "25c0b8348b853e77b78a07cd4d178ed018735bf695b822e0c823147beaa2a2b8",
+    "scripts/check_voices.py": "0af22dc827de07bbea85786df92e7d93d7a1f85b9b5c80b07b90bc4d8875e842",
+    "tools/import_narration.py": "9a88dea542db073831abc722a4a269a7c4ecf18783076ab0fec7efe622b5645f",
+    "tools/verify_cross_agent.py": "1204b43a050389cc4342ffb44d55d5fd6eb11aacde8c08bd610826c14a0668d4",
+    "tests/test_manual_narration_import.py": "adaa7cadf556c2d865129bf01a0c49135c95b28eddb48f645f3bc8417fb59aa4",
+    "skills-lock.json": "79ae71e0b05a89620cadbc3ec807a5987c25be19758b9c1f63a368a3be45bee8",
+    "AGENTS.md": "b6fd9435925e5de56d549f4936d231d7e1be5207ad78c75030207b1fe36bdaed",
+    "CLAUDE.md": "557af170ef705eddaf1f93506a10e966eba9731a8df57baa180305cbec13115d"
+  },
+  "runs": [
+    {
+      "shared_import": "PASS",
+      "compatibility_inventory": "PASS",
+      "canonical_integrity": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "C:\\Python315\\python.exe",
+          "-B",
+          "-m",
+          "unittest",
+          "tests.test_skills_integrity",
+          "-q"
+        ]
+      },
+      "claude_sync": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "C:\\Python315\\python.exe",
+          "-B",
+          "tools/sync_claude_skills.py"
+        ]
+      },
+      "security_fixtures": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "C:\\Python315\\python.exe",
+          "-B",
+          "-m",
+          "unittest",
+          "tests.test_provider_boundary",
+          "-q"
+        ]
+      },
+      "python_regression": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "C:\\Python315\\python.exe",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-q"
+        ]
+      },
+      "typescript": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "node",
+          "node_modules/typescript/bin/tsc",
+          "--noEmit"
+        ]
+      },
+      "eslint": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "node",
+          "node_modules/eslint/bin/eslint.js",
+          "src",
+          "--ext",
+          ".ts,.tsx"
+        ]
+      },
+      "motion_preflight": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "node",
+          "tools/lint-motion.mjs",
+          "production/scene-manifest.json",
+          "src"
+        ]
+      },
+      "readiness": {
+        "offline": "PASS",
+        "authorized_synthesis": "BLOCKED",
+        "runtime_activation": "BLOCKED",
+        "agent_native_security": "NOT_VERIFIED",
+        "media_recovery": "NOT_VERIFIED"
+      }
+    },
+    {
+      "shared_import": "PASS",
+      "compatibility_inventory": "PASS",
+      "canonical_integrity": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "C:\\Python315\\python.exe",
+          "-B",
+          "-m",
+          "unittest",
+          "tests.test_skills_integrity",
+          "-q"
+        ]
+      },
+      "claude_sync": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "C:\\Python315\\python.exe",
+          "-B",
+          "tools/sync_claude_skills.py"
+        ]
+      },
+      "security_fixtures": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "C:\\Python315\\python.exe",
+          "-B",
+          "-m",
+          "unittest",
+          "tests.test_provider_boundary",
+          "-q"
+        ]
+      },
+      "python_regression": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "C:\\Python315\\python.exe",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-q"
+        ]
+      },
+      "typescript": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "node",
+          "node_modules/typescript/bin/tsc",
+          "--noEmit"
+        ]
+      },
+      "eslint": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "node",
+          "node_modules/eslint/bin/eslint.js",
+          "src",
+          "--ext",
+          ".ts,.tsx"
+        ]
+      },
+      "motion_preflight": {
+        "status": "PASS",
+        "exit_code": 0,
+        "command": [
+          "node",
+          "tools/lint-motion.mjs",
+          "production/scene-manifest.json",
+          "src"
+        ]
+      },
+      "readiness": {
+        "offline": "PASS",
+        "authorized_synthesis": "BLOCKED",
+        "runtime_activation": "BLOCKED",
+        "agent_native_security": "NOT_VERIFIED",
+        "media_recovery": "NOT_VERIFIED"
+      }
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "words": 188,
+  "caption_cues": [
+    {
+      "start": 0.0,
+      "end": 2.975,
+      "lines": [
+        "भाई ऐसी animated",
+        "history documentary"
+      ]
+    },
+    {
+      "start": 3.206,
+      "end": 4.647,
+      "lines": [
+        "वो भी बीस-बीस",
+        "मिनट की।"
+      ]
+    },
+    {
+      "start": 5.683999999999999,
+      "end": 7.3790000000000004,
+      "lines": [
+        "Summer 793."
+      ]
+    },
+    {
+      "start": 8.382666666666667,
+      "end": 10.276666666666667,
+      "lines": [
+        "Ships came out",
+        "of the open sea."
+      ]
+    },
+    {
+      "start": 10.507666666666667,
+      "end": 11.494666666666667,
+      "lines": [
+        "The monks wrote of"
+      ]
+    },
+    {
+      "start": 11.494666666666667,
+      "end": 13.120666666666667,
+      "lines": [
+        "fiery dragons",
+        "in the sky."
+      ]
+    },
+    {
+      "start": 14.095666666666666,
+      "end": 15.186666666666667,
+      "lines": [
+        "Claude code से free में"
+      ]
+    },
+    {
+      "start": 15.186666666666667,
+      "end": 16.452666666666666,
+      "lines": [
+        "बना सकते हो तुम भी।"
+      ]
+    },
+    {
+      "start": 17.125666666666667,
+      "end": 18.077666666666666,
+      "lines": [
+        "आओ बताता हूं।"
+      ]
+    },
+    {
+      "start": 19.22666666666667,
+      "end": 21.258666666666667,
+      "lines": [
+        "उससे पहले video को",
+        "like जरूर कर देना।"
+      ]
+    },
+    {
+      "start": 21.258666666666667,
+      "end": 22.349666666666668,
+      "lines": [
+        "तुम्हें तो पता ही है कि"
+      ]
+    },
+    {
+      "start": 22.349666666666668,
+      "end": 23.824666666666666,
+      "lines": [
+        "ऐसी animated",
+        "documentaries"
+      ]
+    },
+    {
+      "start": 23.824666666666666,
+      "end": 25.148666666666667,
+      "lines": [
+        "कितनी viral जा रही है"
+      ]
+    },
+    {
+      "start": 25.228666666666665,
+      "end": 27.016666666666666,
+      "lines": [
+        "और उनके views",
+        "और subscribers"
+      ]
+    },
+    {
+      "start": 27.016666666666666,
+      "end": 28.352666666666668,
+      "lines": [
+        "millions में जा रहे हैं।"
+      ]
+    },
+    {
+      "start": 28.834333333333337,
+      "end": 29.786333333333335,
+      "lines": [
+        "और एक pro tip"
+      ]
+    },
+    {
+      "start": 29.786333333333335,
+      "end": 31.667333333333335,
+      "lines": [
+        "अगर तुम English में",
+        "narration डालोगे"
+      ]
+    },
+    {
+      "start": 31.690333333333335,
+      "end": 32.97933333333334,
+      "lines": [
+        "तो ये US में चलने के"
+      ]
+    },
+    {
+      "start": 32.97933333333334,
+      "end": 34.348333333333336,
+      "lines": [
+        "chances बढ़ जाते हैं"
+      ]
+    },
+    {
+      "start": 34.348333333333336,
+      "end": 35.96333333333334,
+      "lines": [
+        "जिससे CPM ज्यादा होगा"
+      ]
+    },
+    {
+      "start": 36.22933333333334,
+      "end": 38.45933333333333,
+      "lines": [
+        "और पैसा ज्यादा",
+        "मिल सकता है।"
+      ]
+    },
+    {
+      "start": 38.906666666666666,
+      "end": 39.81266666666667,
+      "lines": [
+        "अब इसको बनाने के लिए"
+      ]
+    },
+    {
+      "start": 39.81266666666667,
+      "end": 41.032666666666664,
+      "lines": [
+        "चाहिए तीन चीजें।"
+      ]
+    },
+    {
+      "start": 41.25266666666666,
+      "end": 42.51866666666667,
+      "lines": [
+        "एक तो Claude code,"
+      ]
+    },
+    {
+      "start": 42.54066666666667,
+      "end": 44.422666666666665,
+      "lines": [
+        "एक voice model",
+        "जैसे कि Kokoro"
+      ]
+    },
+    {
+      "start": 44.68866666666666,
+      "end": 45.919666666666664,
+      "lines": [
+        "जो कि Claude",
+        "खुद install"
+      ]
+    },
+    {
+      "start": 45.919666666666664,
+      "end": 46.593666666666664,
+      "lines": [
+        "कर लेता है"
+      ]
+    },
+    {
+      "start": 46.81366666666666,
+      "end": 48.13766666666667,
+      "lines": [
+        "और ये बिल्कुल free है"
+      ]
+    },
+    {
+      "start": 48.40366666666667,
+      "end": 50.07566666666666,
+      "lines": [
+        "और तीसरी चीज है कोई"
+      ]
+    },
+    {
+      "start": 50.07566666666666,
+      "end": 51.434666666666665,
+      "lines": [
+        "image generation",
+        "model"
+      ]
+    },
+    {
+      "start": 51.71933333333333,
+      "end": 53.84433333333333,
+      "lines": [
+        "जैसे कि FreeGPT",
+        "या Gemini"
+      ]
+    },
+    {
+      "start": 54.29266666666667,
+      "end": 56.97466666666667,
+      "lines": [
+        "तुम्हारे हिसाब से जो",
+        "तुम्हें use करना हो"
+      ]
+    },
+    {
+      "start": 57.318,
+      "end": 59.223,
+      "lines": [
+        "और बस अब तुम",
+        "video बना सकते हो।"
+      ]
+    },
+    {
+      "start": 59.50666666666666,
+      "end": 61.526666666666664,
+      "lines": [
+        "इसकी पूरी",
+        "stepwise guide"
+      ]
+    },
+    {
+      "start": 61.526666666666664,
+      "end": 62.88566666666667,
+      "lines": [
+        "और prompts",
+        "मैंने इस guide"
+      ]
+    },
+    {
+      "start": 62.88566666666667,
+      "end": 64.07066666666667,
+      "lines": [
+        "में डाल के रखे हैं।"
+      ]
+    },
+    {
+      "start": 64.58066666666666,
+      "end": 65.85766666666667,
+      "lines": [
+        "इसके लिए",
+        "comment कर देना"
+      ]
+    },
+    {
+      "start": 65.85766666666667,
+      "end": 67.2512925170068,
+      "lines": [
+        "और मुझे follow",
+        "कर लो यार।"
+      ]
+    }
+  ],
+  "original_voice_seconds": 68.68462585034014,
+  "edited_voice_seconds": 67.2512925170068,
+  "fps": 30,
+  "frames": 2018,
+  "scenes": [
+    {
+      "start_frame": 0,
+      "end_frame": 96,
+      "title": "HISTORY IN MOTION",
+      "source_excerpt": [
+        0.55,
+        3.03,
+        "634:284:44:294"
+      ]
+    },
+    {
+      "start_frame": 96,
+      "end_frame": 171,
+      "title": "RUNTIME ON SCREEN",
+      "source_excerpt": [
+        1.3,
+        2.95,
+        "632:76:44:576"
+      ]
+    },
+    {
+      "start_frame": 171,
+      "end_frame": 251,
+      "title": "SUMMER 793",
+      "source_excerpt": [
+        6.25,
+        7.72,
+        "624:384:48:448"
+      ]
+    },
+    {
+      "start_frame": 251,
+      "end_frame": 315,
+      "title": "SHIPS AT SEA",
+      "source_excerpt": [
+        3.88,
+        5.35,
+        "624:384:48:448"
+      ]
+    },
+    {
+      "start_frame": 315,
+      "end_frame": 423,
+      "title": "FIERY DRAGONS",
+      "source_excerpt": [
+        8.02,
+        10.08,
+        "624:384:48:448"
+      ]
+    },
+    {
+      "start_frame": 423,
+      "end_frame": 514,
+      "title": "CLAUDE CODE",
+      "source_excerpt": [
+        29.78,
+        30.02,
+        "620:358:50:282"
+      ]
+    },
+    {
+      "start_frame": 514,
+      "end_frame": 577,
+      "title": "HOW IT’S MADE",
+      "source_excerpt": null
+    },
+    {
+      "start_frame": 577,
+      "end_frame": 638,
+      "title": "LIKE THE VIDEO",
+      "source_excerpt": null
+    },
+    {
+      "start_frame": 638,
+      "end_frame": 865,
+      "title": "ANIMATED HISTORY",
+      "source_excerpt": [
+        16.56,
+        19.66,
+        "658:390:31:289"
+      ]
+    },
+    {
+      "start_frame": 865,
+      "end_frame": 951,
+      "title": "ENGLISH NARRATION",
+      "source_excerpt": null
+    },
+    {
+      "start_frame": 951,
+      "end_frame": 1030,
+      "title": "AUDIENCE GEOGRAPHY",
+      "source_excerpt": null
+    },
+    {
+      "start_frame": 1030,
+      "end_frame": 1167,
+      "title": "CPM CAN VARY",
+      "source_excerpt": null
+    },
+    {
+      "start_frame": 1167,
+      "end_frame": 1238,
+      "title": "THREE TOOLS",
+      "source_excerpt": null
+    },
+    {
+      "start_frame": 1238,
+      "end_frame": 1276,
+      "title": "CLAUDE CODE",
+      "source_excerpt": [
+        29.75,
+        30.06,
+        "620:358:50:282"
+      ]
+    },
+    {
+      "start_frame": 1276,
+      "end_frame": 1452,
+      "title": "KOKORO",
+      "source_excerpt": [
+        30.5,
+        33.36,
+        "626:224:46:220"
+      ]
+    },
+    {
+      "start_frame": 1452,
+      "end_frame": 1629,
+      "title": "IMAGE GENERATION",
+      "source_excerpt": [
+        38.51,
+        39.82,
+        "644:544:38:197"
+      ]
+    },
+    {
+      "start_frame": 1629,
+      "end_frame": 1720,
+      "title": "PICK YOUR MODEL",
+      "source_excerpt": null
+    },
+    {
+      "start_frame": 1720,
+      "end_frame": 1785,
+      "title": "BUILD THE VIDEO",
+      "source_excerpt": [
+        39.93,
+        41.09,
+        "572:430:73:195"
+      ]
+    },
+    {
+      "start_frame": 1785,
+      "end_frame": 1937,
+      "title": "THE STEPWISE GUIDE",
+      "source_excerpt": null
+    },
+    {
+      "start_frame": 1937,
+      "end_frame": 2018,
+      "title": "COMMENT BELOW",
+      "source_excerpt": null
+    }
+  ],
+  "cuts": [
+    [
+      16,
+      25
+    ],
+    [
+      148,
+      151
+    ],
+    [
+      233,
+      237
+    ],
+    [
+      866,
+      870
+    ],
+    [
+      1173,
+      1178
+    ],
+    [
+      1567,
+      1571
+    ],
+    [
+      1644,
+      1649
+    ],
+    [
+      1743,
+      1748
+    ],
+    [
+      1815,
+      1819
+    ]
+  ],
+  "decisions": [
+    {
+      "before": "भाई",
+      "after": "ऐसी",
+      "gap_seconds": 1.114,
+      "removed_frames": [
+        16,
+        25
+      ],
+      "decision": "shorten quiet interior"
+    },
+    {
+      "before": "की।",
+      "after": "Summer",
+      "gap_seconds": 1.277,
+      "removed_frames": [
+        148,
+        151
+      ],
+      "decision": "shorten quiet interior"
+    },
+    {
+      "before": "793.",
+      "after": "Ships",
+      "gap_seconds": 1.277,
+      "removed_frames": [
+        233,
+        237
+      ],
+      "decision": "shorten quiet interior"
+    },
+    {
+      "before": "sky.",
+      "after": "Claude",
+      "gap_seconds": 1.115,
+      "removed_frames": null,
+      "decision": "retain: protected hold or insufficient quiet, static interior"
+    },
+    {
+      "before": "भी।",
+      "after": "आओ",
+      "gap_seconds": 0.813,
+      "removed_frames": null,
+      "decision": "retain: protected hold or insufficient quiet, static interior"
+    },
+    {
+      "before": "हूं।",
+      "after": "उससे",
+      "gap_seconds": 1.289,
+      "removed_frames": null,
+      "decision": "retain: protected hold or insufficient quiet, static interior"
+    },
+    {
+      "before": "हैं।",
+      "after": "और",
+      "gap_seconds": 0.755,
+      "removed_frames": [
+        866,
+        870
+      ],
+      "decision": "shorten quiet interior"
+    },
+    {
+      "before": "है।",
+      "after": "अब",
+      "gap_seconds": 0.754,
+      "removed_frames": [
+        1173,
+        1178
+      ],
+      "decision": "shorten quiet interior"
+    },
+    {
+      "before": "model",
+      "after": "जैसे",
+      "gap_seconds": 0.558,
+      "removed_frames": [
+        1567,
+        1571
+      ],
+      "decision": "shorten quiet interior"
+    },
+    {
+      "before": "Gemini",
+      "after": "तुम्हारे",
+      "gap_seconds": 0.755,
+      "removed_frames": [
+        1644,
+        1649
+      ],
+      "decision": "shorten quiet interior"
+    },
+    {
+      "before": "हो",
+      "after": "और",
+      "gap_seconds": 0.65,
+      "removed_frames": [
+        1743,
+        1748
+      ],
+      "decision": "shorten quiet interior"
+    },
+    {
+      "before": "हो।",
+      "after": "इसकी",
+      "gap_seconds": 0.557,
+      "removed_frames": [
+        1815,
+        1819
+      ],
+      "decision": "shorten quiet interior"
+    },
+    {
+      "before": "हैं।",
+      "after": "इसके",
+      "gap_seconds": 0.65,
+      "removed_frames": null,
+      "decision": "retain: protected hold or insufficient quiet, static interior"
+    }
+  ],
+  "provider_credits": "371",
+  "listening": "NOT VERIFIED",
+  "publication": "BLOCKED",
+  "decoded_word_windows": 188,
+  "minimum_word_correlation": 0.9997096306382807,
+  "caption_phone_width_px": 360
+}

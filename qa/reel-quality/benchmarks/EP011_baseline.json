@@ -1,0 +1,194 @@
+{
+  "schema": "reelqa/2",
+  "episode": "EP011",
+  "video": "EP011_V15_hook_test.mp4",
+  "video_sha256": "1ae637c2f42a77972feabce4c323c3ce1fb88b05ddd77d591473cc1200da3167",
+  "policy_sha256": "dc426eded9a61994d974f214713393e073f88fd0677c4f97993c7baeec1d39d9",
+  "policy_version": "2.0.0",
+  "engine_sha256": "0d6f0871adb90694422c17d09f6dce2cd40491034ff38a5a8be8891933ef5b31",
+  "caption_sha256": null,
+  "review_sha256": null,
+  "checks": [
+    {
+      "id": "dimensions",
+      "status": "PASS",
+      "detail": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "id": "frame_rate",
+      "status": "PASS",
+      "detail": 30.0
+    },
+    {
+      "id": "duration",
+      "status": "PASS",
+      "detail": 27.0
+    },
+    {
+      "id": "encoding",
+      "status": "PASS",
+      "detail": [
+        "h264",
+        "yuv420p"
+      ]
+    },
+    {
+      "id": "audio_present",
+      "status": "PASS",
+      "detail": "Audio stream"
+    },
+    {
+      "id": "av_drift",
+      "status": "PASS",
+      "detail": {
+        "start_delta": 0.0,
+        "end_delta": 0.0,
+        "max_delta": 0.0
+      }
+    },
+    {
+      "id": "video_decode",
+      "status": "PASS",
+      "detail": {
+        "decoded": 810,
+        "container_frames": 810,
+        "error": ""
+      }
+    },
+    {
+      "id": "black_frames",
+      "status": "PASS",
+      "detail": {
+        "count": 0,
+        "first_indices": []
+      }
+    },
+    {
+      "id": "audio_decode",
+      "status": "PASS",
+      "detail": "FFmpeg loudness pass"
+    },
+    {
+      "id": "loudness",
+      "status": "PASS",
+      "detail": -15.55
+    },
+    {
+      "id": "true_peak",
+      "status": "PASS",
+      "detail": -0.97
+    },
+    {
+      "id": "caption_readability",
+      "status": "UNKNOWN",
+      "detail": "Provide exact rendered captions as SRT; ASR transcript alone is not rendered captions."
+    },
+    {
+      "id": "hook_proof",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "claim_evidence",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "real_execution",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "narration_complete",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "caption_alignment",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "caption_render_match",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "mobile_layout",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "motion_purpose",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "brand_consistency",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "audio_listening",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "privacy_rights",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "cta_fulfillment",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    }
+  ],
+  "metrics": {
+    "duration": 27.0,
+    "fps": 30.0,
+    "decoded_frames": 810,
+    "black_frames": 0,
+    "audio": {
+      "lufs": -15.55,
+      "true_peak_dbtp": -0.97,
+      "stream_hash": "SHA256=70b1be0260d9bdf5a8990b3483515785f015fb6a65ee8c4606484289af9c08c5"
+    },
+    "motion": {
+      "sample_interval": 0.5,
+      "sample_intervals": 53,
+      "low_change_fraction": 0.7735849056603774,
+      "major_changes": 11,
+      "review_holds": [
+        [
+          4.5,
+          7.0
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.5,
+          13.0
+        ],
+        [
+          20.0,
+          22.5
+        ],
+        [
+          24.5,
+          26.5
+        ]
+      ],
+      "note": "Pixel differences are diagnostic only. Intentional holds and meaningful motion need review."
+    },
+    "captions": {}
+  },
+  "release": "BLOCKED",
+  "audience_validation": "UNTESTED",
+  "review_note": "PASS review entries are human/agent attestations with evidence, not independent proof."
+}

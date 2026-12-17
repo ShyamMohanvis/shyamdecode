@@ -1,0 +1,25 @@
+{
+  "frames": 1819,
+  "fps": 30,
+  "width": 540,
+  "height": 960,
+  "dry_audio_hash": "SHA256=fc5ba244c7b0a77538c1b6e89821cac77ba2b4aa63f60462417004d35e862c40",
+  "identical_codegeex_frames": 302,
+  "untouched_hook_cta_outro": true,
+  "captions_and_headers_exact_all_frames": true,
+  "protected_C": "See CodeGeeX_regression.json",
+  "motion": {
+    "549-577": {
+      "old_changing_pairs": 28,
+      "new_changing_pairs": 26
+    },
+    "757-776": {
+      "old_changing_pairs": 17,
+      "new_changing_pairs": 17
+    },
+    "1211-1276": {
+      "old_changing_pairs": 65,
+      "new_changing_pairs": 51
+    }
+  }
+}

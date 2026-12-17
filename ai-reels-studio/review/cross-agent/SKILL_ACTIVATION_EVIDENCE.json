@@ -1,0 +1,200 @@
+{
+  "used": 0,
+  "limit": 63,
+  "billing": {
+    "Codex": "ChatGPT login observed; included-only usage NOT_VERIFIED",
+    "Claude": "First-party CLI signed out",
+    "Antigravity": "Included-only usage NOT_VERIFIED"
+  },
+  "results": [
+    {
+      "agent": "Antigravity",
+      "skill": "shyam-audio-editor",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Antigravity",
+      "skill": "shyam-motion-director",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Antigravity",
+      "skill": "shyam-reels-scripting",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Antigravity",
+      "skill": "shyam-reference-motion",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Antigravity",
+      "skill": "shyam-release-gate",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Antigravity",
+      "skill": "shyam-sound-qa",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Antigravity",
+      "skill": "shyam-visual-qa",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Codex",
+      "skill": "shyam-audio-editor",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Codex",
+      "skill": "shyam-motion-director",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Codex",
+      "skill": "shyam-reels-scripting",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Codex",
+      "skill": "shyam-reference-motion",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Codex",
+      "skill": "shyam-release-gate",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Codex",
+      "skill": "shyam-sound-qa",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Codex",
+      "skill": "shyam-visual-qa",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Claude",
+      "skill": "shyam-audio-editor",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Claude",
+      "skill": "shyam-motion-director",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Claude",
+      "skill": "shyam-reels-scripting",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Claude",
+      "skill": "shyam-reference-motion",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Claude",
+      "skill": "shyam-release-gate",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Claude",
+      "skill": "shyam-sound-qa",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    },
+    {
+      "agent": "Claude",
+      "skill": "shyam-visual-qa",
+      "manual": "NOT_VERIFIED",
+      "automatic": "NOT_VERIFIED",
+      "negative": "NOT_VERIFIED",
+      "body": "NOT_VERIFIED",
+      "fixture": "NOT_VERIFIED"
+    }
+  ]
+}

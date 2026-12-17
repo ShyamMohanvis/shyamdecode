@@ -1,0 +1,22 @@
+{
+  "A": {
+    "input_i": -20.77,
+    "input_tp": -4.08,
+    "input_lra": 2.9,
+    "source_correlation": 0.9999878906797299
+  },
+  "B": {
+    "input_i": -20.77,
+    "input_tp": -4.08,
+    "input_lra": 2.9,
+    "source_correlation": 0.9999878481118789
+  },
+  "codegeex.code_transform": {
+    "sfx_minus_voice_rms_db": -28.38567543029785
+  },
+  "codegeex.test_pass": {
+    "sfx_minus_voice_rms_db": -26.944602966308594
+  },
+  "duration_seconds": 10.066666666666666,
+  "wall_seconds": 10.791767699993216
+}

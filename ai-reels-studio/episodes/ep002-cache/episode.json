@@ -1,0 +1,16 @@
+{
+  "schema": 1, "brand": "1.0.0", "id": "ep002-cache", "fps": 30,
+  "script": "script.txt", "mode": "silent-proof", "proof_frames": 135,
+  "screen_language": "en",
+  "approvals": {"script": "approved", "storyboard": "approved"},
+  "beats": [
+    {"frame": 0, "spoken": "Why does a repeat request come back faster?", "purpose": "hook", "visual": "Large question with a fast route and a slow route", "support": "One yellow request marker", "headline": "Same request.|Faster reply?", "action": "Hold the question then follow the request", "transition": "Switch to the mechanism at the answer", "audio_cue": "No audio in this design sample", "understanding": "The second request can work differently", "component": "question", "palette": "blue", "labels": ["Request", "Compute", "Result"]},
+    {"frame": 58, "spoken": "A cache can reuse a result it already has.", "purpose": "explain and resolve", "visual": "Cutaway shelf with a stored result", "support": "Same request marker takes the short route", "headline": "Cache hit|Reuse the result", "action": "Move the marker down to the stored copy", "transition": "Cut after the short route is understood", "audio_cue": "No audio in this design sample", "understanding": "Reuse can avoid repeating the computation", "component": "illustration", "palette": "green", "illustration": "cache-shelf"}
+  ],
+  "objects": [{"id": "request", "shape": "disc", "color": "highlight", "radius": 25, "xy": [185, 710]}],
+  "events": [
+    {"frame": 62, "object": "request", "meaning": "The repeated request routes to the saved result", "to": {"xy": [360, 710]}, "motion": "connect"},
+    {"frame": 76, "object": "request", "meaning": "The request reaches the saved-result branch", "to": {"xy": [360, 685]}, "motion": "dock"}
+  ],
+  "captions": [{"start": 0, "end": 57, "lines": ["Why does a repeat request", "come back faster?"], "accent": 1}, {"start": 58, "end": 134, "lines": ["A cache can reuse", "a result it already has."], "accent": 1}]
+}

@@ -1,0 +1,37 @@
+एक AI team जो तुम्हारा workflow चलाए। एक coding assistant जो तुम्हारा time बचाए। और एक AI model जिसके weights तुम खुद download कर सकते हो।
+
+ये तीन tools हर developer को एक बार ज़रूर देखने चाहिए!
+
+Number one — ChatDev.
+
+सोचो, तुम्हारे पास app का idea है, लेकिन पूरा workflow अकेले manage करना है।
+
+ChatDev 2.0 में visual canvas पर अलग-अलग AI agents को जोड़ सकते हो।
+
+एक planning करे, दूसरा design, तीसरा coding में help करे और चौथा testing में।
+
+यानी एक ही screen पर पूरा multi-agent workflow!
+
+Number two — CodeGeeX.
+
+VS Code में काम करते हो? तो ये interesting है।
+
+Code suggestions और completion के अलावा, ये programming languages के बीच code translate करने में भी help कर सकता है।
+
+जैसे Python का function — JavaScript में!
+
+बस generated code को test करना मत भूलना।
+
+Number three — DeepSeek V3.
+
+ये कोई simple coding extension नहीं, बल्कि एक बड़ा AI language model है।
+
+इसमें 671 billion total parameters हैं, लेकिन हर token के लिए सिर्फ़ कुछ expert groups activate होते हैं।
+
+और इसके original model weights download भी कर सकते हो।
+
+तीनों के official links और setup checklist चाहिए?
+
+Comment करो “AI TOOLS”.
+
+और ये Reel अपने developer दोस्त को ज़रूर भेजना!

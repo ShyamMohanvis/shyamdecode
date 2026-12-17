@@ -1,0 +1,20 @@
+{
+  "episode": "EP018",
+  "window_hours": 48,
+  "placement": "Instagram Reels",
+  "population_definition": "REPLACE with comparable test cohort",
+  "metric_definition": "REPLACE with exact Insights metric definitions and source",
+  "duration_seconds": null,
+  "reach": null,
+  "plays": null,
+  "total_watch_seconds": null,
+  "shares": null,
+  "saves": null,
+  "eligible_comments": null,
+  "confirmed_resource_dms": null,
+  "experiment_id": "REPLACE with experiment ID",
+  "variant_id": "REPLACE with variant ID",
+  "media_id": "REPLACE with platform post ID",
+  "video_sha256": null,
+  "source_sha256": null
+}

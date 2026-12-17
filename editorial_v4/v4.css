@@ -1,0 +1,362 @@
+/* Editorial Motion V4 — Shyam Decode Design System (1080x1920 Vertical)
+ * Preserves Warm Cream (#ECD794 / #F8E8BF) & Deep Red (#AE0805 / #930000) editorial identity
+ * while eliminating static footer chrome, equal-width dual-card splits, and dead canvas voids.
+ */
+:root {
+  --v4-cream: #ECD794;
+  --v4-ivory: #F8E8BF;
+  --v4-cream-shadow: #D2B97D;
+  --v4-red: #AE0805;
+  --v4-red-deep: #7B0504;
+  --v4-ink: #240806;
+  --v4-gold: #EBAF1E;
+  --v4-green: #168A35;
+  --v4-code-bg: #160A09;
+  --v4-code-border: rgba(235, 175, 30, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: var(--v4-cream);
+  color: var(--v4-ink);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.v4-viewport {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  transform-origin: center center;
+}
+
+.v4-reactive-bg {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1920px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.v4-plate {
+  position: absolute;
+  inset: 0;
+  transition: none;
+}
+
+.v4-plate--cream {
+  background: transparent;
+  color: var(--v4-ink);
+}
+
+.v4-plate--red {
+  background: transparent;
+  color: var(--v4-ivory);
+}
+
+.v4-paper-tile {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1920px;
+  pointer-events: none;
+  opacity: 0.16;
+  background-repeat: repeat;
+}
+
+.v4-scene {
+  position: absolute;
+  inset: 0;
+  visibility: visible;
+  opacity: 1;
+  overflow: hidden;
+  z-index: 5;
+}
+
+.v4-camera-rig {
+  position: absolute;
+  inset: 0;
+  transform-origin: 540px 840px;
+  will-change: transform;
+}
+
+/* Header zone: concise punchy eyebrow + kinetic headline inside safe margins */
+.v4-header {
+  position: absolute;
+  top: 108px;
+  left: 64px;
+  right: 64px;
+  z-index: 30;
+  text-align: center;
+}
+
+.v4-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 22px;
+  border-radius: 999px;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.v4-plate--cream .v4-eyebrow {
+  background: rgba(174, 8, 5, 0.12);
+  color: var(--v4-red);
+  border: 2px solid rgba(174, 8, 5, 0.35);
+}
+
+.v4-plate--red .v4-eyebrow {
+  background: rgba(248, 232, 191, 0.14);
+  color: var(--v4-gold);
+  border: 2px solid rgba(235, 175, 30, 0.45);
+}
+
+.v4-headline {
+  font-family: "Arial Black", "Segoe UI", sans-serif;
+  font-size: 62px;
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.6px;
+  text-transform: uppercase;
+}
+
+.v4-headline-mask {
+  display: block;
+  overflow: hidden;
+}
+
+.v4-headline-line {
+  display: inline-block;
+}
+
+.v4-accent-red {
+  color: var(--v4-red);
+}
+
+.v4-accent-gold {
+  color: var(--v4-gold);
+}
+
+.v4-accent-green {
+  color: var(--v4-green);
+}
+
+/* Main Hero Stage: spans generous Y=345..1470 so there are NO dead voids */
+.v4-stage {
+  position: absolute;
+  top: 345px;
+  left: 52px;
+  width: 976px;
+  height: 1120px;
+  z-index: 20;
+}
+
+/* Hero 3D backing layer */
+.v4-hero3d-host {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.v4-stage-fg {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+}
+
+/* Frosted editorial glass cards & multi-depth hardware surfaces */
+.v4-browser {
+  width: 100%;
+  border-radius: 28px;
+  background: linear-gradient(165deg, rgba(255, 251, 240, 0.97) 0%, rgba(246, 231, 189, 0.96) 100%);
+  border: 2px solid rgba(36, 8, 6, 0.28);
+  box-shadow:
+    0 34px 80px rgba(24, 6, 5, 0.28),
+    inset 0 2px 0 rgba(255, 255, 255, 0.85);
+  overflow: hidden;
+  color: var(--v4-ink);
+}
+
+.v4-plate--red .v4-browser {
+  border: 2px solid rgba(255, 224, 140, 0.52);
+  box-shadow:
+    0 36px 90px rgba(10, 2, 2, 0.48),
+    inset 0 2px 0 rgba(255, 255, 255, 0.9);
+}
+
+.v4-browser-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 24px;
+  background: linear-gradient(90deg, #F4E4B8 0%, #EAD397 100%);
+  border-bottom: 1.5px solid rgba(36, 8, 6, 0.14);
+}
+
+.v4-dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+}
+
+.v4-url-pill {
+  flex: 1;
+  background: #FFFDF5;
+  border: 2px solid rgba(36, 8, 6, 0.14);
+  border-radius: 12px;
+  padding: 9px 18px;
+  font-family: Consolas, "Cascadia Mono", monospace;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--v4-ink);
+}
+
+.v4-terminal {
+  width: 100%;
+  border-radius: 24px;
+  background: var(--v4-code-bg);
+  border: 3px solid var(--v4-code-border);
+  box-shadow: 0 26px 65px rgba(18, 4, 4, 0.42);
+  color: #F8E8BF;
+  font-family: Consolas, "Cascadia Mono", monospace;
+  overflow: hidden;
+}
+
+.v4-terminal-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: #230E0D;
+  border-bottom: 2px solid rgba(235, 175, 30, 0.22);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--v4-gold);
+}
+
+.v4-terminal-body {
+  position: relative;
+  padding: 24px 26px;
+  font-size: 26px;
+  line-height: 1.55;
+}
+
+.v4-code-line {
+  display: flex;
+  gap: 16px;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+.v4-code-line.is-active {
+  background: rgba(235, 175, 30, 0.18);
+  border-left: 5px solid var(--v4-gold);
+}
+
+.v4-tok-kw { color: #FF7B72; font-weight: 700; }
+.v4-tok-str { color: #7EE787; }
+.v4-tok-key { color: #F5B82E; }
+.v4-tok-num { color: #79C0FF; }
+
+/* Animated cursor */
+.v4-cursor {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  pointer-events: none;
+  z-index: 45;
+  transform: translate(-4px, -4px);
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35));
+}
+
+.v4-click-ring {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  margin-left: -13px;
+  margin-top: -13px;
+  border-radius: 50%;
+  border: 4px solid var(--v4-red);
+  pointer-events: none;
+  z-index: 44;
+  opacity: 0;
+}
+
+/* Hinglish Voice-Synced Caption Pill: strictly exempt reading anchor at cy=1580 */
+.v4-caption-pill {
+  position: absolute;
+  left: 56px;
+  right: 56px;
+  top: 1516px;
+  min-height: 112px;
+  padding: 18px 30px;
+  border-radius: 24px;
+  background: rgba(36, 8, 6, 0.94);
+  border: 3px solid var(--v4-gold);
+  box-shadow: 0 20px 44px rgba(18, 4, 4, 0.38);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+  font-size: 35px;
+  font-weight: 800;
+  line-height: 1.24;
+  color: var(--v4-ivory);
+  z-index: 80;
+}
+
+.v4-cap-hi {
+  color: var(--v4-gold);
+}
+
+/* Resolved Outro Handle — only visible on CTA / Outro beats, NOT persistent footer chrome */
+.v4-outro-handle {
+  margin-top: 28px;
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 999px;
+  background: var(--v4-ivory);
+  color: var(--v4-red);
+  font-family: "Arial Black", sans-serif;
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 0.6px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.v4-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 14px;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.v4-big-stat {
+  font-family: "Arial Black", sans-serif;
+  font-size: 112px;
+  font-weight: 900;
+  line-height: 0.98;
+  letter-spacing: -2px;
+}

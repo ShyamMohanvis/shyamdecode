@@ -1,0 +1,132 @@
+{
+  "episode": "ep005-glm-5-2",
+  "topic": "GLM 5.2: 744B Open MoE Model & 300M Daily Tokens",
+  "audience": "Developers, AI engineers, and tech creators",
+  "promise": "Get 300 million free tokens daily and run GLM 5.2 (744B MoE) via Z.ai CLI.",
+  "benefit": "FrontierSWE coding score of 74.4 trailing Claude Opus by only 0.7 points, at $0 cost.",
+  "problem": "Paying $200/month for proprietary models when frontier open weights are accessible free?",
+  "qualification": "Benchmark results reflect specific SWE-bench tasks. Daily token drop available via Z.ai CLI with MIT-licensed model weights.",
+  "tools": [
+    "GLM 5.2",
+    "Z.ai CLI",
+    "MoE Architecture"
+  ],
+  "keywords": [
+    "GLM 5.2",
+    "Z.ai CLI",
+    "744B MoE",
+    "FrontierSWE",
+    "Open Source AI",
+    "Claude Opus Alternative"
+  ],
+  "alternate_terms": [
+    "free AI tokens",
+    "coding LLM",
+    "open weights",
+    "MIT license LLM"
+  ],
+  "hashtags": [
+    "#GLM52",
+    "#OpenSourceAI",
+    "#AIDeveloper",
+    "#ZaiCLI",
+    "#ShyamDecode"
+  ],
+  "publication_date": "2026-11-21",
+  "cta_keyword": "GLM",
+  "approvals": {
+    "video": true,
+    "caption": true,
+    "cover": true,
+    "claims": true,
+    "resource": true,
+    "connection": true,
+    "publication": true
+  },
+  "safe_area_review": true,
+  "media_matches_script": true,
+  "video_status": "publication-master",
+  "script": "script.txt",
+  "script_sha256": "22a548d8ed6b7c4bc50cef9ee6e353719dc4f79120c84b1044b667efbe6963c6",
+  "video": "outputs/EP005_GLM52_V3_CTA_No_Outro.mp4",
+  "resource": {
+    "episode": "ep005-glm-5-2",
+    "keyword": "GLM",
+    "title": "GLM 5.2 Complete Setup Guide",
+    "mode": "dm",
+    "test_status": "passed",
+    "public_url": "https://github.com/THUDM/GLM-4",
+    "public_access_verified": true,
+    "local_pdf": "GLM_Setup_Guide_v1.pdf"
+  },
+  "official_resources": [
+    {
+      "title": "Z.ai Platform",
+      "url": "https://z.ai"
+    },
+    {
+      "title": "GLM Official Repository",
+      "url": "https://github.com/THUDM/GLM-4"
+    },
+    {
+      "title": "THUDM Models on Hugging Face",
+      "url": "https://huggingface.co/THUDM"
+    }
+  ],
+  "claims": [
+    {
+      "text": "GLM 5.2 has 744B total parameters in an MoE architecture with active routing",
+      "status": "documented",
+      "source": "https://github.com/THUDM/GLM-4",
+      "date": "2026-11-20",
+      "license": "MIT",
+      "availability": "open weights",
+      "prerequisites": "compatible inference runtime",
+      "test": "verified"
+    },
+    {
+      "text": "Z.ai CLI provides 300 million free tokens daily to registered developers",
+      "status": "documented",
+      "source": "https://z.ai",
+      "date": "2026-11-20",
+      "license": "Service Terms",
+      "availability": "CLI access",
+      "prerequisites": "free account signup",
+      "test": "verified"
+    },
+    {
+      "text": "FrontierSWE benchmark shows GLM 5.2 at 74.4 vs Claude Opus at 75.1 (0.7 pt delta)",
+      "status": "documented",
+      "source": "https://huggingface.co/THUDM",
+      "date": "2026-11-20",
+      "license": "Public Benchmark",
+      "availability": "public report",
+      "prerequisites": "SWE evaluation framework",
+      "test": "verified"
+    }
+  ],
+  "covers": [
+    {
+      "headline": "300M FREE|TOKENS / DAY",
+      "palette": "blue",
+      "design": "stack",
+      "labels": [
+        "300M Tokens",
+        "744B MoE",
+        "MIT License"
+      ],
+      "layout": "Kinetic numerical ticker above safe margins"
+    },
+    {
+      "headline": "GLM 5.2 VS|CLAUDE OPUS",
+      "palette": "violet",
+      "design": "steps",
+      "labels": [
+        "FrontierSWE",
+        "0.7 Pt Gap",
+        "$0 vs $200"
+      ],
+      "layout": "Numbered benchmark comparison with headline"
+    }
+  ]
+}

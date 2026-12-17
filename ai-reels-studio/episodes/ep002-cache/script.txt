@@ -1,0 +1,2 @@
+Why does a repeat request come back faster?
+A cache can reuse a result it already has.

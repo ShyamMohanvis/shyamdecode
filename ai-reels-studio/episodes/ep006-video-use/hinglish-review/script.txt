@@ -1,0 +1,20 @@
+मैंने दो घंटे की stream से 32 clips बनाए।
+वो भी 20 मिनट से कम में।
+और देखो, हर clip पहले से vertical है।
+उसमें captions हैं।
+Facecam ऊपर है।
+और हर file का नाम उस moment के हिसाब से है।
+तो ये कैसे किया?
+GitHub पर Video Use नाम का एक free tool है।
+मैंने Claude Code खोला।
+और कहा, इसे मेरे लिए setup कर दो।
+उसने सब अपने आप install कर दिया।
+फिर मैंने stream का link paste किया।
+और कहा, सबसे अच्छे moments ढूँढो।
+और उनके clips बना दो।
+इसने पूरे दो घंटे की stream सुनी।
+करीब नौ हज़ार words, दो मिनट से कम में।
+इसने हर वो moment ढूँढा जहाँ streamer का ज़बरदस्त reaction था।
+और frame देखकर check किया कि clip सच में अच्छी है।
+20 मिनट से कम में 32 clips। और तुम्हें कुछ भी करने की ज़रूरत नहीं।
+Comment में EDIT लिखो। मैं GitHub link और setup prompt भेज दूँगा। और ऐसे videos के लिए follow करो।

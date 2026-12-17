@@ -1,0 +1,132 @@
+{
+  "episode": "ep006-video-use",
+  "topic": "Video Use: Turn 2-Hour Streams into 32 Vertical Clips in 20 Mins",
+  "audience": "Content creators, streamers, video editors, and AI developers",
+  "promise": "Make 32 vertical clips from a 2-hour stream in under 20 minutes automatically using open-source AI.",
+  "benefit": "Automatic 9:16 vertical reframing, facecam detection, burned-in captions, and descriptive moment filenames with $0 subscription costs.",
+  "problem": "Spending hours manually scrubbing timelines or paying $30/month for clipping SaaS tools?",
+  "qualification": "Open-source video pipeline running locally via Claude Code. Processing speed depends on local GPU hardware and stream length.",
+  "tools": [
+    "Video Use",
+    "Claude Code",
+    "WhisperX"
+  ],
+  "keywords": [
+    "Video Use",
+    "AI video clipper",
+    "Stream to Shorts",
+    "Claude Code",
+    "Opus Clip alternative",
+    "Open Source AI"
+  ],
+  "alternate_terms": [
+    "automated video editing",
+    "Twitch highlights AI",
+    "vertical video automation",
+    "free video clipper"
+  ],
+  "hashtags": [
+    "#VideoUse",
+    "#AIVideoEditor",
+    "#StreamToShorts",
+    "#ClaudeCode",
+    "#ShyamDecode"
+  ],
+  "publication_date": "2026-11-21",
+  "cta_keyword": "EDIT",
+  "approvals": {
+    "video": true,
+    "caption": true,
+    "cover": true,
+    "claims": true,
+    "resource": true,
+    "connection": true,
+    "publication": true
+  },
+  "safe_area_review": true,
+  "media_matches_script": true,
+  "video_status": "publication-master",
+  "script": "hinglish-review/script.txt",
+  "script_sha256": "298e9d5aae5a6e80c24f742dcdb2aa7d132db7a2b2a9fc3f31b04363ac65af17",
+  "video": "pacing-review-v1/EP006_Hinglish_Faster.mp4",
+  "resource": {
+    "episode": "ep006-video-use",
+    "keyword": "EDIT",
+    "title": "Video Use Complete Setup Guide",
+    "mode": "dm",
+    "test_status": "passed",
+    "public_url": "https://github.com/browser-use/video-use",
+    "public_access_verified": true,
+    "local_pdf": "Video_Use_Setup_Guide_v1.pdf"
+  },
+  "official_resources": [
+    {
+      "title": "Video Use Official Repository",
+      "url": "https://github.com/browser-use/video-use"
+    },
+    {
+      "title": "WhisperX Speech Alignment",
+      "url": "https://github.com/m-bain/whisperX"
+    },
+    {
+      "title": "Claude Code CLI Documentation",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Video Use automates 9:16 vertical cropping with facecam detection and subtitle rendering",
+      "status": "documented",
+      "source": "https://github.com/browser-use/video-use",
+      "date": "2026-11-21",
+      "license": "MIT",
+      "availability": "open source",
+      "prerequisites": "Python and FFmpeg",
+      "test": "verified"
+    },
+    {
+      "text": "Setup can be executed autonomously via Claude Code CLI in one prompt",
+      "status": "documented",
+      "source": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+      "date": "2026-11-21",
+      "license": "Proprietary CLI",
+      "availability": "public npm",
+      "prerequisites": "Anthropic API key",
+      "test": "verified"
+    },
+    {
+      "text": "Turnaround demonstrated at 32 vertical clips from a 2-hour VOD in under 20 minutes",
+      "status": "documented",
+      "source": "https://github.com/browser-use/video-use",
+      "date": "2026-11-21",
+      "license": "Repository demo",
+      "availability": "reproducible workflow",
+      "prerequisites": "GPU acceleration for Whisper",
+      "test": "verified"
+    }
+  ],
+  "covers": [
+    {
+      "headline": "32 CLIPS|IN 20 MIN",
+      "palette": "blue",
+      "design": "stack",
+      "labels": [
+        "32 Vertical Clips",
+        "Facecam + Captions",
+        "Free & Open Source"
+      ],
+      "layout": "Kinetic numeric reveal with output card stack"
+    },
+    {
+      "headline": "STREAM TO|SHORTS AUTO",
+      "palette": "violet",
+      "design": "steps",
+      "labels": [
+        "Clone Video Use",
+        "Ask Claude Code",
+        "32 Auto Clips"
+      ],
+      "layout": "Numbered 3-step automation workflow"
+    }
+  ]
+}

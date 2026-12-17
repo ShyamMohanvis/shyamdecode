@@ -1,0 +1,47 @@
+{
+  "titles": [
+    "Make 20-Minute Viral AI History Documentaries with Claude Code & Kokoro",
+    "Claude Code, Kokoro TTS, Gemini API Explained",
+    "How to Choose Between Claude Code, Kokoro TTS, Gemini API",
+    "3 Developer Tools for Different Jobs",
+    "Build a Workflow, Write Code, or Run a Model"
+  ],
+  "description": "Create 20-minute viral animated history documentaries using Claude Code, open-source Kokoro TTS, and free AI tools.\n\nHigh-CPM YouTube automation workflow with dramatic narration, consistent historical art, and $0 voice generation software costs.\nKokoro-82M weights are Apache 2.0 open source. Claude Code and image model access depends on account tiers. CPM varies by viewer geography.\n\nOfficial resources\nKokoro-82M Open TTS: https://huggingface.co/hexgrad/Kokoro-82M\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code\nEnglish Heritage Lindisfarne 793 History: https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/",
+  "tags": [
+    "AI history documentary",
+    "Claude Code",
+    "Kokoro TTS",
+    "faceless YouTube channel",
+    "AI video generator",
+    "viral animated documentary",
+    "high CPM YouTube automation",
+    "open source text to speech",
+    "Viking history AI",
+    "free AI documentary maker"
+  ],
+  "pinned_comment": "Official resources\nKokoro-82M Open TTS: https://huggingface.co/hexgrad/Kokoro-82M\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code\nEnglish Heritage Lindisfarne 793 History: https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/",
+  "cover": {
+    "headline": "ANIMATED|HISTORY AI",
+    "palette": "violet",
+    "design": "steps",
+    "labels": [
+      "Claude Script",
+      "Kokoro Voice",
+      "Gemini Art"
+    ],
+    "layout": "Numbered 3-step automation workflow"
+  },
+  "upload": {
+    "privacyStatus": "private",
+    "categoryId": "28",
+    "defaultLanguage": "hi",
+    "defaultAudioLanguage": "hi",
+    "captions": {
+      "language": "en",
+      "format": "burned-in"
+    },
+    "selfDeclaredMadeForKids": null,
+    "containsSyntheticMedia": null
+  },
+  "cover_file": "cover-2.png"
+}

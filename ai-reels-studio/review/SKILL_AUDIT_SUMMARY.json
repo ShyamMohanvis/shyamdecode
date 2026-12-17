@@ -1,0 +1,20 @@
+{
+  "folders": {
+    "workspace": 229,
+    "studio": 86,
+    "user-agents": 1845,
+    "user-codex": 1326,
+    "system": 6
+  },
+  "definitions": 3482,
+  "flags": {
+    "missing SKILL.md": 10
+  },
+  "broken_link_skills": {
+    "workspace": 1,
+    "system": 1
+  },
+  "duplicate_names": 1364,
+  "divergent_names": 1270,
+  "studio_collisions": 32
+}

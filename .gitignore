@@ -1,0 +1,45 @@
+# Secrets & Local Environment
+.env
+.env.*
+!.env.example
+.dev.vars
+*.key
+*.pem
+*credentials*.json
+*session*.json
+
+# Databases & Local State
+retention_studio/retention_local.db
+retention_studio/sheets_sync_preview.json
+*.sqlite-journal
+*.sqlite-wal
+
+# Dependencies & Virtual Environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.seo_cache/
+
+# Build Outputs, Caches & Large Media
+dist/
+renders/
+output/
+outputs/
+experimental/
+scratch*/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.part.mp4
+*.wav
+!assets/sfx/**/*.mp3
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log

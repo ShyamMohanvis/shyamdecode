@@ -1,0 +1,26 @@
+{
+  "bench_id": "benchmark_20261129T205219",
+  "passed": true,
+  "elapsed_s": 12.92,
+  "checks": {
+    "webm_exists": true,
+    "webm_size_kb": 3435.0,
+    "mp4_exists": true,
+    "mp4_size_kb": 1555.4,
+    "stills_count": 2,
+    "stills_ok": true,
+    "manifest_ok": true,
+    "video_width": 1080,
+    "video_height": 1920,
+    "dim_ok": true,
+    "elapsed_s": 12.92
+  },
+  "scene_result": {
+    "raw_webm": "D:\\AI Reel\\ai-reels-studio\\tools\\browser_recorder\\scenes_output\\benchmark_20261129T205219\\bench_elevenlabs_public\\raw_video\\page@13247c3b86ce2d06888dd685e7e410f2.webm",
+    "final_mp4": "D:\\AI Reel\\ai-reels-studio\\tools\\browser_recorder\\scenes_output\\benchmark_20261129T205219\\bench_elevenlabs_public\\bench_elevenlabs_public.mp4",
+    "stills": [
+      "D:\\AI Reel\\ai-reels-studio\\tools\\browser_recorder\\scenes_output\\benchmark_20261129T205219\\bench_elevenlabs_public\\bench_still_01.png",
+      "D:\\AI Reel\\ai-reels-studio\\tools\\browser_recorder\\scenes_output\\benchmark_20261129T205219\\bench_elevenlabs_public\\bench_still_02.png"
+    ]
+  }
+}

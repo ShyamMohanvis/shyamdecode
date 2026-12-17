@@ -1,0 +1,39 @@
+{
+  "titles": [
+    "AI Tools Every Developer Should Know: Start Here",
+    "3 Tools. 3 Different Jobs.",
+    "Which AI tool fits your next development task?"
+  ],
+  "caption": "Three developer tools for three different jobs: agent workflows, coding assistance, and model inference.\n\nCompare ChatDev’s visual workflows, CodeGeeX in VS Code, and DeepSeek V3’s downloadable weights.\n\nExplore the official setup docs in the resource list.",
+  "long_caption": "Which AI tool fits your next development task\n\nThree developer tools for three different jobs: agent workflows, coding assistance, and model inference.\n\nCompare ChatDev’s visual workflows, CodeGeeX in VS Code, and DeepSeek V3’s downloadable weights.\n\nRepository access, model licenses, hardware requirements, and inference fees differ by tool. The visual examples are illustrative.\n\nOfficial resources\nChatDev: https://github.com/OpenBMB/ChatDev\nCodeGeeX for VS Code: https://marketplace.visualstudio.com/items?itemName=aminer.codegeex\nDeepSeek V3 original weights: https://huggingface.co/deepseek-ai/DeepSeek-V3",
+  "hashtags": [
+    "#ChatDev",
+    "#CodeGeeX",
+    "#DeepSeek",
+    "#DeveloperTools"
+  ],
+  "keywords": [
+    "AI developer tools",
+    "ChatDev",
+    "CodeGeeX",
+    "DeepSeek V3",
+    "multi-agent workflow",
+    "VS Code coding assistant",
+    "open weights"
+  ],
+  "pinned_comment": "Official resources\nChatDev: https://github.com/OpenBMB/ChatDev\nCodeGeeX for VS Code: https://marketplace.visualstudio.com/items?itemName=aminer.codegeex\nDeepSeek V3 original weights: https://huggingface.co/deepseek-ai/DeepSeek-V3",
+  "reply_draft": "Start with the official setup documentation listed in the pinned comment.",
+  "resource_cta": "See official setup docs.",
+  "cover": {
+    "headline": "3 AI TOOLS|FOR DEVELOPERS",
+    "palette": "blue",
+    "design": "stack",
+    "labels": [
+      "Workflow",
+      "Code",
+      "Model"
+    ],
+    "layout": "Headline and diagonal tool slabs inside mobile-safe region"
+  },
+  "cover_file": "cover-1.png"
+}

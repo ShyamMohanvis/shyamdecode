@@ -1,0 +1,31 @@
+{
+  "feature_flag": "SHYAM_EDITORIAL_V4_EXPERIMENTAL",
+  "experimental_enabled": true,
+  "production_renderer_locked": true,
+  "active_production_renderer": "brand/shyam_decode_editorial_v2/templates/shyam_decode_v2_core.py",
+  "auto_publish": false,
+  "strict_brand_isolation": "shyam-decode-only",
+  "excluded_brands": [
+    "pramaankatha",
+    "pramaankatha_v2_ops"
+  ],
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "colorspace": "bt709"
+  },
+  "rendering": {
+    "default_transport": "jpeg",
+    "lossless_transport": "png",
+    "draft_scale": 0.5,
+    "deterministic_seed": 20260401,
+    "cache_static_assets": true
+  },
+  "audio": {
+    "target_lufs": -15.0,
+    "true_peak_dbtp": -1.0,
+    "music_gain_db": -18.0,
+    "duck_db": 11.0
+  }
+}

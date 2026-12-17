@@ -1,0 +1,19 @@
+{
+  "provider": "ElevenLabs",
+  "voice_name": "Viraj - Rich, Confident and Expressive",
+  "voice_id": "3AMU7jXQuQa3oRvRqUmb",
+  "model_id": "eleven_multilingual_v2",
+  "language": "Hinglish",
+  "voice_settings": {
+    "speed": 1.08,
+    "stability": 0.42,
+    "similarity_boost": 0.8,
+    "style": 0.05,
+    "use_speaker_boost": true
+  },
+  "cache_key": "pending_segment_sha256",
+  "pronunciation_notes": "Devanagari Hindi with Latin technical terms. User accepted the tightened Viraj B audition (Viraj_B_Tighter.wav) at 1.08x. Review episode narration separately.",
+  "approval_status": "provisional",
+  "human_voice_approval": "approved",
+  "human_pronunciation_review": "pending"
+}

@@ -1,0 +1,37 @@
+{
+  "resource": {
+    "episode": "ep006-video-use",
+    "keyword": "EDIT",
+    "title": "Video Use Complete Setup Guide",
+    "mode": "dm",
+    "test_status": "passed",
+    "public_url": "https://github.com/browser-use/video-use",
+    "public_access_verified": true,
+    "local_pdf": "Video_Use_Setup_Guide_v1.pdf"
+  },
+  "official_links": [
+    {
+      "title": "Video Use Official Repository",
+      "url": "https://github.com/browser-use/video-use"
+    },
+    {
+      "title": "WhisperX Speech Alignment",
+      "url": "https://github.com/m-bain/whisperX"
+    },
+    {
+      "title": "Claude Code CLI Documentation",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code"
+    }
+  ],
+  "guide_sha256": "d09ec25f70912bdfec6c52388e7da3513b29f968d024c17698231fd596114d0b",
+  "proposal": {
+    "keyword": "EDIT",
+    "enabled": false,
+    "test": [
+      "Confirm authorized account and supported trigger",
+      "Verify public guide on mobile",
+      "Test actual delivery with an eligible account",
+      "Check duplicate suppression and opt-out"
+    ]
+  }
+}

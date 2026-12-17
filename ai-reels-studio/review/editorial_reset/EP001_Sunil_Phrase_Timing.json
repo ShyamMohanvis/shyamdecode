@@ -1,0 +1,801 @@
+{
+  "voice": "Sunil Narnauliya",
+  "voice_id": "n4jGuG5wrMvqWCjMtnMS",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 1.08,
+    "use_speaker_boost": true
+  },
+  "script": "script/EP001_FINAL_HINGLISH_CANDIDATE.md",
+  "script_sha256": "9ec4ddacfbb110ae2ed86ef21f18afa677aa189d2c216bd719741d25fd4d9831",
+  "source_text": "ChatGPT tumhara poora jawab ek saath ready nahi rakhta. Phir itni jaldi jawab aata kaise hai?\n\nMaan lo tumne poocha, “Barish kaise hoti hai?”\n\nSabse pehle, model tumhare sawaal ko tokens mein todta hai. Token kabhi poora word hota hai, kabhi word ka ek hissa.\n\nAb model tumhare sawaal aur ab tak bane jawab ko context ki tarah use karta hai. Isi se woh agla token predict karta hai.\n\nJaise jawab shuru hua, “Barish tab hoti hai…” Ab ek naya tukda jud sakta hai, jaise “jab.” Phir updated context se agla tukda aata hai. Aise hi, step by step, poora jawab banta hai.\n\nLekin dhyaan rahe, confident-sounding jawab bhi galat ho sakta hai. Isliye important facts hamesha verify karo.",
+  "alignment_text": "ChatGPT tumhara poora jawab ek saath ready nahi rakhta. Phir itni jaldi jawab aata kaise hai?\n\nMaan lo tumne poocha, “Barish kaise hoti hai?”\n\nSabse pehle, model tumhare sawaal ko tokens mein todta hai. Token kabhi poora word hota hai, kabhi word ka ek hissa.\n\nAb model tumhare sawaal aur ab tak bane jawab ko context ki tarah use karta hai. Isi se woh agla token predict karta hai.\n\nJaise jawab shuru hua, “Barish tab hoti hai…” Ab ek naya tukda jud sakta hai, jaise “jab.” Phir updated context se agla tukda aata hai. Aise hi, step by step, poora jawab banta hai.\n\nLekin dhyaan rahe, confident-sounding jawab bhi galat ho sakta hai. Isliye important facts hamesha verify karo.",
+  "duration_s": 48.576146,
+  "requested_characters": 678,
+  "credit_cost_header": "271",
+  "balance_before": 30711,
+  "words": [
+    {
+      "text": "ChatGPT",
+      "start": 0.0,
+      "end": 0.534
+    },
+    {
+      "text": "tumhara",
+      "start": 0.615,
+      "end": 0.929
+    },
+    {
+      "text": "poora",
+      "start": 0.987,
+      "end": 1.207
+    },
+    {
+      "text": "jawab",
+      "start": 1.265,
+      "end": 1.498
+    },
+    {
+      "text": "ek",
+      "start": 1.567,
+      "end": 1.695
+    },
+    {
+      "text": "saath",
+      "start": 1.753,
+      "end": 2.009
+    },
+    {
+      "text": "ready",
+      "start": 2.078,
+      "end": 2.31
+    },
+    {
+      "text": "nahi",
+      "start": 2.357,
+      "end": 2.496
+    },
+    {
+      "text": "rakhta.",
+      "start": 2.531,
+      "end": 3.042
+    },
+    {
+      "text": "Phir",
+      "start": 3.518,
+      "end": 3.692
+    },
+    {
+      "text": "itni",
+      "start": 3.75,
+      "end": 4.005
+    },
+    {
+      "text": "jaldi",
+      "start": 4.063,
+      "end": 4.307
+    },
+    {
+      "text": "jawab",
+      "start": 4.354,
+      "end": 4.598
+    },
+    {
+      "text": "aata",
+      "start": 4.667,
+      "end": 4.853
+    },
+    {
+      "text": "kaise",
+      "start": 4.911,
+      "end": 5.178
+    },
+    {
+      "text": "hai?",
+      "start": 5.248,
+      "end": 5.526
+    },
+    {
+      "text": "Maan",
+      "start": 6.084,
+      "end": 6.281
+    },
+    {
+      "text": "lo",
+      "start": 6.339,
+      "end": 6.409
+    },
+    {
+      "text": "tumne",
+      "start": 6.467,
+      "end": 6.687
+    },
+    {
+      "text": "poocha,",
+      "start": 6.734,
+      "end": 7.314
+    },
+    {
+      "text": "“Barish",
+      "start": 7.57,
+      "end": 8.081
+    },
+    {
+      "text": "kaise",
+      "start": 8.15,
+      "end": 8.406
+    },
+    {
+      "text": "hoti",
+      "start": 8.452,
+      "end": 8.696
+    },
+    {
+      "text": "hai?”",
+      "start": 8.766,
+      "end": 9.102
+    },
+    {
+      "text": "Sabse",
+      "start": 9.509,
+      "end": 9.845
+    },
+    {
+      "text": "pehle,",
+      "start": 9.892,
+      "end": 10.472
+    },
+    {
+      "text": "model",
+      "start": 10.774,
+      "end": 11.134
+    },
+    {
+      "text": "tumhare",
+      "start": 11.192,
+      "end": 11.482
+    },
+    {
+      "text": "sawaal",
+      "start": 11.529,
+      "end": 11.807
+    },
+    {
+      "text": "ko",
+      "start": 11.877,
+      "end": 11.97
+    },
+    {
+      "text": "tokens",
+      "start": 12.109,
+      "end": 12.562
+    },
+    {
+      "text": "mein",
+      "start": 12.62,
+      "end": 12.736
+    },
+    {
+      "text": "todta",
+      "start": 12.841,
+      "end": 13.27
+    },
+    {
+      "text": "hai.",
+      "start": 13.328,
+      "end": 13.584
+    },
+    {
+      "text": "Token",
+      "start": 13.99,
+      "end": 14.303
+    },
+    {
+      "text": "kabhi",
+      "start": 14.362,
+      "end": 14.559
+    },
+    {
+      "text": "poora",
+      "start": 14.605,
+      "end": 14.838
+    },
+    {
+      "text": "word",
+      "start": 14.884,
+      "end": 15.058
+    },
+    {
+      "text": "hota",
+      "start": 15.105,
+      "end": 15.336
+    },
+    {
+      "text": "hai,",
+      "start": 15.406,
+      "end": 15.708
+    },
+    {
+      "text": "kabhi",
+      "start": 16.01,
+      "end": 16.312
+    },
+    {
+      "text": "word",
+      "start": 16.381,
+      "end": 16.579
+    },
+    {
+      "text": "ka",
+      "start": 16.648,
+      "end": 16.776
+    },
+    {
+      "text": "ek",
+      "start": 16.823,
+      "end": 16.973
+    },
+    {
+      "text": "hissa.",
+      "start": 17.078,
+      "end": 17.693
+    },
+    {
+      "text": "Ab",
+      "start": 18.251,
+      "end": 18.39
+    },
+    {
+      "text": "model",
+      "start": 18.448,
+      "end": 18.738
+    },
+    {
+      "text": "tumhare",
+      "start": 18.796,
+      "end": 19.145
+    },
+    {
+      "text": "sawaal",
+      "start": 19.203,
+      "end": 19.632
+    },
+    {
+      "text": "aur",
+      "start": 19.934,
+      "end": 20.143
+    },
+    {
+      "text": "ab",
+      "start": 20.213,
+      "end": 20.306
+    },
+    {
+      "text": "tak",
+      "start": 20.41,
+      "end": 20.584
+    },
+    {
+      "text": "bane",
+      "start": 21.141,
+      "end": 21.397
+    },
+    {
+      "text": "jawab",
+      "start": 21.467,
+      "end": 21.699
+    },
+    {
+      "text": "ko",
+      "start": 21.734,
+      "end": 21.815
+    },
+    {
+      "text": "context",
+      "start": 21.861,
+      "end": 22.256
+    },
+    {
+      "text": "ki",
+      "start": 22.291,
+      "end": 22.372
+    },
+    {
+      "text": "tarah",
+      "start": 22.43,
+      "end": 22.604
+    },
+    {
+      "text": "use",
+      "start": 22.662,
+      "end": 22.848
+    },
+    {
+      "text": "karta",
+      "start": 22.883,
+      "end": 23.185
+    },
+    {
+      "text": "hai.",
+      "start": 23.243,
+      "end": 23.498
+    },
+    {
+      "text": "Isi",
+      "start": 23.974,
+      "end": 24.218
+    },
+    {
+      "text": "se",
+      "start": 24.276,
+      "end": 24.392
+    },
+    {
+      "text": "woh",
+      "start": 24.439,
+      "end": 24.578
+    },
+    {
+      "text": "agla",
+      "start": 24.624,
+      "end": 24.88
+    },
+    {
+      "text": "token",
+      "start": 24.984,
+      "end": 25.321
+    },
+    {
+      "text": "predict",
+      "start": 25.391,
+      "end": 25.751
+    },
+    {
+      "text": "karta",
+      "start": 25.797,
+      "end": 26.134
+    },
+    {
+      "text": "hai.",
+      "start": 26.18,
+      "end": 26.412
+    },
+    {
+      "text": "Jaise",
+      "start": 26.888,
+      "end": 27.144
+    },
+    {
+      "text": "jawab",
+      "start": 27.19,
+      "end": 27.411
+    },
+    {
+      "text": "shuru",
+      "start": 27.48,
+      "end": 27.782
+    },
+    {
+      "text": "hua,",
+      "start": 27.829,
+      "end": 28.305
+    },
+    {
+      "text": "“Barish",
+      "start": 28.525,
+      "end": 28.978
+    },
+    {
+      "text": "tab",
+      "start": 29.048,
+      "end": 29.222
+    },
+    {
+      "text": "hoti",
+      "start": 29.292,
+      "end": 29.605
+    },
+    {
+      "text": "hai…”",
+      "start": 29.652,
+      "end": 29.942
+    },
+    {
+      "text": "Ab",
+      "start": 30.499,
+      "end": 30.673
+    },
+    {
+      "text": "ek",
+      "start": 30.72,
+      "end": 30.778
+    },
+    {
+      "text": "naya",
+      "start": 30.859,
+      "end": 30.975
+    },
+    {
+      "text": "tukda",
+      "start": 31.045,
+      "end": 31.37
+    },
+    {
+      "text": "jud",
+      "start": 31.439,
+      "end": 31.602
+    },
+    {
+      "text": "sakta",
+      "start": 31.648,
+      "end": 31.973
+    },
+    {
+      "text": "hai,",
+      "start": 32.043,
+      "end": 32.333
+    },
+    {
+      "text": "jaise",
+      "start": 32.588,
+      "end": 32.89
+    },
+    {
+      "text": "“jab.”",
+      "start": 32.925,
+      "end": 33.331
+    },
+    {
+      "text": "Phir",
+      "start": 33.807,
+      "end": 34.005
+    },
+    {
+      "text": "updated",
+      "start": 34.063,
+      "end": 34.504
+    },
+    {
+      "text": "context",
+      "start": 34.562,
+      "end": 34.98
+    },
+    {
+      "text": "se",
+      "start": 35.038,
+      "end": 35.166
+    },
+    {
+      "text": "agla",
+      "start": 35.212,
+      "end": 35.433
+    },
+    {
+      "text": "tukda",
+      "start": 35.514,
+      "end": 35.816
+    },
+    {
+      "text": "aata",
+      "start": 35.839,
+      "end": 36.106
+    },
+    {
+      "text": "hai.",
+      "start": 36.176,
+      "end": 36.396
+    },
+    {
+      "text": "Aise",
+      "start": 36.803,
+      "end": 37.116
+    },
+    {
+      "text": "hi,",
+      "start": 37.186,
+      "end": 37.581
+    },
+    {
+      "text": "step",
+      "start": 37.941,
+      "end": 38.219
+    },
+    {
+      "text": "by",
+      "start": 38.277,
+      "end": 38.393
+    },
+    {
+      "text": "step,",
+      "start": 38.451,
+      "end": 38.869
+    },
+    {
+      "text": "poora",
+      "start": 39.032,
+      "end": 39.357
+    },
+    {
+      "text": "jawab",
+      "start": 39.415,
+      "end": 39.659
+    },
+    {
+      "text": "banta",
+      "start": 39.705,
+      "end": 40.042
+    },
+    {
+      "text": "hai.",
+      "start": 40.1,
+      "end": 40.309
+    },
+    {
+      "text": "Lekin",
+      "start": 40.715,
+      "end": 40.982
+    },
+    {
+      "text": "dhyaan",
+      "start": 41.029,
+      "end": 41.273
+    },
+    {
+      "text": "rahe,",
+      "start": 41.354,
+      "end": 41.76
+    },
+    {
+      "text": "confident-sounding",
+      "start": 41.981,
+      "end": 42.898
+    },
+    {
+      "text": "jawab",
+      "start": 42.956,
+      "end": 43.27
+    },
+    {
+      "text": "bhi",
+      "start": 43.316,
+      "end": 43.56
+    },
+    {
+      "text": "galat",
+      "start": 44.036,
+      "end": 44.372
+    },
+    {
+      "text": "ho",
+      "start": 44.419,
+      "end": 44.477
+    },
+    {
+      "text": "sakta",
+      "start": 44.535,
+      "end": 44.825
+    },
+    {
+      "text": "hai.",
+      "start": 44.883,
+      "end": 45.116
+    },
+    {
+      "text": "Isliye",
+      "start": 45.475,
+      "end": 45.835
+    },
+    {
+      "text": "important",
+      "start": 45.905,
+      "end": 46.451
+    },
+    {
+      "text": "facts",
+      "start": 46.52,
+      "end": 46.915
+    },
+    {
+      "text": "hamesha",
+      "start": 47.171,
+      "end": 47.554
+    },
+    {
+      "text": "verify",
+      "start": 47.588,
+      "end": 47.972
+    },
+    {
+      "text": "karo.",
+      "start": 48.03,
+      "end": 48.575
+    }
+  ],
+  "phrases": [
+    {
+      "text": "ChatGPT tumhara poora jawab ek saath",
+      "start": 0.0,
+      "end": 2.009
+    },
+    {
+      "text": "ready nahi rakhta.",
+      "start": 2.078,
+      "end": 3.042
+    },
+    {
+      "text": "Phir itni jaldi jawab aata kaise",
+      "start": 3.518,
+      "end": 5.178
+    },
+    {
+      "text": "hai?",
+      "start": 5.248,
+      "end": 5.526
+    },
+    {
+      "text": "Maan lo tumne poocha,",
+      "start": 6.084,
+      "end": 7.314
+    },
+    {
+      "text": "“Barish kaise hoti hai?”",
+      "start": 7.57,
+      "end": 9.102
+    },
+    {
+      "text": "Sabse pehle,",
+      "start": 9.509,
+      "end": 10.472
+    },
+    {
+      "text": "model tumhare sawaal ko tokens mein",
+      "start": 10.774,
+      "end": 12.736
+    },
+    {
+      "text": "todta hai.",
+      "start": 12.841,
+      "end": 13.584
+    },
+    {
+      "text": "Token kabhi poora word hota hai,",
+      "start": 13.99,
+      "end": 15.708
+    },
+    {
+      "text": "kabhi word ka ek hissa.",
+      "start": 16.01,
+      "end": 17.693
+    },
+    {
+      "text": "Ab model tumhare sawaal aur ab",
+      "start": 18.251,
+      "end": 20.306
+    },
+    {
+      "text": "tak bane jawab ko context ki",
+      "start": 20.41,
+      "end": 22.372
+    },
+    {
+      "text": "tarah use karta hai.",
+      "start": 22.43,
+      "end": 23.498
+    },
+    {
+      "text": "Isi se woh agla token predict",
+      "start": 23.974,
+      "end": 25.751
+    },
+    {
+      "text": "karta hai.",
+      "start": 25.797,
+      "end": 26.412
+    },
+    {
+      "text": "Jaise jawab shuru hua,",
+      "start": 26.888,
+      "end": 28.305
+    },
+    {
+      "text": "“Barish tab hoti hai…”",
+      "start": 28.525,
+      "end": 29.942
+    },
+    {
+      "text": "Ab ek naya tukda jud sakta",
+      "start": 30.499,
+      "end": 31.973
+    },
+    {
+      "text": "hai,",
+      "start": 32.043,
+      "end": 32.333
+    },
+    {
+      "text": "jaise “jab.”",
+      "start": 32.588,
+      "end": 33.331
+    },
+    {
+      "text": "Phir updated context se agla tukda",
+      "start": 33.807,
+      "end": 35.816
+    },
+    {
+      "text": "aata hai.",
+      "start": 35.839,
+      "end": 36.396
+    },
+    {
+      "text": "Aise hi,",
+      "start": 36.803,
+      "end": 37.581
+    },
+    {
+      "text": "step by step,",
+      "start": 37.941,
+      "end": 38.869
+    },
+    {
+      "text": "poora jawab banta hai.",
+      "start": 39.032,
+      "end": 40.309
+    },
+    {
+      "text": "Lekin dhyaan rahe,",
+      "start": 40.715,
+      "end": 41.76
+    },
+    {
+      "text": "confident-sounding jawab bhi galat ho sakta",
+      "start": 41.981,
+      "end": 44.825
+    },
+    {
+      "text": "hai.",
+      "start": 44.883,
+      "end": 45.116
+    },
+    {
+      "text": "Isliye important facts hamesha verify karo.",
+      "start": 45.475,
+      "end": 48.575
+    }
+  ],
+  "emphasis": [
+    {
+      "word": "tokens",
+      "time": 12.109,
+      "type": "editorial cue"
+    },
+    {
+      "word": "context",
+      "time": 21.861,
+      "type": "editorial cue"
+    },
+    {
+      "word": "predict",
+      "time": 25.391,
+      "type": "editorial cue"
+    },
+    {
+      "word": "“jab.”",
+      "time": 32.925,
+      "type": "editorial cue"
+    },
+    {
+      "word": "context",
+      "time": 34.562,
+      "type": "editorial cue"
+    },
+    {
+      "word": "verify",
+      "time": 47.588,
+      "type": "editorial cue"
+    }
+  ]
+}

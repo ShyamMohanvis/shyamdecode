@@ -1,0 +1,35 @@
+{
+  "input": "simulated_input.mp4",
+  "input_seconds": 18,
+  "engine": "original local RMS heuristic + FFmpeg",
+  "hardware": "CPU",
+  "shortlist": [
+    {
+      "rank": 1,
+      "seconds": 8.65,
+      "rms": 0.35025
+    },
+    {
+      "rank": 2,
+      "seconds": 14.05,
+      "rms": 0.20418
+    },
+    {
+      "rank": 3,
+      "seconds": 3.45,
+      "rms": 0.14067
+    }
+  ],
+  "selected": {
+    "rank": 1,
+    "seconds": 8.65,
+    "rms": 0.35025
+  },
+  "export_start_seconds": 7.4,
+  "output": "vertical_sample.mp4",
+  "output_size": [
+    360,
+    640
+  ],
+  "output_seconds": 3
+}

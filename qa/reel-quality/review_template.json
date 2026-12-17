@@ -1,0 +1,89 @@
+{
+  "video_sha256": "REPLACE_WITH_ACTUAL_EXPORT_HASH",
+  "checks": {
+    "hook_proof": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    },
+    "claim_evidence": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    },
+    "real_execution": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    },
+    "narration_complete": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    },
+    "caption_alignment": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    },
+    "caption_render_match": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    },
+    "mobile_layout": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    },
+    "motion_purpose": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    },
+    "brand_consistency": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    },
+    "audio_listening": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    },
+    "privacy_rights": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    },
+    "cta_fulfillment": {
+      "status": "UNKNOWN",
+      "reviewer": "",
+      "timecodes": [],
+      "notes": "",
+      "artifacts": []
+    }
+  }
+}

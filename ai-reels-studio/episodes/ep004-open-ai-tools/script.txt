@@ -1,0 +1,11 @@
+तीन developer tools, तीन अलग काम। Workflow बनाना, code लिखना, और AI model चलाना।
+
+अगर paid subscription लेने से पहले alternatives देख रहे हो, तो पहले तय करो कि तुम्हें किस काम की मदद चाहिए।
+
+पहला, ChatDev। इसके visual canvas पर AI agents का workflow बना सकते हो। मान लो तुम्हें एक छोटा app बनाना है। एक step plan तैयार करे, दूसरा design सुझाए, अगला code लिखे, और आख़िरी step test करे। इसे चलाने के लिए एक model जोड़ना पड़ता है। अपना local model इस्तेमाल कर सकते हो, या API, जिसकी cost अलग हो सकती है।
+
+दूसरा, CodeGeeX। VS Code में ये code suggestions और completion दे सकता है। Python का कोई function JavaScript में चाहिए? ये उसका draft बना सकता है। दोनों versions को एक ही inputs से test करके देखो।
+
+तीसरा, DeepSeek V3। ये एक language model है जिसके weights download कर सकते हो। इसमें अलग-अलग expert groups हैं, और हर token के लिए model उनमें से कुछ को इस्तेमाल करता है। Full model चलाने के लिए काफ़ी computing resources चाहिए, इसलिए hosted API या local setup चुनने से पहले cost check करो।
+
+तो तुम्हें चाहिए workflow, code suggestions, या model weights? Setup के लिए official repos और docs से शुरू करो।

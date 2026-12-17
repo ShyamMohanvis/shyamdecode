@@ -1,0 +1,7 @@
+I made 32 clips from two-hour stream in under 20 minutes. And look, every clip is already vertical, has caption, facecam on top, and even named every file by what happened. So here is how. There is this free tool on GitHub called Video Use.
+
+I opened Cloud Code and said, Set this up for me, and it installed everything by itself. And then I pasted the stream link and told it, Find the best moment and cut them into a clip. It listened to the whole two hours, about nine thousand words,
+
+in under two minutes, found every moment where the streamer lost it, and checked the frame to make sure it is actually good. Thirty-two clips in under twenty minutes, and you don't have to do anything. Comment edit, and I will send you the GitHub link and the setup prompt.
+
+Follow for more.

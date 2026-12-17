@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "name": "Shyam Decode",
+  "handle": "@shyam.decode",
+  "colors": {
+    "midnight": "#0B1022",
+    "ink": "#151D35",
+    "cyan": "#38E4DA",
+    "blue": "#6E7BFF",
+    "violet": "#9F70FF",
+    "offwhite": "#F8FAFF",
+    "muted": "#AAB4CE",
+    "warning": "#FF6B78"
+  }
+}

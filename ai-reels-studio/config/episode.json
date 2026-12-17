@@ -1,0 +1,23 @@
+{
+  "episode": "ChatGPT Jawab Kaise Banata Hai?",
+  "fps": 30,
+  "duration": 48.0,
+  "frames": 1440,
+  "width": 1080,
+  "height": 1920,
+  "shots": [
+    {"id":"s01","start":0.0,"end":3.5,"label":"IMPOSSIBLE SPEED","narration":"Poora jawab ek saath nahin. Reply itni jaldi kaise?","visual":"question becomes a giant glyph and fires into depth"},
+    {"id":"s02","start":3.5,"end":7.0,"label":"INPUT AS DATA","narration":"Sawal bhejo. Text tokens mein baant-ta hai.","visual":"prompt card peels into ordered strips and arcs into a token aperture"},
+    {"id":"s03","start":7.0,"end":10.5,"label":"TOKENS BREAK APART","narration":"Text toot kar chhote pieces ban sakta hai.","visual":"one clear sentence fractures into large illustrative token chips"},
+    {"id":"s04","start":10.5,"end":14.0,"label":"ENTER THE MODEL","narration":"Token kabhi poora word hota hai, kabhi word ka ek hissa.","visual":"token ribbon flies through a layered computation tunnel"},
+    {"id":"s05","start":14.0,"end":17.5,"label":"PREDICTION SPACE","narration":"Ye example sirf samajhane ke liye hai.","visual":"camera exits tunnel into candidate selection space"},
+    {"id":"s06","start":17.5,"end":21.0,"label":"ILLUSTRATIVE CHOICE","narration":"Model context se agle token ke options estimate karta hai.","visual":"candidate options orbit a selection field"},
+    {"id":"s07","start":21.0,"end":25.0,"label":"FIRST TOKEN LOCKS","narration":"Ek token output mein judta hai.","visual":"selected candidate physically docks into the reply"},
+    {"id":"s08","start":25.0,"end":29.5,"label":"REPEAT THE CYCLE","narration":"Uske baad wahi process repeat hota hai. Token by token.","visual":"accelerating token cycles assemble one continuous answer ribbon"},
+    {"id":"s09","start":29.5,"end":33.5,"label":"ANSWER REVEAL","narration":"Is tarah tumhara reply banta jaata hai.","visual":"assembled ribbon resolves into a bright answer page"},
+    {"id":"s10","start":33.5,"end":38.0,"label":"CONFIDENT NOT PROOF","narration":"Lekin fluent answer hamesha sahi nahin hota.","visual":"confidence mark fractures into a coral warning"},
+    {"id":"s11","start":38.0,"end":43.0,"label":"VERIFY IN REAL LIFE","narration":"Important facts ko reliable sources se verify karo.","visual":"source, date and cross-check become oversized evidence actions"},
+    {"id":"s12","start":43.0,"end":48.0,"label":"RECAP AND BRAND","narration":"Prompt se tokens, prediction se reply, aur verification zaroori. Shyam Decoded.","visual":"recap objects converge into the premium animated SHYAM.DECODED end card"}
+  ],
+  "probabilities": {"helpful":58,"clear":27,"simple":15}
+}

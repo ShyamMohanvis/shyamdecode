@@ -1,0 +1,61 @@
+{
+  "source_frames": 1779,
+  "output_frames": 1727,
+  "deleted_frames": [
+    [
+      79,
+      82
+    ],
+    [
+      117,
+      120
+    ],
+    [
+      188,
+      193
+    ],
+    [
+      263,
+      267
+    ],
+    [
+      338,
+      342
+    ],
+    [
+      423,
+      429
+    ],
+    [
+      471,
+      477
+    ],
+    [
+      744,
+      749
+    ],
+    [
+      1085,
+      1088
+    ],
+    [
+      1560,
+      1564
+    ],
+    [
+      1690,
+      1695
+    ],
+    [
+      1775,
+      1779
+    ]
+  ],
+  "removed_seconds": 1.7333333333333334,
+  "new_seconds": 57.56666666666667,
+  "peak_threshold_dbfs": -58,
+  "speech_samples_kept_except_quiet_interiors": true,
+  "additional_speed_change": false,
+  "decoded_pcm_correlation": 0.9999823712086969,
+  "caption_cues": 38
+}

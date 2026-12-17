@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "brand": "1.0.0",
+  "id": "ep003-gta-result-first",
+  "mode": "silent-proof",
+  "fps": 30,
+  "proof_frames": 960,
+  "screen_language": "en",
+  "script": "script.txt",
+  "approvals": {
+    "script": "pending",
+    "storyboard": "pending"
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "spoken": "Long gameplay to short clips",
+      "purpose": "Long gameplay to short clips",
+      "visual": "reset-splash",
+      "support": "Simulated gameplay previews",
+      "headline": "Long gameplay to short clips",
+      "action": "Reveal the visual evidence",
+      "transition": "Cut on the next idea",
+      "audio_cue": "Silent review only",
+      "understanding": "Long gameplay to short clips",
+      "component": "illustration",
+      "illustration": "reset-splash",
+      "palette": "blue"
+    },
+    {
+      "frame": 60,
+      "spoken": "The editing problem",
+      "purpose": "The editing problem",
+      "visual": "reset-problem",
+      "support": "Hypothetical recording length",
+      "headline": "The editing problem",
+      "action": "Reveal the visual evidence",
+      "transition": "Cut on the next idea",
+      "audio_cue": "Silent review only",
+      "understanding": "The editing problem",
+      "component": "illustration",
+      "illustration": "reset-problem",
+      "palette": "coral"
+    },
+    {
+      "frame": 180,
+      "spoken": "The tool",
+      "purpose": "The tool",
+      "visual": "reset-project",
+      "support": "Documented SharkyClips features",
+      "headline": "The tool",
+      "action": "Reveal the visual evidence",
+      "transition": "Cut on the next idea",
+      "audio_cue": "Silent review only",
+      "understanding": "The tool",
+      "component": "illustration",
+      "illustration": "reset-project",
+      "palette": "blue"
+    },
+    {
+      "frame": 360,
+      "spoken": "A local demonstration",
+      "purpose": "A local demonstration",
+      "visual": "reset-demo",
+      "support": "Separate detector and FFmpeg",
+      "headline": "A local demonstration",
+      "action": "Reveal the visual evidence",
+      "transition": "Cut on the next idea",
+      "audio_cue": "Silent review only",
+      "understanding": "A local demonstration",
+      "component": "illustration",
+      "illustration": "reset-demo",
+      "palette": "violet"
+    },
+    {
+      "frame": 630,
+      "spoken": "Human review",
+      "purpose": "Human review",
+      "visual": "reset-check",
+      "support": "Reject the wrong crop",
+      "headline": "Human review",
+      "action": "Reveal the visual evidence",
+      "transition": "Cut on the next idea",
+      "audio_cue": "Silent review only",
+      "understanding": "Human review",
+      "component": "illustration",
+      "illustration": "reset-check",
+      "palette": "teal"
+    },
+    {
+      "frame": 810,
+      "spoken": "Get the setup guide",
+      "purpose": "Get the setup guide",
+      "visual": "reset-cta",
+      "support": "Comment GTA for resources",
+      "headline": "Get the setup guide",
+      "action": "Reveal the visual evidence",
+      "transition": "Cut on the next idea",
+      "audio_cue": "Silent review only",
+      "understanding": "Get the setup guide",
+      "component": "illustration",
+      "illustration": "reset-cta",
+      "palette": "amber"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 60,
+      "lines": [
+        "Simulated gameplay previews"
+      ]
+    },
+    {
+      "start": 60,
+      "end": 180,
+      "lines": [
+        "Hypothetical recording length"
+      ]
+    },
+    {
+      "start": 180,
+      "end": 360,
+      "lines": [
+        "Documented SharkyClips features"
+      ]
+    },
+    {
+      "start": 360,
+      "end": 630,
+      "lines": [
+        "Separate detector and FFmpeg"
+      ]
+    },
+    {
+      "start": 630,
+      "end": 810,
+      "lines": [
+        "Reject the wrong crop"
+      ]
+    },
+    {
+      "start": 810,
+      "end": 960,
+      "lines": [
+        "Comment GTA for resources"
+      ]
+    }
+  ],
+  "grade_preset": "grade.v1.json"
+}

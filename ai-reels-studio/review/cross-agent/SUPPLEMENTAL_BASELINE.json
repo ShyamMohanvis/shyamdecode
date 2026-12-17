@@ -1,0 +1,10 @@
+{
+  "source": "D:\\AI Reel\\ai-reels-studio\\review\\cross-agent\\BASELINE.json",
+  "backup": "D:\\AI Reel\\review\\cross-agent-backups\\20261124-020033-supplemental\\review\\cross-agent\\BASELINE.json",
+  "sha256": "65a3487ad7b16cf9a3a87ff1d1418dd0ec9b51f0cb20ba7cfde6b7ba18414d98",
+  "captured_utc": "2026-11-23T20:47:28.7504230Z",
+  "restore": "C:\\Users\\SHYAMM~1\\AppData\\Local\\Temp\\shyam-baseline-restore",
+  "restore_sha256": "65a3487ad7b16cf9a3a87ff1d1418dd0ec9b51f0cb20ba7cfde6b7ba18414d98",
+  "status": "PASS",
+  "linked_backup": "D:\\AI Reel\\review\\cross-agent-backups\\20261124-020033"
+}

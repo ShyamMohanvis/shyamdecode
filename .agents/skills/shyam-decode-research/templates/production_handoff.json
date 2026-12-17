@@ -1,0 +1,37 @@
+{
+  "brand_id": "SD",
+  "idea_id": null,
+  "research_run_key": null,
+  "snapshot_fetched_at": null,
+  "approval_reference": null,
+  "source_and_rights_verified": false,
+  "learning": {
+    "comparison_window_hours": null,
+    "sample_size": 0,
+    "measured_observations": [],
+    "hypotheses": [],
+    "changes": [],
+    "limitations": []
+  },
+  "script": {
+    "title": "",
+    "voiceover": "",
+    "actual_duration_seconds": null,
+    "cta": ""
+  },
+  "scenes": [],
+  "existing_renderer_command": null,
+  "qa": {
+    "status": "NOT RUN",
+    "render_path": null,
+    "sha256": null,
+    "checks": []
+  },
+  "publication": "NOT PUBLISHED",
+  "tool_sources": [],
+  "analytics_evidence": {
+    "source_dates": [],
+    "media_mapping": [],
+    "aggregate_context_only": true
+  }
+}

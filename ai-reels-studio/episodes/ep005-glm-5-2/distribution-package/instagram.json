@@ -1,0 +1,43 @@
+{
+  "titles": [
+    "GLM 5.2: 744B Open MoE Model & 300M Daily Tokens: Start Here",
+    "3 Tools. 3 Different Jobs.",
+    "Paying $200/month for proprietary models when frontier open weights are accessible free?"
+  ],
+  "caption": "Get 300 million free tokens daily and run GLM 5.2 (744B MoE) via Z.ai CLI.\n\nFrontierSWE coding score of 74.4 trailing Claude Opus by only 0.7 points, at $0 cost.\n\nExplore the official setup docs in the resource list.",
+  "long_caption": "Paying $200/month for proprietary models when frontier open weights are accessible free?\n\nGet 300 million free tokens daily and run GLM 5.2 (744B MoE) via Z.ai CLI.\n\nFrontierSWE coding score of 74.4 trailing Claude Opus by only 0.7 points, at $0 cost.\n\nBenchmark results reflect specific SWE-bench tasks. Daily token drop available via Z.ai CLI with MIT-licensed model weights.\n\nOfficial resources\nZ.ai Platform: https://z.ai\nGLM Official Repository: https://github.com/THUDM/GLM-4\nTHUDM Models on Hugging Face: https://huggingface.co/THUDM",
+  "hashtags": [
+    "#GLM52",
+    "#OpenSourceAI",
+    "#AIDeveloper",
+    "#ZaiCLI",
+    "#ShyamDecode"
+  ],
+  "keywords": [
+    "GLM 5.2",
+    "Z.ai CLI",
+    "744B MoE",
+    "FrontierSWE",
+    "Open Source AI",
+    "Claude Opus Alternative",
+    "free AI tokens",
+    "coding LLM",
+    "open weights",
+    "MIT license LLM"
+  ],
+  "pinned_comment": "Official resources\nZ.ai Platform: https://z.ai\nGLM Official Repository: https://github.com/THUDM/GLM-4\nTHUDM Models on Hugging Face: https://huggingface.co/THUDM",
+  "reply_draft": "Start with the official setup documentation listed in the pinned comment.",
+  "resource_cta": "See official setup docs.",
+  "cover": {
+    "headline": "300M FREE|TOKENS / DAY",
+    "palette": "blue",
+    "design": "stack",
+    "labels": [
+      "300M Tokens",
+      "744B MoE",
+      "MIT License"
+    ],
+    "layout": "Kinetic numerical ticker above safe margins"
+  },
+  "cover_file": "cover-1.png"
+}

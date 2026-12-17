@@ -1,0 +1,209 @@
+{
+  "brand_id": "SD",
+  "handle": "@shyam.decode",
+  "spreadsheet_id": "1uOG2x4QD_fRTJYqDnTjiI24irp93NUoLeTSIv4OugPI",
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1uOG2x4QD_fRTJYqDnTjiI24irp93NUoLeTSIv4OugPI/edit",
+  "automation_id": "Automation_0d06e20aa9f08191baecc99e282cf4ea",
+  "schedule": "Daily around 19:00 Asia/Kolkata",
+  "competitors": {
+    "International": [
+      "@mavgpt",
+      "@nick_saraev",
+      "@realrileybrown",
+      "@heysirio",
+      "@nateherkai",
+      "@chase.h.ai",
+      "@handlytech",
+      "@rourke",
+      "@sferro21",
+      "@shedoesai",
+      "@tech.unicorn",
+      "@sebintel",
+      "@filatov.design",
+      "@itstylergermain",
+      "@kallawaymarketing"
+    ],
+    "India": [
+      "@ezsnippet",
+      "@rahul_mirji.ai",
+      "@aiwalakapil",
+      "@yournishaant",
+      "@octaflowtech",
+      "@21.coders",
+      "@krishautomates",
+      "@vaibhavsisinty",
+      "@vaibhavv.ai",
+      "@nivedan.ai"
+    ]
+  },
+  "headers": {
+    "Master Dashboard": [
+      "Metric",
+      "Value",
+      "Interpretation"
+    ],
+    "Competitor Tracker": [
+      "Handle",
+      "Region",
+      "Profile URL",
+      "Focus",
+      "Roster status"
+    ],
+    "Daily Research": [
+      "Run key",
+      "Report date (IST)",
+      "Roster at run",
+      "Accounts attempted",
+      "Accounts with verified Reels",
+      "New Reel records",
+      "Summary",
+      "Source / run link",
+      "Coverage limitation",
+      "Export status"
+    ],
+    "Viral Reels": [
+      "Snapshot key",
+      "Observed date (IST)",
+      "Platform",
+      "Handle",
+      "Post ID",
+      "Post URL",
+      "Published date",
+      "Topic",
+      "Views",
+      "Comments",
+      "Median views",
+      "Median sample n",
+      "Age hours",
+      "View multiple",
+      "Evidence status",
+      "Source URL",
+      "Duplicate check"
+    ],
+    "Hook Library": [
+      "Hook key",
+      "Date",
+      "Idea ID",
+      "Hook",
+      "Framework",
+      "Language",
+      "Evidence / source",
+      "Duplicate check"
+    ],
+    "Trial Reel Ideas": [
+      "Idea ID",
+      "Date",
+      "Concept",
+      "Source URL",
+      "Origin",
+      "Editorial score /100",
+      "Experiment variable",
+      "Success metric",
+      "Demo / rationale",
+      "Status",
+      "Duplicate check"
+    ],
+    "Script Library": [
+      "Script ID",
+      "Date",
+      "Idea ID",
+      "Title",
+      "VO / draft",
+      "Duration seconds",
+      "Visual plan",
+      "CTA",
+      "Proof / source",
+      "Status",
+      "Duplicate check"
+    ],
+    "Trial Performance": [
+      "Snapshot key",
+      "Date",
+      "Idea ID",
+      "Media ID",
+      "Reel URL",
+      "Window hours",
+      "Duration sec",
+      "Reach",
+      "Views",
+      "Avg watch sec",
+      "Shares",
+      "Saves",
+      "Follows",
+      "Avg watched %",
+      "Share rate",
+      "Save rate",
+      "Follow rate",
+      "Source / evidence",
+      "Duplicate check"
+    ],
+    "Learning Memory": [
+      "Learning key",
+      "Date",
+      "Evidence type",
+      "Observation",
+      "Recommendation",
+      "Source / run link",
+      "Confidence / limits",
+      "Duplicate check"
+    ],
+    "Trending AI Tools": [
+      "Source key",
+      "Discovered date",
+      "Tool",
+      "Source URL",
+      "Use case",
+      "Pricing / access",
+      "License / rights",
+      "Verification status",
+      "Limitations",
+      "Duplicate check"
+    ]
+  },
+  "read_only": true,
+  "max_snapshot_age_hours": 36,
+  "cta": "Topic-specific approved keyword",
+  "duration_seconds": [
+    35,
+    45
+  ],
+  "analytics_id": "1L70bGrKvyrGeNoU4PAILNBPnPa__soMHgxH56U1cY5w",
+  "analytics_url": "https://docs.google.com/spreadsheets/d/1L70bGrKvyrGeNoU4PAILNBPnPa__soMHgxH56U1cY5w/edit",
+  "analytics_headers": {
+    "Instagram_Performance": [
+      "snapshot_date",
+      "account",
+      "metric_key",
+      "dimension",
+      "plays",
+      "reach",
+      "likes",
+      "comments",
+      "saved",
+      "shares",
+      "caption_preview"
+    ],
+    "Auto_DM": [
+      "metric",
+      "value",
+      "window"
+    ],
+    "System_Health": [
+      "source",
+      "last_synced_at",
+      "status",
+      "note"
+    ],
+    "Daily_Metrics": [
+      "day",
+      "campaign",
+      "kind",
+      "count"
+    ]
+  },
+  "suspense_duration_seconds": [
+    45,
+    55
+  ],
+  "analytics_scope": "SD rows only; operational aggregates not attributable to SD"
+}

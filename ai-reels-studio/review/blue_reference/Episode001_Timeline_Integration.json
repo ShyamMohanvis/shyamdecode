@@ -1,0 +1,798 @@
+{
+  "fps": 30,
+  "mapping": "V3 local frame + 528. Origin 17.600s from V3 narration source seek. Original masthead dock 23.200s and V8 21.400s superseded.",
+  "v3_frames": {
+    "0": {
+      "global_frame": 528,
+      "seconds": 17.6
+    },
+    "26": {
+      "global_frame": 554,
+      "seconds": 18.466666666666665
+    },
+    "37": {
+      "global_frame": 565,
+      "seconds": 18.833333333333332
+    },
+    "41": {
+      "global_frame": 569,
+      "seconds": 18.966666666666665
+    },
+    "44": {
+      "global_frame": 572,
+      "seconds": 19.066666666666666
+    },
+    "67": {
+      "global_frame": 595,
+      "seconds": 19.833333333333332
+    },
+    "83": {
+      "global_frame": 611,
+      "seconds": 20.366666666666667
+    },
+    "84": {
+      "global_frame": 612,
+      "seconds": 20.4
+    },
+    "113": {
+      "global_frame": 641,
+      "seconds": 21.366666666666667
+    },
+    "149": {
+      "global_frame": 677,
+      "seconds": 22.566666666666666
+    }
+  },
+  "events": {
+    "start": 510,
+    "compare": 565,
+    "select": 595,
+    "withdraw_end": 611,
+    "travel": 611,
+    "dock": 641,
+    "repeat": 750,
+    "end": 885,
+    "token": {
+      "id": "reply-01",
+      "text": "AI"
+    },
+    "candidates": [
+      "AI",
+      "models",
+      "it"
+    ],
+    "cycles": [
+      [
+        750,
+        770,
+        "can"
+      ],
+      [
+        772,
+        789,
+        "learn"
+      ],
+      [
+        790,
+        805,
+        "from"
+      ],
+      [
+        806,
+        819,
+        "examples"
+      ]
+    ],
+    "dock_sfx": {
+      "duration_samples": 3360,
+      "frequency_hz": 720,
+      "amplitude": 0.016
+    },
+    "platforms": {
+      "Instagram": [
+        [
+          0,
+          0,
+          1080,
+          220
+        ],
+        [
+          0,
+          1600,
+          1080,
+          1920
+        ],
+        [
+          920,
+          500,
+          1080,
+          1600
+        ]
+      ],
+      "YouTube": [
+        [
+          0,
+          0,
+          1080,
+          210
+        ],
+        [
+          0,
+          1640,
+          1080,
+          1920
+        ],
+        [
+          930,
+          530,
+          1080,
+          1640
+        ]
+      ],
+      "Facebook": [
+        [
+          0,
+          0,
+          1080,
+          200
+        ],
+        [
+          0,
+          1590,
+          1080,
+          1920
+        ],
+        [
+          930,
+          520,
+          1080,
+          1590
+        ]
+      ],
+      "TikTok": [
+        [
+          0,
+          0,
+          1080,
+          250
+        ],
+        [
+          0,
+          1590,
+          1080,
+          1920
+        ],
+        [
+          910,
+          520,
+          1080,
+          1590
+        ]
+      ]
+    },
+    "anchors": [
+      [
+        340,
+        282
+      ],
+      [
+        740,
+        282
+      ],
+      [
+        540,
+        1545
+      ]
+    ],
+    "result_title": 682,
+    "blue_editorial": {
+      "proof_origin": 528,
+      "context": 565,
+      "candidates": 569,
+      "settled": 678,
+      "result_hold_end": 678
+    }
+  },
+  "branding": {
+    "educational_end_exclusive": 1365,
+    "outro": [
+      1365,
+      1440
+    ],
+    "ordinary_captions_end_exclusive": 1365
+  },
+  "boundary_frames": [
+    {
+      "frame": 104,
+      "seconds": 3.466666666666667,
+      "shot": "s01",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "41c30c091eef339273686f385106def400a6a07a5564cccaaaee51c9b41a3a87"
+    },
+    {
+      "frame": 105,
+      "seconds": 3.5,
+      "shot": "s02",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "8b89c54aa71478a81c50e0120d7bf02c4f51db5bdd4649c714ead3542c56a421"
+    },
+    {
+      "frame": 106,
+      "seconds": 3.533333333333333,
+      "shot": "s02",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "846b4eeb1fbb44bb74419b731f5fdf15465bf37d7b96058f21f9c753a551b4ca"
+    },
+    {
+      "frame": 209,
+      "seconds": 6.966666666666667,
+      "shot": "s02",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "2dd14659cb900ccd682b03decd5a24d8fa19fb0375b808a103718b4b23ade117"
+    },
+    {
+      "frame": 210,
+      "seconds": 7.0,
+      "shot": "s03",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "b07b22b531799877964491c9f610f712e83ad610cf9d8dfd2540603f64c7218c"
+    },
+    {
+      "frame": 211,
+      "seconds": 7.033333333333333,
+      "shot": "s03",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "4c40dbdb990f3521a7b22ac0d7286db078f09aab207491dea761b881ddbd49a1"
+    },
+    {
+      "frame": 314,
+      "seconds": 10.466666666666667,
+      "shot": "s03",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "c9dc322dedfcc0a2136a185889936863e8ecedaaf05ec051f4940e184594da74"
+    },
+    {
+      "frame": 315,
+      "seconds": 10.5,
+      "shot": "s04",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "e303081fcf429388efe5391dfca09c515fd3a6fe4873191cb12006c3492809eb"
+    },
+    {
+      "frame": 316,
+      "seconds": 10.533333333333333,
+      "shot": "s04",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "2bf37423cf82755ed933c93e93e306d18b9a448d47c5df0de168a932736e7413"
+    },
+    {
+      "frame": 419,
+      "seconds": 13.966666666666667,
+      "shot": "s04",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "7ccfdf721edda55a0efe384634497fe8b2554b822450caa48511761a22bbc40e"
+    },
+    {
+      "frame": 420,
+      "seconds": 14.0,
+      "shot": "s05",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "78e21db8474839f98bac9b514e510700203cc199958fd5bcad7e9bc002fc75b4"
+    },
+    {
+      "frame": 421,
+      "seconds": 14.033333333333333,
+      "shot": "s05",
+      "id": null,
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "dd7265cb94c3e6bbbcd4b76e55ab9b2198f7fecec92f64b0bac131fa8c8a4823"
+    },
+    {
+      "frame": 524,
+      "seconds": 17.466666666666665,
+      "shot": "s05",
+      "id": "reply-01",
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "3205b0aa71a9badb88af3b4d3b096904e5d60b732e184d15009d72a023e92a86"
+    },
+    {
+      "frame": 525,
+      "seconds": 17.5,
+      "shot": "s06",
+      "id": "reply-01",
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "3360a7f53c59933442d36a8fe627fa4eb11d025331fb8d261ea81f0ca5bb6f2d"
+    },
+    {
+      "frame": 526,
+      "seconds": 17.533333333333335,
+      "shot": "s06",
+      "id": "reply-01",
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "278c5c8bbb922a4ab0ce27e28f12ec6faea1953b519886623abb750bdf022e26"
+    },
+    {
+      "frame": 527,
+      "seconds": 17.566666666666666,
+      "shot": "s06",
+      "id": "reply-01",
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "69935010c3d149c230128f5e6596d49dd4b8fa997386d554e08478a82c243ca3"
+    },
+    {
+      "frame": 528,
+      "seconds": 17.6,
+      "shot": "s06",
+      "id": "reply-01",
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "6797c162d085dd1ebe7e0edd24cc7d344ddcc189507ac6e434186272be35ea40"
+    },
+    {
+      "frame": 564,
+      "seconds": 18.8,
+      "shot": "s06",
+      "id": "reply-01",
+      "reply": [],
+      "caption": "Model context se agle token",
+      "published_rgb_sha256": "6d2fc0c3cfa18a4ca6ea41f203e61fb7a4168d6914a6b5608a7308b5e57f25fc"
+    },
+    {
+      "frame": 565,
+      "seconds": 18.833333333333332,
+      "shot": "s06",
+      "id": "reply-01",
+      "reply": [],
+      "caption": "Model context se agle token",
+      "published_rgb_sha256": "f563029fdce6a52b7d92e4e342d84f989ef2ed69b48eab57138ba032aae5cc28"
+    },
+    {
+      "frame": 568,
+      "seconds": 18.933333333333334,
+      "shot": "s06",
+      "id": "reply-01",
+      "reply": [],
+      "caption": "Model context se agle token",
+      "published_rgb_sha256": "4277fd5079628b0b7b6eb2ee6b2af73dc633be878d5fb3350a93ae6600ab0ac4"
+    },
+    {
+      "frame": 569,
+      "seconds": 18.966666666666665,
+      "shot": "s06",
+      "id": "reply-01",
+      "reply": [],
+      "caption": "Model context se agle token",
+      "published_rgb_sha256": "0c8138b4d33ef9fd17e556995c2970533c559121cf96be7b2b605211989636b1"
+    },
+    {
+      "frame": 610,
+      "seconds": 20.333333333333332,
+      "shot": "s06",
+      "id": "reply-01",
+      "reply": [],
+      "caption": "ke options estimate karta hai.",
+      "published_rgb_sha256": "ee03f046cd4550a61c3964800d8841cf6efd98b2d7b9a1fb621bfb45ce7b0f1c"
+    },
+    {
+      "frame": 611,
+      "seconds": 20.366666666666667,
+      "shot": "s06",
+      "id": "reply-01",
+      "reply": [],
+      "caption": "ke options estimate karta hai.",
+      "published_rgb_sha256": "36c3c098cfc0e76ad3d05d4ce1869879631a5e45a87a3b0a36fed01d3be3d419"
+    },
+    {
+      "frame": 629,
+      "seconds": 20.966666666666665,
+      "shot": "s06",
+      "id": "reply-01",
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "737fc8aefabe40f6d97e391ec68719b496dbfb48893daa64046030a30c4befb7"
+    },
+    {
+      "frame": 630,
+      "seconds": 21.0,
+      "shot": "s07",
+      "id": "reply-01",
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "88f77519cae4ecdf8a6d95ed3d183128cac47c58612d7bcf5c54655ebf634802"
+    },
+    {
+      "frame": 631,
+      "seconds": 21.033333333333335,
+      "shot": "s07",
+      "id": "reply-01",
+      "reply": [],
+      "caption": null,
+      "published_rgb_sha256": "7db01b6125320e0e5217b34aecced0829522c85a879ab1d7aca875c65081fb0c"
+    },
+    {
+      "frame": 640,
+      "seconds": 21.333333333333332,
+      "shot": "s07",
+      "id": "reply-01",
+      "reply": [],
+      "caption": "Ek token output mein judta hai.",
+      "published_rgb_sha256": "da8391e162307d1d8e98a9b9440a0482806a067662ce4e09345134193f71775e"
+    },
+    {
+      "frame": 641,
+      "seconds": 21.366666666666667,
+      "shot": "s07",
+      "id": "reply-01",
+      "reply": [
+        "AI"
+      ],
+      "caption": "Ek token output mein judta hai.",
+      "published_rgb_sha256": "e324a58aff944afc86337b2d35a778ffbe768d011dc35fda47dea166e4fa6a84"
+    },
+    {
+      "frame": 642,
+      "seconds": 21.4,
+      "shot": "s07",
+      "id": "reply-01",
+      "reply": [
+        "AI"
+      ],
+      "caption": "Ek token output mein judta hai.",
+      "published_rgb_sha256": "9a732a6a632b2239e1c5d90d6746428829dbaa63c017ec154725e48f9e05d60a"
+    },
+    {
+      "frame": 677,
+      "seconds": 22.566666666666666,
+      "shot": "s07",
+      "id": "reply-01",
+      "reply": [
+        "AI"
+      ],
+      "caption": "Ek token output mein judta hai.",
+      "published_rgb_sha256": "e7b98d891f9f24a39109eef2d149cd44fb65aa337052bea87fc58e5f91609560"
+    },
+    {
+      "frame": 678,
+      "seconds": 22.6,
+      "shot": "s07",
+      "id": "reply-01",
+      "reply": [
+        "AI"
+      ],
+      "caption": "Ek token output mein judta hai.",
+      "published_rgb_sha256": "e7b98d891f9f24a39109eef2d149cd44fb65aa337052bea87fc58e5f91609560"
+    },
+    {
+      "frame": 695,
+      "seconds": 23.166666666666668,
+      "shot": "s07",
+      "id": "reply-01",
+      "reply": [
+        "AI"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "91ca5c8aa5ba9a24ab26ef3f1c9828173815bfb7ae08b7ca86beecc36d899f62"
+    },
+    {
+      "frame": 696,
+      "seconds": 23.2,
+      "shot": "s07",
+      "id": "reply-01",
+      "reply": [
+        "AI"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "aa4d0d5dbbd716f4aefd418049e43c89e9e6fd6f11f0c9d397fab1dcbac5f9c6"
+    },
+    {
+      "frame": 749,
+      "seconds": 24.966666666666665,
+      "shot": "s07",
+      "id": "reply-01",
+      "reply": [
+        "AI"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "16933bf32c6f9ad06ee401b4a84076b848bc1868f25ce46437a3c39ef4f05f1a"
+    },
+    {
+      "frame": 750,
+      "seconds": 25.0,
+      "shot": "s08",
+      "id": "reply-01",
+      "reply": [
+        "AI"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "09ff856d3dba21225c473f83803d27a705ac1317d633e21d1117eb510dc7002e"
+    },
+    {
+      "frame": 751,
+      "seconds": 25.033333333333335,
+      "shot": "s08",
+      "id": "reply-01",
+      "reply": [
+        "AI"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "dc67109c1acc704c1e594333906127ab836154382bb60289b0414d2724e15717"
+    },
+    {
+      "frame": 769,
+      "seconds": 25.633333333333333,
+      "shot": "s08",
+      "id": "reply-01",
+      "reply": [
+        "AI"
+      ],
+      "caption": "Uske baad wahi process repeat hota hai.",
+      "published_rgb_sha256": "9fbcafdf196f619055327e677d0bbf4609abfeb46c065c6b2016fc4a57b43af0"
+    },
+    {
+      "frame": 770,
+      "seconds": 25.666666666666668,
+      "shot": "s08",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can"
+      ],
+      "caption": "Uske baad wahi process repeat hota hai.",
+      "published_rgb_sha256": "ec71e93f27aacdeb4926f255c7860b98acc8c2e060759ee01385211873bb37f1"
+    },
+    {
+      "frame": 884,
+      "seconds": 29.466666666666665,
+      "shot": "s08",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "0ba944986c85478662129bed7821896a08b8d60fb4d8139d5cfda370d343d6dc"
+    },
+    {
+      "frame": 885,
+      "seconds": 29.5,
+      "shot": "s09",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "9e534f6124a33cf0f79460bce396575138b5243cd023651ce479cabb7fb9c851"
+    },
+    {
+      "frame": 886,
+      "seconds": 29.533333333333335,
+      "shot": "s09",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "643c9e4753265329edeb463ec12f06f563a654f7608aa1680e51b323a3b70995"
+    },
+    {
+      "frame": 1004,
+      "seconds": 33.46666666666667,
+      "shot": "s09",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "2b0e4ebe7108258f6bcc60927a5b50b32f46b97b9adf8f98357a4842b61b13c9"
+    },
+    {
+      "frame": 1005,
+      "seconds": 33.5,
+      "shot": "s10",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "12c8ad34d0b220030c55cd1d3579fc8f748a8e1ccdb35bad331e3a03fb0be805"
+    },
+    {
+      "frame": 1006,
+      "seconds": 33.53333333333333,
+      "shot": "s10",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "7be0ba5f715c80890ddcf6a6202a66e2d82b1fa101f4a52d7896071e0edfb9aa"
+    },
+    {
+      "frame": 1139,
+      "seconds": 37.96666666666667,
+      "shot": "s10",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "587ae7d0ec74c9ecf81ff92d9a3704ca3d0bff5f6376e8b4235fc44e53ac0427"
+    },
+    {
+      "frame": 1140,
+      "seconds": 38.0,
+      "shot": "s11",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "aba212a5dd090143ff47cb82c5a2b9bd8d0c8460eee13356c8eb2b728a52d67c"
+    },
+    {
+      "frame": 1141,
+      "seconds": 38.03333333333333,
+      "shot": "s11",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "5e8608e9e88b8476dbd4deaa7162ba2f2888e100682bb8b8a7c8246882f438c8"
+    },
+    {
+      "frame": 1289,
+      "seconds": 42.96666666666667,
+      "shot": "s11",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "292c690b8471c9b835ca683bd0c9e1a5e65fb0d89d863bb3b0bb7d7e67ecc567"
+    },
+    {
+      "frame": 1290,
+      "seconds": 43.0,
+      "shot": "s12",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "0004d08b2f3658a211b5cc149a71b1fa7bbb30fbefa6c08e722d003989f5f570"
+    },
+    {
+      "frame": 1291,
+      "seconds": 43.03333333333333,
+      "shot": "s12",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "c85eece06f8f20b48daf39445e0edfed90974175e337231d65d0358b0e709327"
+    },
+    {
+      "frame": 1364,
+      "seconds": 45.46666666666667,
+      "shot": "s12",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": "Prompt se tokens, prediction se reply,",
+      "published_rgb_sha256": "e38c2136fc8ba89c7795b259eac57ed4350227660f4c0d7d7d105330875a4ae3"
+    },
+    {
+      "frame": 1365,
+      "seconds": 45.5,
+      "shot": "s12",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "883634bf8115fb1e2d85420692e5485c66f777c36f21951d2412d2d1d5d50927"
+    },
+    {
+      "frame": 1439,
+      "seconds": 47.96666666666667,
+      "shot": "s12",
+      "id": "reply-01",
+      "reply": [
+        "AI",
+        "can",
+        "learn",
+        "from",
+        "examples"
+      ],
+      "caption": null,
+      "published_rgb_sha256": "8bbbe612454d08c25146d79af07636a817aad17fcb06f3ad067cfbc63c38d96e"
+    }
+  ],
+  "audio_correlation": 0.9997080845953629,
+  "master_sha256": "12d25931a58b7e58e7832e49db2c99597f153cd2703cd1bb2c59c3236223105b"
+}

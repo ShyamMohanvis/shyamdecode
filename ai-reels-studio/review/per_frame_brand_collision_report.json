@@ -1,0 +1,13 @@
+{
+  "duration": 48.0,
+  "frames_checked": 1440,
+  "brand_box": [
+    64,
+    268,
+    360,
+    322
+  ],
+  "minimum_gap_design_px": 24,
+  "collision_count": 0,
+  "collisions": []
+}

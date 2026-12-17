@@ -1,0 +1,9 @@
+दो घंटे का gameplay record किया। अब best moments ढूँढने के लिए पूरी recording फिर से देखोगे?
+
+SharkyClips एक open-source tool है। ये audio peaks और reactions जैसे signals से उन moments की shortlist बनाने में मदद करता है जिन्हें तुम review कर सकते हो।
+
+इस demo में मैंने simulated gameplay पर एक अलग local detector चलाया। तीन candidates मिले। एक चुना, और उसी moment का vertical MP4 export हुआ।
+
+SharkyClips भी vertical clips, subtitles और titles बनाने में मदद कर सकता है। लेकिन कोई tool guarantee नहीं देता कि उसका चुना clip viral होगा। GTA 6 footage पर SharkyClips का result अभी verify नहीं किया है।
+
+Post करने से पहले moment, crop, captions और footage के rights खुद check करो। GitHub link और setup guide चाहिए? Comment करो “GTA”।

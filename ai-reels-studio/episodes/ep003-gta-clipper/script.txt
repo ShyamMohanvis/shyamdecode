@@ -1,0 +1,21 @@
+GTA 6 आ गया! लेकिन अगर तुम घंटों gameplay record करते हो, तो हर मज़ेदार moment ढूँढोगे कैसे?
+
+सोचो—दो घंटे की recording। उसमें से चाहिए बस तीस सेकंड का ज़बरदस्त clip.
+
+अब इसके लिए हर minute manually देखना ज़रूरी नहीं।
+
+GitHub पर एक open-source project है—SharkyClips.
+
+ये gameplay के audio, reactions और दूसरे signals से highlight moments ढूँढने में मदद करता है।
+
+फिर उन moments को vertical clips में बदल सकता है, subtitles और titles के साथ.
+
+मतलब लंबी recording से Instagram Reel या YouTube Short बनाने का काफी काम automate हो सकता है।
+
+लेकिन हर clip perfect नहीं होगा। Final selection, crop और copyright तुम्हें check करना है।
+
+Project का GitHub link और setup guide चाहिए?
+
+Comment करो “GTA”.
+
+और ये Reel उस दोस्त को भेजो जो घंटों gameplay record करता है, लेकिन कभी clips नहीं बनाता!

@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "jsxImportSource": "@motion-canvas/2d/lib",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@brand/*": ["brand/*"],
+      "@content/*": ["content/*"],
+      "@assets/*": ["assets/*"],
+      "@avatar/*": ["src/avatar/*"],
+      "@components/*": ["src/components/*"]
+    },
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": false,
+    "types": ["vite/client"]
+  },
+  "include": ["src/**/*", "scripts/**/*", "vite.config.ts", "src/jsx.d.ts"],
+  "exclude": ["node_modules", "dist", "output"]
+}

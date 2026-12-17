@@ -1,0 +1,167 @@
+{
+  "removed_frames": [
+    [
+      218,
+      233
+    ],
+    [
+      340,
+      348
+    ],
+    [
+      509,
+      517
+    ],
+    [
+      557,
+      562
+    ],
+    [
+      611,
+      620
+    ],
+    [
+      708,
+      717
+    ],
+    [
+      794,
+      802
+    ],
+    [
+      889,
+      903
+    ],
+    [
+      974,
+      984
+    ],
+    [
+      1151,
+      1156
+    ],
+    [
+      1221,
+      1248
+    ],
+    [
+      1357,
+      1381
+    ]
+  ],
+  "runtime": 45.96666666666667,
+  "scene_starts": [
+    0,
+    88,
+    221,
+    329,
+    491,
+    531,
+    675,
+    774,
+    830,
+    978,
+    1076,
+    1132
+  ],
+  "captions": [
+    {
+      "frame": 0,
+      "lines": [
+        "Three AI tools. Three different jobs."
+      ]
+    },
+    {
+      "frame": 88,
+      "lines": [
+        "Build a workflow, write code,",
+        "or explore a large model."
+      ]
+    },
+    {
+      "frame": 221,
+      "lines": [
+        "First: ChatDev. Imagine a task planner."
+      ]
+    },
+    {
+      "frame": 329,
+      "lines": [
+        "Connect agents on a visual canvas."
+      ]
+    },
+    {
+      "frame": 388,
+      "lines": [
+        "Plan, design, code, and test."
+      ]
+    },
+    {
+      "frame": 491,
+      "lines": [
+        "All in one workflow."
+      ]
+    },
+    {
+      "frame": 531,
+      "lines": [
+        "Second: CodeGeeX."
+      ]
+    },
+    {
+      "frame": 588,
+      "lines": [
+        "Get code suggestions in VS Code."
+      ]
+    },
+    {
+      "frame": 675,
+      "lines": [
+        "Need that Python function in JavaScript?"
+      ]
+    },
+    {
+      "frame": 774,
+      "lines": [
+        "Run the same test inputs in both."
+      ]
+    },
+    {
+      "frame": 830,
+      "lines": [
+        "Third: DeepSeek V3."
+      ]
+    },
+    {
+      "frame": 909,
+      "lines": [
+        "671 billion total parameters."
+      ]
+    },
+    {
+      "frame": 978,
+      "lines": [
+        "Only some experts activate per token."
+      ]
+    },
+    {
+      "frame": 1076,
+      "lines": [
+        "Download the original model weights."
+      ]
+    },
+    {
+      "frame": 1132,
+      "lines": [
+        "Want official links and a setup checklist?"
+      ]
+    },
+    {
+      "frame": 1242,
+      "lines": [
+        "Comment \u201cAI TOOLS\u201d."
+      ]
+    }
+  ],
+  "outro_frame": 1307
+}

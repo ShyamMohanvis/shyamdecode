@@ -1,0 +1,142 @@
+{
+  "source": "https://github.com/coleam00/skills",
+  "commit": "bca556037b7f95b3f3ea7e0653e5c490146dbfb8",
+  "license": "MIT",
+  "installer_scope": "project",
+  "skills": [
+    {
+      "skill": "prime-codebase",
+      "root": ".agents/skills/prime-codebase",
+      "files": [
+        {
+          "file": "SKILL.md",
+          "upstream_git_blob_sha256": "ddb2abc82352b52bea535f2a84d6d65ef738209fb347d75413dca57c41da58a2",
+          "checkout_sha256": "ddb2abc82352b52bea535f2a84d6d65ef738209fb347d75413dca57c41da58a2",
+          "installed_sha256": "b31cd421c489c78c0f781ec5bd6d40104eb73e62b2e4a0afa53eebdd2b59cff2"
+        }
+      ],
+      "license_sha256": "845c3fa5cb7115cf152e3c686249008586cea58becccb9790c7542cb02437d26"
+    },
+    {
+      "skill": "piv-plan-implementation",
+      "root": ".agents/skills/piv-plan-implementation",
+      "files": [
+        {
+          "file": "SKILL.md",
+          "upstream_git_blob_sha256": "d19120b0fdfbca18eab24979c8410ae09242be2e0f27970b9bf93f9e08c63ff6",
+          "checkout_sha256": "d19120b0fdfbca18eab24979c8410ae09242be2e0f27970b9bf93f9e08c63ff6",
+          "installed_sha256": "a8bda9495cc3cef97084f5c5ef0d9fd55df948f61d97bb16434f5228fd4696f5"
+        }
+      ],
+      "license_sha256": "845c3fa5cb7115cf152e3c686249008586cea58becccb9790c7542cb02437d26"
+    },
+    {
+      "skill": "piv-implement",
+      "root": ".agents/skills/piv-implement",
+      "files": [
+        {
+          "file": "SKILL.md",
+          "upstream_git_blob_sha256": "e9e5b1fec44598beb1c0cfaa20631f58873a631a9f7124f3d0a7bc41783d50a3",
+          "checkout_sha256": "e9e5b1fec44598beb1c0cfaa20631f58873a631a9f7124f3d0a7bc41783d50a3",
+          "installed_sha256": "c9071bf3d3d708a8c307abdd140fa22413bd6d02e352ea5c92cd788e49893088"
+        }
+      ],
+      "license_sha256": "845c3fa5cb7115cf152e3c686249008586cea58becccb9790c7542cb02437d26"
+    },
+    {
+      "skill": "piv-validate",
+      "root": ".agents/skills/piv-validate",
+      "files": [
+        {
+          "file": "SKILL.md",
+          "upstream_git_blob_sha256": "ddd06fb3c73c79787fef0a077453189a299c795e28c85a4e5fbe1b84b97173d4",
+          "checkout_sha256": "ddd06fb3c73c79787fef0a077453189a299c795e28c85a4e5fbe1b84b97173d4",
+          "installed_sha256": "1d393baff3d7328f986b8451f09c4f5a2949760a2b16bb2f1df0a6fe1c820486"
+        }
+      ],
+      "license_sha256": "845c3fa5cb7115cf152e3c686249008586cea58becccb9790c7542cb02437d26"
+    },
+    {
+      "skill": "piv-review-changes",
+      "root": ".agents/skills/piv-review-changes",
+      "files": [
+        {
+          "file": "SKILL.md",
+          "upstream_git_blob_sha256": "1d5025ba1bf2e8c373ea511f88d7500f16b333a07703590bec9bd69e7965926d",
+          "checkout_sha256": "1d5025ba1bf2e8c373ea511f88d7500f16b333a07703590bec9bd69e7965926d",
+          "installed_sha256": "a1d707a37c92b3859f89adf6ad6f28bf999af2ce321deb1ce93232542584e8a7"
+        }
+      ],
+      "license_sha256": "845c3fa5cb7115cf152e3c686249008586cea58becccb9790c7542cb02437d26"
+    },
+    {
+      "skill": "piv-investigate-issue",
+      "root": ".agents/skills/piv-investigate-issue",
+      "files": [
+        {
+          "file": "SKILL.md",
+          "upstream_git_blob_sha256": "3e75153adbcd9624d2595958509eb5e3381a1209885277b77f7dd1791c0ec38e",
+          "checkout_sha256": "3e75153adbcd9624d2595958509eb5e3381a1209885277b77f7dd1791c0ec38e",
+          "installed_sha256": "eeddcf0cef7cfd1f9f8456e3d92eb90c54f8fb5eb8944b8d4474e5f60d209933"
+        }
+      ],
+      "license_sha256": "845c3fa5cb7115cf152e3c686249008586cea58becccb9790c7542cb02437d26"
+    },
+    {
+      "skill": "rules-check-drift",
+      "root": ".agents/skills/rules-check-drift",
+      "files": [
+        {
+          "file": "SKILL.md",
+          "upstream_git_blob_sha256": "9017f6146f3a7dfb9c6df8e24c1ab2b6f0a684f665d2bb9b4e28b5a14d4ed91a",
+          "checkout_sha256": "9017f6146f3a7dfb9c6df8e24c1ab2b6f0a684f665d2bb9b4e28b5a14d4ed91a",
+          "installed_sha256": "3ddd01f2227c6cbb9f395258e24d96f63f08f2b5748d978b976b684f61e6dc2d"
+        }
+      ],
+      "license_sha256": "845c3fa5cb7115cf152e3c686249008586cea58becccb9790c7542cb02437d26"
+    },
+    {
+      "skill": "skills-create",
+      "root": ".agents/skills/skills-create",
+      "files": [
+        {
+          "file": "references/creating-skills.md",
+          "upstream_git_blob_sha256": "ed04593eed9d15b74c0eb66830dc7bae7d0348c5a8b9ea16656989b0d396b706",
+          "checkout_sha256": "ed04593eed9d15b74c0eb66830dc7bae7d0348c5a8b9ea16656989b0d396b706",
+          "installed_sha256": "ed04593eed9d15b74c0eb66830dc7bae7d0348c5a8b9ea16656989b0d396b706"
+        },
+        {
+          "file": "references/refactoring-skills.md",
+          "upstream_git_blob_sha256": "19c172b002a4e2f8bed0d74ef1b9ee16364d3293c5c0d8262f14e1c7a5b32439",
+          "checkout_sha256": "19c172b002a4e2f8bed0d74ef1b9ee16364d3293c5c0d8262f14e1c7a5b32439",
+          "installed_sha256": "19c172b002a4e2f8bed0d74ef1b9ee16364d3293c5c0d8262f14e1c7a5b32439"
+        },
+        {
+          "file": "references/skill-standards.md",
+          "upstream_git_blob_sha256": "3bed187854c0c5583a5cc53628f0f1ab2353982da907b8d6b9b2aaffae112711",
+          "checkout_sha256": "3bed187854c0c5583a5cc53628f0f1ab2353982da907b8d6b9b2aaffae112711",
+          "installed_sha256": "3bed187854c0c5583a5cc53628f0f1ab2353982da907b8d6b9b2aaffae112711"
+        },
+        {
+          "file": "references/validation.md",
+          "upstream_git_blob_sha256": "45cb8cd2356cfddb027b301a8951166931d6872bc003a7a8f613ad6de5831d60",
+          "checkout_sha256": "45cb8cd2356cfddb027b301a8951166931d6872bc003a7a8f613ad6de5831d60",
+          "installed_sha256": "45cb8cd2356cfddb027b301a8951166931d6872bc003a7a8f613ad6de5831d60"
+        },
+        {
+          "file": "SKILL.md",
+          "upstream_git_blob_sha256": "c23f846ab23cc33c108a6c75af7ff40c236a1ec5f8126ae1bd7f8f8fe939ffe2",
+          "checkout_sha256": "c23f846ab23cc33c108a6c75af7ff40c236a1ec5f8126ae1bd7f8f8fe939ffe2",
+          "installed_sha256": "1e7dbe2edbb78ad0dc75b37e4e5af3c228e30429a16927d3950eda1af4cc6fc8"
+        },
+        {
+          "file": "templates/SKILL.template.md",
+          "upstream_git_blob_sha256": "3f6f6d96f550f161abc2ff9433e98176917a0c9c2376012f92c1f27c17c9373c",
+          "checkout_sha256": "3f6f6d96f550f161abc2ff9433e98176917a0c9c2376012f92c1f27c17c9373c",
+          "installed_sha256": "3f6f6d96f550f161abc2ff9433e98176917a0c9c2376012f92c1f27c17c9373c"
+        }
+      ],
+      "license_sha256": "845c3fa5cb7115cf152e3c686249008586cea58becccb9790c7542cb02437d26"
+    }
+  ]
+}

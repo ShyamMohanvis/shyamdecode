@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "brand": "1.0.0",
+  "id": "ep003-gta-final-v3",
+  "mode": "narrated",
+  "fps": 30,
+  "screen_language": "en",
+  "script": "script.txt",
+  "narration": "Viraj_Tightened.wav",
+  "grade_preset": "grade.v1.json",
+  "approvals": {
+    "script": "approved"
+  },
+  "beats": [
+    {
+      "frame": 0,
+      "spoken": "दो घंटे का GTA 6 gameplay… और चाहिए एक vertical clip?",
+      "purpose": "Long gameplay to short clips",
+      "visual": "final-open",
+      "support": "Original simulation and measured local data",
+      "headline": "Long gameplay to short clips",
+      "action": "Reveal the result with the speech cue",
+      "transition": "Cut at the next idea",
+      "audio_cue": "Viraj approved script",
+      "understanding": "Long gameplay to short clips",
+      "component": "illustration",
+      "illustration": "final-open",
+      "palette": "blue"
+    },
+    {
+      "frame": 118,
+      "spoken": "पहले result देखो। लंबी recording से एक छोटा clip, सीधे 9:16 में।",
+      "purpose": "Wide recording. Vertical clip.",
+      "visual": "final-result",
+      "support": "Original simulation and measured local data",
+      "headline": "Wide recording. Vertical clip.",
+      "action": "Reveal the result with the speech cue",
+      "transition": "Cut at the next idea",
+      "audio_cue": "Viraj approved script",
+      "understanding": "Wide recording. Vertical clip.",
+      "component": "illustration",
+      "illustration": "final-result",
+      "palette": "blue"
+    },
+    {
+      "frame": 282,
+      "spoken": "इस छोटे simulated demo में audio peaks से तीन moments मिले।",
+      "purpose": "Three candidate moments",
+      "visual": "final-timeline",
+      "support": "Original simulation and measured local data",
+      "headline": "Three candidate moments",
+      "action": "Reveal the result with the speech cue",
+      "transition": "Cut at the next idea",
+      "audio_cue": "Viraj approved script",
+      "understanding": "Three candidate moments",
+      "component": "illustration",
+      "illustration": "final-timeline",
+      "palette": "blue"
+    },
+    {
+      "frame": 388,
+      "spoken": "हमने एक चुना और उसे vertical MP4 में export किया।",
+      "purpose": "A local export",
+      "visual": "reset-demo",
+      "support": "Original simulation and measured local data",
+      "headline": "A local export",
+      "action": "Reveal the result with the speech cue",
+      "transition": "Cut at the next idea",
+      "audio_cue": "Viraj approved script",
+      "understanding": "A local export",
+      "component": "illustration",
+      "illustration": "reset-demo",
+      "palette": "blue"
+    },
+    {
+      "frame": 507,
+      "spoken": "SharkyClips एक open-source tool है।",
+      "purpose": "Open-source clipping",
+      "visual": "reset-project",
+      "support": "Original simulation and measured local data",
+      "headline": "Open-source clipping",
+      "action": "Reveal the result with the speech cue",
+      "transition": "Cut at the next idea",
+      "audio_cue": "Viraj approved script",
+      "understanding": "Open-source clipping",
+      "component": "illustration",
+      "illustration": "reset-project",
+      "palette": "blue"
+    },
+    {
+      "frame": 586,
+      "spoken": "ये highlights shortlist करने और captions के साथ vertical clips बनाने में मदद कर सकता है।",
+      "purpose": "Find highlights. Add captions.",
+      "visual": "final-caveat",
+      "support": "Original simulation and measured local data",
+      "headline": "Find highlights. Add captions.",
+      "action": "Reveal the result with the speech cue",
+      "transition": "Cut at the next idea",
+      "audio_cue": "Viraj approved script",
+      "understanding": "Find highlights. Add captions.",
+      "component": "illustration",
+      "illustration": "final-caveat",
+      "palette": "blue"
+    },
+    {
+      "frame": 747,
+      "spoken": "लेकिन crop में action गायब हो गया, तो clip बेकार।",
+      "purpose": "Check the crop",
+      "visual": "reset-check",
+      "support": "Original simulation and measured local data",
+      "headline": "Check the crop",
+      "action": "Reveal the result with the speech cue",
+      "transition": "Cut at the next idea",
+      "audio_cue": "Viraj approved script",
+      "understanding": "Check the crop",
+      "component": "illustration",
+      "illustration": "reset-check",
+      "palette": "blue"
+    },
+    {
+      "frame": 838,
+      "spoken": "Setup चाहिए? GitHub पर SharkyClips का README देखो।",
+      "purpose": "Get the setup guide",
+      "visual": "final-cta",
+      "support": "Original simulation and measured local data",
+      "headline": "Get the setup guide",
+      "action": "Reveal the result with the speech cue",
+      "transition": "Cut at the next idea",
+      "audio_cue": "Viraj approved script",
+      "understanding": "Get the setup guide",
+      "component": "illustration",
+      "illustration": "final-cta",
+      "palette": "blue"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 68,
+      "lines": [
+        "Two hours of GTA 6 gameplay…"
+      ]
+    },
+    {
+      "start": 70,
+      "end": 113,
+      "lines": [
+        "Need one vertical clip?"
+      ]
+    },
+    {
+      "start": 118,
+      "end": 151,
+      "lines": [
+        "Look at the result first."
+      ]
+    },
+    {
+      "start": 156,
+      "end": 268,
+      "lines": [
+        "One short clip from a long recording,",
+        "in 9:16."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 282,
+      "end": 386,
+      "lines": [
+        "In this simulation, audio peaks",
+        "gave us three candidates."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 388,
+      "end": 500,
+      "lines": [
+        "We picked one and exported",
+        "a vertical MP4."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 507,
+      "end": 580,
+      "lines": [
+        "SharkyClips is open source."
+      ]
+    },
+    {
+      "start": 586,
+      "end": 740,
+      "lines": [
+        "It helps shortlist highlights and",
+        "make vertical clips with captions."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 747,
+      "end": 834,
+      "lines": [
+        "A clip is useless if the crop",
+        "misses the action."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 838,
+      "end": 974,
+      "lines": [
+        "Need setup? Read the",
+        "SharkyClips README on GitHub."
+      ],
+      "accent": 1
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "fps": 30,
+  "duration": 53.13333333333333,
+  "source": "EP003_GTA_Clipper_Review.mp4",
+  "removed_frames": [
+    [
+      60,
+      73
+    ],
+    [
+      511,
+      525
+    ],
+    [
+      660,
+      666
+    ],
+    [
+      707,
+      715
+    ],
+    [
+      1243,
+      1251
+    ],
+    [
+      1417,
+      1432
+    ],
+    [
+      1462,
+      1473
+    ],
+    [
+      1535,
+      1551
+    ]
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "spoken": "दो घंटे का gameplay record किया। अब best moments ढूँढने के लिए पूरी recording फिर से देखोगे?",
+      "purpose": "Two hours. One good clip?",
+      "visual": "v2-hook",
+      "support": "Original art and real local test records where shown",
+      "headline": "Two hours. One good clip?",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "Two hours. One good clip?",
+      "component": "illustration",
+      "palette": "blue",
+      "labels": [],
+      "illustration": "v2-hook"
+    },
+    {
+      "frame": 185,
+      "spoken": "SharkyClips एक open-source tool है।",
+      "purpose": "SharkyClips Open-source clipping",
+      "visual": "headline",
+      "support": "Original art and real local test records where shown",
+      "headline": "SharkyClips|Open-source clipping",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "SharkyClips Open-source clipping",
+      "component": "headline",
+      "palette": "blue",
+      "labels": []
+    },
+    {
+      "frame": 266,
+      "spoken": "ये audio peaks और reactions जैसे signals से उन moments की shortlist बनाने में मदद करता है जिन्हें तुम review कर सकते हो।",
+      "purpose": "Signals narrow the search",
+      "visual": "cause_effect",
+      "support": "Original art and real local test records where shown",
+      "headline": "Signals narrow|the search",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "Signals narrow the search",
+      "component": "cause_effect",
+      "palette": "violet",
+      "labels": [
+        "Audio",
+        "Reaction",
+        "Shortlist"
+      ]
+    },
+    {
+      "frame": 503,
+      "spoken": "इस demo में मैंने simulated gameplay पर एक अलग local detector चलाया।",
+      "purpose": "A local demo",
+      "visual": "v2-timeline",
+      "support": "Original art and real local test records where shown",
+      "headline": "A local demo",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "A local demo",
+      "component": "illustration",
+      "palette": "green",
+      "labels": [],
+      "illustration": "v2-timeline"
+    },
+    {
+      "frame": 637,
+      "spoken": "तीन candidates मिले।",
+      "purpose": "Three candidates",
+      "visual": "gta-shortlist",
+      "support": "Original art and real local test records where shown",
+      "headline": "Three candidates",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "Three candidates",
+      "component": "illustration",
+      "palette": "violet",
+      "labels": [],
+      "illustration": "gta-shortlist"
+    },
+    {
+      "frame": 686,
+      "spoken": "एक चुना, और उसी moment का",
+      "purpose": "Pick one moment",
+      "visual": "v2-transition",
+      "support": "Original art and real local test records where shown",
+      "headline": "Pick one moment",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "Pick one moment",
+      "component": "illustration",
+      "palette": "violet",
+      "labels": [],
+      "illustration": "v2-transition"
+    },
+    {
+      "frame": 750,
+      "spoken": "vertical MP4 export हुआ।",
+      "purpose": "One vertical short",
+      "visual": "v2-result",
+      "support": "Original art and real local test records where shown",
+      "headline": "One vertical short",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "One vertical short",
+      "component": "illustration",
+      "palette": "teal",
+      "labels": [],
+      "illustration": "v2-result"
+    },
+    {
+      "frame": 823,
+      "spoken": "SharkyClips भी vertical clips, subtitles और titles बनाने में मदद कर सकता है।",
+      "purpose": "What SharkyClips can help with",
+      "visual": "process",
+      "support": "Original art and real local test records where shown",
+      "headline": "What SharkyClips|can help with",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "What SharkyClips can help with",
+      "component": "process",
+      "palette": "blue",
+      "labels": [
+        "Vertical",
+        "Subtitles",
+        "Titles"
+      ]
+    },
+    {
+      "frame": 966,
+      "spoken": "लेकिन कोई tool guarantee नहीं देता कि उसका चुना clip viral होगा।",
+      "purpose": "Assist the edit. You make the call.",
+      "visual": "headline",
+      "support": "Original art and real local test records where shown",
+      "headline": "Assist the edit.|You make the call.",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "Assist the edit. You make the call.",
+      "component": "headline",
+      "palette": "coral",
+      "labels": []
+    },
+    {
+      "frame": 1083,
+      "spoken": "GTA 6 footage पर SharkyClips का result अभी verify नहीं किया है।",
+      "purpose": "GTA VI compatibility Still unverified",
+      "visual": "headline",
+      "support": "Original art and real local test records where shown",
+      "headline": "GTA VI compatibility|Still unverified",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "GTA VI compatibility Still unverified",
+      "component": "headline",
+      "palette": "coral",
+      "labels": []
+    },
+    {
+      "frame": 1207,
+      "spoken": "Post करने से पहले moment, crop, captions और footage के rights खुद check करो।",
+      "purpose": "Before posting",
+      "visual": "process",
+      "support": "Original art and real local test records where shown",
+      "headline": "Before posting",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "Before posting",
+      "component": "process",
+      "palette": "teal",
+      "labels": [
+        "Moment",
+        "Crop",
+        "Captions",
+        "Rights"
+      ]
+    },
+    {
+      "frame": 1373,
+      "spoken": "GitHub link और setup guide चाहिए? Comment करो “GTA”।",
+      "purpose": "Want the setup guide? Comment GTA",
+      "visual": "headline",
+      "support": "Original art and real local test records where shown",
+      "headline": "Want the setup guide?|Comment GTA",
+      "action": "Follow the voice cue",
+      "transition": "Cut on the next spoken idea",
+      "audio_cue": "Existing Viraj take",
+      "understanding": "Want the setup guide? Comment GTA",
+      "component": "headline",
+      "palette": "amber",
+      "labels": []
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 60,
+      "lines": [
+        "You recorded two hours",
+        "of gameplay."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 74,
+      "end": 170,
+      "lines": [
+        "Watch it all again",
+        "to find the best moments?"
+      ],
+      "accent": 1
+    },
+    {
+      "start": 185,
+      "end": 259,
+      "lines": [
+        "SharkyClips is an",
+        "open-source tool."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 266,
+      "end": 356,
+      "lines": [
+        "It looks at audio peaks",
+        "and reactions."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 360,
+      "end": 498,
+      "lines": [
+        "It shortlists moments",
+        "for you to review."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 503,
+      "end": 633,
+      "lines": [
+        "I ran a separate local detector",
+        "on simulated gameplay."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 637,
+      "end": 674,
+      "lines": [
+        "Three candidates came up."
+      ]
+    },
+    {
+      "start": 686,
+      "end": 750,
+      "lines": [
+        "I picked one moment."
+      ]
+    },
+    {
+      "start": 750,
+      "end": 811,
+      "lines": [
+        "It exported as a vertical MP4."
+      ]
+    },
+    {
+      "start": 823,
+      "end": 913,
+      "lines": [
+        "SharkyClips can help with",
+        "vertical clips, subtitles and titles."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 913,
+      "end": 958,
+      "lines": [
+        "Those features assist your edit."
+      ]
+    },
+    {
+      "start": 966,
+      "end": 1076,
+      "lines": [
+        "No tool can guarantee",
+        "a viral clip."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 1083,
+      "end": 1202,
+      "lines": [
+        "SharkyClips on GTA VI footage",
+        "is still unverified."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 1207,
+      "end": 1283,
+      "lines": [
+        "Before posting, review",
+        "the moment and crop."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 1286,
+      "end": 1368,
+      "lines": [
+        "Check captions",
+        "and footage rights."
+      ],
+      "accent": 1
+    },
+    {
+      "start": 1373,
+      "end": 1460,
+      "lines": [
+        "Want the GitHub link",
+        "and setup guide?"
+      ],
+      "accent": 1
+    },
+    {
+      "start": 1465,
+      "end": 1513,
+      "lines": [
+        "Comment GTA."
+      ]
+    }
+  ],
+  "outro_frame": 1522
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "canonical_root": ".agents/skills",
+  "generated_root": ".claude/skills",
+  "mode": "apply",
+  "skills": [
+    {
+      "name": "shyam-reels-scripting",
+      "canonical": ".agents/skills/shyam-reels-scripting",
+      "claude": ".claude/skills/shyam-reels-scripting",
+      "canonical_files": {
+        "AUDIT.md": "cb25fcfc455837f3873d0eb5fd85ebe6347f4bafa34ef266a0f8eaeeb056b6c7",
+        "LICENSE": "ed17713237d18555a34c208bf0cb1ce347faa937731d509e265ce91be660e218",
+        "SKILL.md": "0bc4350a0c281b8f0158b404903dadb3bf642514eb33a717997d887f0d8de7d7"
+      },
+      "claude_files": {
+        "AUDIT.md": "cb25fcfc455837f3873d0eb5fd85ebe6347f4bafa34ef266a0f8eaeeb056b6c7",
+        "LICENSE": "ed17713237d18555a34c208bf0cb1ce347faa937731d509e265ce91be660e218",
+        "SKILL.md": "0bc4350a0c281b8f0158b404903dadb3bf642514eb33a717997d887f0d8de7d7"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "shyam-audio-editor",
+      "canonical": ".agents/skills/shyam-audio-editor",
+      "claude": ".claude/skills/shyam-audio-editor",
+      "canonical_files": {
+        "SKILL.md": "f44f063e1562be14e1fb1a8b1a04eba8d07bbefea443bf533bd97ced4c8323d6"
+      },
+      "claude_files": {
+        "SKILL.md": "f44f063e1562be14e1fb1a8b1a04eba8d07bbefea443bf533bd97ced4c8323d6"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "shyam-motion-director",
+      "canonical": ".agents/skills/shyam-motion-director",
+      "claude": ".claude/skills/shyam-motion-director",
+      "canonical_files": {
+        "SKILL.md": "bf07ba67ba5b6c5cf155d977e601225180f26fcb9b2a63c5a5f32448f03743b7"
+      },
+      "claude_files": {
+        "SKILL.md": "bf07ba67ba5b6c5cf155d977e601225180f26fcb9b2a63c5a5f32448f03743b7"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "shyam-reference-motion",
+      "canonical": ".agents/skills/shyam-reference-motion",
+      "claude": ".claude/skills/shyam-reference-motion",
+      "canonical_files": {
+        "references/motion-research.md": "d894bb7eddc66d0116180e6feba631a612e0eba751534b99acf14e415931f838",
+        "references/viral-tech-motion-cookbook.md": "7ef4d1df892a06338ecc098a5d7945600eb644a89157a0594dae2b6219e3f028",
+        "SKILL.md": "b7daf75f4c0a2a2f043e32454292f3c653441e7839b6623b8288476621f3d1ca"
+      },
+      "claude_files": {
+        "references/motion-research.md": "d894bb7eddc66d0116180e6feba631a612e0eba751534b99acf14e415931f838",
+        "references/viral-tech-motion-cookbook.md": "7ef4d1df892a06338ecc098a5d7945600eb644a89157a0594dae2b6219e3f028",
+        "SKILL.md": "b7daf75f4c0a2a2f043e32454292f3c653441e7839b6623b8288476621f3d1ca"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "shyam-release-gate",
+      "canonical": ".agents/skills/shyam-release-gate",
+      "claude": ".claude/skills/shyam-release-gate",
+      "canonical_files": {
+        "SKILL.md": "1646eaa232935765c8dda72eda38b833c9043a81e9953b08fdc7c1639fa3d55b"
+      },
+      "claude_files": {
+        "SKILL.md": "1646eaa232935765c8dda72eda38b833c9043a81e9953b08fdc7c1639fa3d55b"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "shyam-sound-qa",
+      "canonical": ".agents/skills/shyam-sound-qa",
+      "claude": ".claude/skills/shyam-sound-qa",
+      "canonical_files": {
+        "SKILL.md": "1a435d08bb6d55ac3b433fd7cfb38f5dc1fd02937cf8a6770d62bee7218dc965"
+      },
+      "claude_files": {
+        "SKILL.md": "1a435d08bb6d55ac3b433fd7cfb38f5dc1fd02937cf8a6770d62bee7218dc965"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "shyam-visual-qa",
+      "canonical": ".agents/skills/shyam-visual-qa",
+      "claude": ".claude/skills/shyam-visual-qa",
+      "canonical_files": {
+        "SKILL.md": "7ea6120b73d4bc167ffdca8068268cff8a37a077e75936b3d08c163e188a8116"
+      },
+      "claude_files": {
+        "SKILL.md": "7ea6120b73d4bc167ffdca8068268cff8a37a077e75936b3d08c163e188a8116"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "shyam-self-improving",
+      "canonical": ".agents/skills/shyam-self-improving",
+      "claude": ".claude/skills/shyam-self-improving",
+      "canonical_files": {
+        "references/evals.md": "3ce2bc2c6a291c5fb286241dedb47b31e22504d36ea04cc5e74e26f75ddd574a",
+        "SKILL.md": "83da8ae326f117f3d66fd1c3bd170edf770bbac2c1b6fd8f19da12837de6f17f"
+      },
+      "claude_files": {
+        "references/evals.md": "3ce2bc2c6a291c5fb286241dedb47b31e22504d36ea04cc5e74e26f75ddd574a",
+        "SKILL.md": "83da8ae326f117f3d66fd1c3bd170edf770bbac2c1b6fd8f19da12837de6f17f"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "shyam-self-repairing",
+      "canonical": ".agents/skills/shyam-self-repairing",
+      "claude": ".claude/skills/shyam-self-repairing",
+      "canonical_files": {
+        "references/evals.md": "b0d42e8051e4ef2f87760df12920799ad56ea9bfe66c931e1da2cc18e7e58912",
+        "SKILL.md": "a8c564022ba680130755e3cc1eec0961c984eb3ae894d53138c7bad72770129b"
+      },
+      "claude_files": {
+        "references/evals.md": "b0d42e8051e4ef2f87760df12920799ad56ea9bfe66c931e1da2cc18e7e58912",
+        "SKILL.md": "a8c564022ba680130755e3cc1eec0961c984eb3ae894d53138c7bad72770129b"
+      },
+      "status": "PASS"
+    }
+  ]
+}

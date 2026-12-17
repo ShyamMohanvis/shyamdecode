@@ -1,0 +1,47 @@
+{
+  "titles": [
+    "GLM 5.2: 744B Open MoE Model & 300M Daily Tokens",
+    "GLM 5.2, Z.ai CLI, MoE Architecture Explained",
+    "How to Choose Between GLM 5.2, Z.ai CLI, MoE Architecture",
+    "3 Developer Tools for Different Jobs",
+    "Build a Workflow, Write Code, or Run a Model"
+  ],
+  "description": "Get 300 million free tokens daily and run GLM 5.2 (744B MoE) via Z.ai CLI.\n\nFrontierSWE coding score of 74.4 trailing Claude Opus by only 0.7 points, at $0 cost.\nBenchmark results reflect specific SWE-bench tasks. Daily token drop available via Z.ai CLI with MIT-licensed model weights.\n\nOfficial resources\nZ.ai Platform: https://z.ai\nGLM Official Repository: https://github.com/THUDM/GLM-4\nTHUDM Models on Hugging Face: https://huggingface.co/THUDM",
+  "tags": [
+    "GLM 5.2",
+    "Z.ai CLI",
+    "744B MoE",
+    "FrontierSWE",
+    "Open Source AI",
+    "Claude Opus Alternative",
+    "free AI tokens",
+    "coding LLM",
+    "open weights",
+    "MIT license LLM"
+  ],
+  "pinned_comment": "Official resources\nZ.ai Platform: https://z.ai\nGLM Official Repository: https://github.com/THUDM/GLM-4\nTHUDM Models on Hugging Face: https://huggingface.co/THUDM",
+  "cover": {
+    "headline": "GLM 5.2 VS|CLAUDE OPUS",
+    "palette": "violet",
+    "design": "steps",
+    "labels": [
+      "FrontierSWE",
+      "0.7 Pt Gap",
+      "$0 vs $200"
+    ],
+    "layout": "Numbered benchmark comparison with headline"
+  },
+  "upload": {
+    "privacyStatus": "private",
+    "categoryId": "28",
+    "defaultLanguage": "hi",
+    "defaultAudioLanguage": "hi",
+    "captions": {
+      "language": "en",
+      "format": "burned-in"
+    },
+    "selfDeclaredMadeForKids": null,
+    "containsSyntheticMedia": null
+  },
+  "cover_file": "cover-2.png"
+}

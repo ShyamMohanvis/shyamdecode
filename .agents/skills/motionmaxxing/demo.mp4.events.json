@@ -1,0 +1,134 @@
+[
+ {
+  "t": 0.0667,
+  "frame": 2,
+  "type": "enter",
+  "label": "Notes"
+ },
+ {
+  "t": 0.0667,
+  "frame": 2,
+  "type": "word",
+  "label": "Notes"
+ },
+ {
+  "t": 0.2333,
+  "frame": 7,
+  "type": "enter",
+  "label": "that"
+ },
+ {
+  "t": 0.2333,
+  "frame": 7,
+  "type": "word",
+  "label": "that"
+ },
+ {
+  "t": 0.3667,
+  "frame": 11,
+  "type": "enter",
+  "label": "keep"
+ },
+ {
+  "t": 0.3667,
+  "frame": 11,
+  "type": "word",
+  "label": "keep"
+ },
+ {
+  "t": 0.6,
+  "frame": 18,
+  "type": "enter",
+  "label": "up."
+ },
+ {
+  "t": 0.6,
+  "frame": 18,
+  "type": "word",
+  "label": "up."
+ },
+ {
+  "t": 1,
+  "frame": 30,
+  "type": "show",
+  "label": "#dot"
+ },
+ {
+  "t": 2.2,
+  "frame": 66,
+  "type": "cut",
+  "label": "hide #sceneA show #sceneB"
+ },
+ {
+  "t": 2.2,
+  "frame": 66,
+  "type": "enter",
+  "label": "#card"
+ },
+ {
+  "t": 2.4667,
+  "frame": 74,
+  "type": "type",
+  "label": "start"
+ },
+ {
+  "t": 2.8,
+  "frame": 84,
+  "type": "cut",
+  "label": "dot lands as send button"
+ },
+ {
+  "t": 3.4333,
+  "frame": 103,
+  "type": "type",
+  "label": "end"
+ },
+ {
+  "t": 4.2333,
+  "frame": 127,
+  "type": "press",
+  "label": "#send"
+ },
+ {
+  "t": 4.3333,
+  "frame": 130,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 4.3667,
+  "frame": 131,
+  "type": "cut",
+  "label": "hide #sceneB show #sceneC"
+ },
+ {
+  "t": 5.1,
+  "frame": 153,
+  "type": "count",
+  "label": "land 10000"
+ },
+ {
+  "t": 5.2333,
+  "frame": 157,
+  "type": "snap",
+  "label": "#camC"
+ },
+ {
+  "t": 6.2667,
+  "frame": 188,
+  "type": "cut",
+  "label": "hide #sceneC show #sceneD"
+ },
+ {
+  "t": 6.2667,
+  "frame": 188,
+  "type": "enter",
+  "label": "#lockup"
+ },
+ {
+  "t": 6.2667,
+  "frame": 188,
+  "type": "logo",
+  "label": "Kestrel crash-in"
+ }
+]

@@ -1,0 +1,205 @@
+{
+  "lifecycle": [
+    "DRAFT",
+    "QA_READY",
+    "APPROVED",
+    "SCHEDULED",
+    "PUBLISHED",
+    "VERIFIED"
+  ],
+  "requested_publication_date": null,
+  "video_sha256": "3cf7199d9fd3be674ed52ab330fa3e5d55e07f1d4f69ac2206350d0538eb533f",
+  "size": [
+    540,
+    960
+  ],
+  "seconds": 45.966667,
+  "script_sha256": "275f7f9f197327584d408a143182ca1bc6a7e6f28f3e2ccefb8c57e2b13766ea",
+  "platforms": [
+    {
+      "platform": "instagram",
+      "state": "DRAFT",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "74c499509b04c2439ba3084241fd40432b90ad99761ff9d4b11c663cf180d48b",
+      "blockers": [
+        "Public guide URL absent or invalid",
+        "Spoken DM promise requires confirmed delivery",
+        "Public guide access is unverified",
+        "Invalid official URL",
+        "Claim missing dated primary source",
+        "Claim needs verification: Exact transcript implies blanket free access",
+        "Video overlay and caption placement review pending",
+        "Selected media is review-only or unconfirmed",
+        "video approval missing",
+        "caption approval missing",
+        "cover approval missing",
+        "claims approval missing",
+        "resource approval missing",
+        "connection approval missing",
+        "publication approval missing"
+      ],
+      "metadata": {
+        "titles": [
+          "AI Tools Every Developer Should Know: Start Here",
+          "3 Tools. 3 Different Jobs.",
+          "Which AI tool fits your next development task?"
+        ],
+        "caption": "Three developer tools for three different jobs: agent workflows, coding assistance, and model inference.\n\nCompare ChatDev’s visual workflows, CodeGeeX in VS Code, and DeepSeek V3’s downloadable weights.\n\nExplore the official setup docs in the resource list.",
+        "long_caption": "Which AI tool fits your next development task\n\nThree developer tools for three different jobs: agent workflows, coding assistance, and model inference.\n\nCompare ChatDev’s visual workflows, CodeGeeX in VS Code, and DeepSeek V3’s downloadable weights.\n\nRepository access, model licenses, hardware requirements, and inference fees differ by tool. The visual examples are illustrative.\n\nOfficial resources\nChatDev: https://github.com/OpenBMB/ChatDev\nCodeGeeX for VS Code: https://marketplace.visualstudio.com/items?itemName=aminer.codegeex\nDeepSeek V3 original weights: https://huggingface.co/deepseek-ai/DeepSeek-V3",
+        "hashtags": [
+          "#ChatDev",
+          "#CodeGeeX",
+          "#DeepSeek",
+          "#DeveloperTools"
+        ],
+        "keywords": [
+          "AI developer tools",
+          "ChatDev",
+          "CodeGeeX",
+          "DeepSeek V3",
+          "multi-agent workflow",
+          "VS Code coding assistant",
+          "open weights"
+        ],
+        "pinned_comment": "Official resources\nChatDev: https://github.com/OpenBMB/ChatDev\nCodeGeeX for VS Code: https://marketplace.visualstudio.com/items?itemName=aminer.codegeex\nDeepSeek V3 original weights: https://huggingface.co/deepseek-ai/DeepSeek-V3",
+        "reply_draft": "Start with the official setup documentation listed in the pinned comment.",
+        "resource_cta": "See official setup docs.",
+        "cover": {
+          "headline": "3 AI TOOLS|FOR DEVELOPERS",
+          "palette": "blue",
+          "design": "stack",
+          "labels": [
+            "Workflow",
+            "Code",
+            "Model"
+          ],
+          "layout": "Headline and diagonal tool slabs inside mobile-safe region"
+        },
+        "cover_file": "cover-1.png"
+      }
+    },
+    {
+      "platform": "youtube",
+      "state": "DRAFT",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "fcaa51493dfaf3574085c0c08acb3834ad470bf94ac3c8c70bf2fc6de48bb64c",
+      "blockers": [
+        "Public guide URL absent or invalid",
+        "Spoken DM promise requires confirmed delivery",
+        "Public guide access is unverified",
+        "Invalid official URL",
+        "Claim missing dated primary source",
+        "Claim needs verification: Exact transcript implies blanket free access",
+        "Video overlay and caption placement review pending",
+        "Selected media is review-only or unconfirmed",
+        "video approval missing",
+        "caption approval missing",
+        "cover approval missing",
+        "claims approval missing",
+        "resource approval missing",
+        "connection approval missing",
+        "publication approval missing"
+      ],
+      "metadata": {
+        "titles": [
+          "AI Tools Every Developer Should Know",
+          "ChatDev, CodeGeeX, DeepSeek V3 Explained",
+          "How to Choose Between ChatDev, CodeGeeX, DeepSeek V3",
+          "3 Developer Tools for Different Jobs",
+          "Build a Workflow, Write Code, or Run a Model"
+        ],
+        "description": "Three developer tools for three different jobs: agent workflows, coding assistance, and model inference.\n\nCompare ChatDev’s visual workflows, CodeGeeX in VS Code, and DeepSeek V3’s downloadable weights.\nRepository access, model licenses, hardware requirements, and inference fees differ by tool. The visual examples are illustrative.\n\nOfficial resources\nChatDev: https://github.com/OpenBMB/ChatDev\nCodeGeeX for VS Code: https://marketplace.visualstudio.com/items?itemName=aminer.codegeex\nDeepSeek V3 original weights: https://huggingface.co/deepseek-ai/DeepSeek-V3",
+        "tags": [
+          "AI developer tools",
+          "ChatDev",
+          "CodeGeeX",
+          "DeepSeek V3",
+          "multi-agent workflow",
+          "VS Code coding assistant",
+          "open weights"
+        ],
+        "pinned_comment": "Official resources\nChatDev: https://github.com/OpenBMB/ChatDev\nCodeGeeX for VS Code: https://marketplace.visualstudio.com/items?itemName=aminer.codegeex\nDeepSeek V3 original weights: https://huggingface.co/deepseek-ai/DeepSeek-V3",
+        "cover": {
+          "headline": "PICK THE|RIGHT AI TOOL",
+          "palette": "violet",
+          "design": "steps",
+          "labels": [
+            "ChatDev",
+            "CodeGeeX",
+            "DeepSeek V3"
+          ],
+          "layout": "Numbered comparison with headline above UI overlay region"
+        },
+        "upload": {
+          "privacyStatus": "private",
+          "categoryId": "28",
+          "defaultLanguage": "hi",
+          "defaultAudioLanguage": "hi",
+          "captions": {
+            "language": "en",
+            "format": "burned-in"
+          },
+          "selfDeclaredMadeForKids": null,
+          "containsSyntheticMedia": null
+        },
+        "cover_file": "cover-2.png"
+      }
+    },
+    {
+      "platform": "facebook",
+      "state": "DRAFT",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "e84c78cbb504a8e7dc8356b5853d0f0c933cfa3a69880ee4864ecc0d2b1f617f",
+      "blockers": [
+        "Public guide URL absent or invalid",
+        "Spoken DM promise requires confirmed delivery",
+        "Public guide access is unverified",
+        "Invalid official URL",
+        "Claim missing dated primary source",
+        "Claim needs verification: Exact transcript implies blanket free access",
+        "Video overlay and caption placement review pending",
+        "Selected media is review-only or unconfirmed",
+        "video approval missing",
+        "caption approval missing",
+        "cover approval missing",
+        "claims approval missing",
+        "resource approval missing",
+        "connection approval missing",
+        "publication approval missing"
+      ],
+      "metadata": {
+        "hook": "Which AI tool fits your next development task",
+        "post_text": "Which AI tool fits your next development task\n\nCompare ChatDev’s visual workflows, CodeGeeX in VS Code, and DeepSeek V3’s downloadable weights.\n\nRepository access, model licenses, hardware requirements, and inference fees differ by tool. The visual examples are illustrative.\n\nOfficial resources\nChatDev: https://github.com/OpenBMB/ChatDev\nCodeGeeX for VS Code: https://marketplace.visualstudio.com/items?itemName=aminer.codegeex\nDeepSeek V3 original weights: https://huggingface.co/deepseek-ai/DeepSeek-V3",
+        "takeaway": "Three developer tools for three different jobs: agent workflows, coding assistance, and model inference.",
+        "resource_links": [
+          "https://github.com/OpenBMB/ChatDev",
+          "https://marketplace.visualstudio.com/items?itemName=aminer.codegeex",
+          "https://huggingface.co/deepseek-ai/DeepSeek-V3"
+        ],
+        "language": "hi",
+        "format": "reel",
+        "cover": {
+          "headline": "3 AI TOOLS|FOR DEVELOPERS",
+          "palette": "blue",
+          "design": "stack",
+          "labels": [
+            "Workflow",
+            "Code",
+            "Model"
+          ],
+          "layout": "Headline and diagonal tool slabs inside mobile-safe region"
+        },
+        "cover_file": "cover-1.png"
+      }
+    }
+  ]
+}

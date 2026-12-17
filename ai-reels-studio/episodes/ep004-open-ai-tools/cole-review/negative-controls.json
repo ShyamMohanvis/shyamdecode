@@ -1,0 +1,5 @@
+{
+  "unexpected_object_within_allowed_roi": "Decoded pixels differ from the independently inspected CodeGeeX repair reference",
+  "missing_narration": "Decoded narration differs or has added/missing samples",
+  "manifest_overwrite": "validate_cole_review.py: error: Refusing to replace another artifact or input"
+}

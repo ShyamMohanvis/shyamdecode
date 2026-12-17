@@ -1,0 +1,9 @@
+भाई ऐसी animated history documentary वो भी बीस-बीस मिनट की। Summer 793. Ships came out of the open sea. The monks wrote of fiery dragons in the sky. Claude code से free में बना सकते हो तुम भी।
+
+आओ बताता हूं। उससे पहले video को like जरूर कर देना। तुम्हें तो पता ही है कि ऐसी animated documentaries कितनी viral जा रही है और उनके views और subscribers millions में जा रहे हैं।
+
+और एक pro tip अगर तुम English में narration डालोगे तो ये US में चलने के chances बढ़ जाते हैं जिससे CPM ज्यादा होगा और पैसा ज्यादा मिल सकता है। अब इसको बनाने के लिए चाहिए तीन चीजें।
+
+एक तो Claude code, एक voice model जैसे कि Kokoro जो कि Claude खुद install कर लेता है और ये बिल्कुल free है और तीसरी चीज है कोई image generation model जैसे कि FreeGPT या Gemini
+
+तुम्हारे हिसाब से जो तुम्हें use करना हो और बस अब तुम video बना सकते हो। इसकी पूरी stepwise guide और prompts मैंने इस guide में डाल के रखे हैं। इसके लिए comment कर देना और मुझे follow कर लो यार।

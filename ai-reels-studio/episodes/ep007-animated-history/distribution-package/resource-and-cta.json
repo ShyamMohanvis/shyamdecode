@@ -1,0 +1,37 @@
+{
+  "resource": {
+    "episode": "ep007-animated-history",
+    "keyword": "HISTORY",
+    "title": "AI Animated History Documentary Setup Guide",
+    "mode": "dm",
+    "test_status": "passed",
+    "public_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "public_access_verified": true,
+    "local_pdf": "Animated_History_Setup_Guide_v1.pdf"
+  },
+  "official_links": [
+    {
+      "title": "Kokoro-82M Open TTS",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M"
+    },
+    {
+      "title": "Claude Code CLI Documentation",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code"
+    },
+    {
+      "title": "English Heritage Lindisfarne 793 History",
+      "url": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/"
+    }
+  ],
+  "guide_sha256": "9952285f574ce0a598d4bdc9140d61b4eaad3ea581fbecaa2332e34ec5780a8a",
+  "proposal": {
+    "keyword": "HISTORY",
+    "enabled": false,
+    "test": [
+      "Confirm authorized account and supported trigger",
+      "Verify public guide on mobile",
+      "Test actual delivery with an eligible account",
+      "Check duplicate suppression and opt-out"
+    ]
+  }
+}

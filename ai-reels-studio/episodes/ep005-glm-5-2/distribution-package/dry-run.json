@@ -1,0 +1,164 @@
+{
+  "lifecycle": [
+    "DRAFT",
+    "QA_READY",
+    "APPROVED",
+    "SCHEDULED",
+    "PUBLISHED",
+    "VERIFIED"
+  ],
+  "requested_publication_date": "2026-11-21",
+  "video_sha256": "3d58997258d9b48e14850284707776f4816c8be93ac38385a8f06ec95d313334",
+  "size": [
+    1080,
+    1920
+  ],
+  "seconds": 41.216,
+  "script_sha256": "22a548d8ed6b7c4bc50cef9ee6e353719dc4f79120c84b1044b667efbe6963c6",
+  "platforms": [
+    {
+      "platform": "instagram",
+      "state": "QA_READY",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "890334c334b69590513eef5a34683269440610c1a9d9acefd08281fc57a7d453",
+      "blockers": [],
+      "metadata": {
+        "titles": [
+          "GLM 5.2: 744B Open MoE Model & 300M Daily Tokens: Start Here",
+          "3 Tools. 3 Different Jobs.",
+          "Paying $200/month for proprietary models when frontier open weights are accessible free?"
+        ],
+        "caption": "Get 300 million free tokens daily and run GLM 5.2 (744B MoE) via Z.ai CLI.\n\nFrontierSWE coding score of 74.4 trailing Claude Opus by only 0.7 points, at $0 cost.\n\nExplore the official setup docs in the resource list.",
+        "long_caption": "Paying $200/month for proprietary models when frontier open weights are accessible free?\n\nGet 300 million free tokens daily and run GLM 5.2 (744B MoE) via Z.ai CLI.\n\nFrontierSWE coding score of 74.4 trailing Claude Opus by only 0.7 points, at $0 cost.\n\nBenchmark results reflect specific SWE-bench tasks. Daily token drop available via Z.ai CLI with MIT-licensed model weights.\n\nOfficial resources\nZ.ai Platform: https://z.ai\nGLM Official Repository: https://github.com/THUDM/GLM-4\nTHUDM Models on Hugging Face: https://huggingface.co/THUDM",
+        "hashtags": [
+          "#GLM52",
+          "#OpenSourceAI",
+          "#AIDeveloper",
+          "#ZaiCLI",
+          "#ShyamDecode"
+        ],
+        "keywords": [
+          "GLM 5.2",
+          "Z.ai CLI",
+          "744B MoE",
+          "FrontierSWE",
+          "Open Source AI",
+          "Claude Opus Alternative",
+          "free AI tokens",
+          "coding LLM",
+          "open weights",
+          "MIT license LLM"
+        ],
+        "pinned_comment": "Official resources\nZ.ai Platform: https://z.ai\nGLM Official Repository: https://github.com/THUDM/GLM-4\nTHUDM Models on Hugging Face: https://huggingface.co/THUDM",
+        "reply_draft": "Start with the official setup documentation listed in the pinned comment.",
+        "resource_cta": "See official setup docs.",
+        "cover": {
+          "headline": "300M FREE|TOKENS / DAY",
+          "palette": "blue",
+          "design": "stack",
+          "labels": [
+            "300M Tokens",
+            "744B MoE",
+            "MIT License"
+          ],
+          "layout": "Kinetic numerical ticker above safe margins"
+        },
+        "cover_file": "cover-1.png"
+      }
+    },
+    {
+      "platform": "youtube",
+      "state": "QA_READY",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "6cf306e57ad194f9612730a1b1947f7579088bcb67b732e6a03be04f104c9872",
+      "blockers": [],
+      "metadata": {
+        "titles": [
+          "GLM 5.2: 744B Open MoE Model & 300M Daily Tokens",
+          "GLM 5.2, Z.ai CLI, MoE Architecture Explained",
+          "How to Choose Between GLM 5.2, Z.ai CLI, MoE Architecture",
+          "3 Developer Tools for Different Jobs",
+          "Build a Workflow, Write Code, or Run a Model"
+        ],
+        "description": "Get 300 million free tokens daily and run GLM 5.2 (744B MoE) via Z.ai CLI.\n\nFrontierSWE coding score of 74.4 trailing Claude Opus by only 0.7 points, at $0 cost.\nBenchmark results reflect specific SWE-bench tasks. Daily token drop available via Z.ai CLI with MIT-licensed model weights.\n\nOfficial resources\nZ.ai Platform: https://z.ai\nGLM Official Repository: https://github.com/THUDM/GLM-4\nTHUDM Models on Hugging Face: https://huggingface.co/THUDM",
+        "tags": [
+          "GLM 5.2",
+          "Z.ai CLI",
+          "744B MoE",
+          "FrontierSWE",
+          "Open Source AI",
+          "Claude Opus Alternative",
+          "free AI tokens",
+          "coding LLM",
+          "open weights",
+          "MIT license LLM"
+        ],
+        "pinned_comment": "Official resources\nZ.ai Platform: https://z.ai\nGLM Official Repository: https://github.com/THUDM/GLM-4\nTHUDM Models on Hugging Face: https://huggingface.co/THUDM",
+        "cover": {
+          "headline": "GLM 5.2 VS|CLAUDE OPUS",
+          "palette": "violet",
+          "design": "steps",
+          "labels": [
+            "FrontierSWE",
+            "0.7 Pt Gap",
+            "$0 vs $200"
+          ],
+          "layout": "Numbered benchmark comparison with headline"
+        },
+        "upload": {
+          "privacyStatus": "private",
+          "categoryId": "28",
+          "defaultLanguage": "hi",
+          "defaultAudioLanguage": "hi",
+          "captions": {
+            "language": "en",
+            "format": "burned-in"
+          },
+          "selfDeclaredMadeForKids": null,
+          "containsSyntheticMedia": null
+        },
+        "cover_file": "cover-2.png"
+      }
+    },
+    {
+      "platform": "facebook",
+      "state": "QA_READY",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "e5e325035c48fac983bc4a49fa6a9cf46e660dbe7303daf4df3f8aae9ad55000",
+      "blockers": [],
+      "metadata": {
+        "hook": "Paying $200/month for proprietary models when frontier open weights are accessible free?",
+        "post_text": "Paying $200/month for proprietary models when frontier open weights are accessible free?\n\nFrontierSWE coding score of 74.4 trailing Claude Opus by only 0.7 points, at $0 cost.\n\nBenchmark results reflect specific SWE-bench tasks. Daily token drop available via Z.ai CLI with MIT-licensed model weights.\n\nOfficial resources\nZ.ai Platform: https://z.ai\nGLM Official Repository: https://github.com/THUDM/GLM-4\nTHUDM Models on Hugging Face: https://huggingface.co/THUDM",
+        "takeaway": "Get 300 million free tokens daily and run GLM 5.2 (744B MoE) via Z.ai CLI.",
+        "resource_links": [
+          "https://z.ai",
+          "https://github.com/THUDM/GLM-4",
+          "https://huggingface.co/THUDM"
+        ],
+        "language": "hi",
+        "format": "reel",
+        "cover": {
+          "headline": "300M FREE|TOKENS / DAY",
+          "palette": "blue",
+          "design": "stack",
+          "labels": [
+            "300M Tokens",
+            "744B MoE",
+            "MIT License"
+          ],
+          "layout": "Kinetic numerical ticker above safe margins"
+        },
+        "cover_file": "cover-1.png"
+      }
+    }
+  ]
+}

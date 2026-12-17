@@ -1,0 +1,24 @@
+{
+  "hook": "Spending hours manually scrubbing timelines or paying $30/month for clipping SaaS tools?",
+  "post_text": "Spending hours manually scrubbing timelines or paying $30/month for clipping SaaS tools?\n\nAutomatic 9:16 vertical reframing, facecam detection, burned-in captions, and descriptive moment filenames with $0 subscription costs.\n\nOpen-source video pipeline running locally via Claude Code. Processing speed depends on local GPU hardware and stream length.\n\nOfficial resources\nVideo Use Official Repository: https://github.com/browser-use/video-use\nWhisperX Speech Alignment: https://github.com/m-bain/whisperX\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+  "takeaway": "Make 32 vertical clips from a 2-hour stream in under 20 minutes automatically using open-source AI.",
+  "resource_links": [
+    "https://github.com/browser-use/video-use",
+    "https://github.com/m-bain/whisperX",
+    "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code"
+  ],
+  "language": "hi",
+  "format": "reel",
+  "cover": {
+    "headline": "32 CLIPS|IN 20 MIN",
+    "palette": "blue",
+    "design": "stack",
+    "labels": [
+      "32 Vertical Clips",
+      "Facecam + Captions",
+      "Free & Open Source"
+    ],
+    "layout": "Kinetic numeric reveal with output card stack"
+  },
+  "cover_file": "cover-1.png"
+}

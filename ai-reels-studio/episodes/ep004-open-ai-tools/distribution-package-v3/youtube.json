@@ -1,0 +1,44 @@
+{
+  "titles": [
+    "AI Tools Every Developer Should Know",
+    "ChatDev, CodeGeeX, DeepSeek V3 Explained",
+    "How to Choose Between ChatDev, CodeGeeX, DeepSeek V3",
+    "3 Developer Tools for Different Jobs",
+    "Build a Workflow, Write Code, or Run a Model"
+  ],
+  "description": "Three developer tools for three different jobs: agent workflows, coding assistance, and model inference.\n\nCompare ChatDev’s visual workflows, CodeGeeX in VS Code, and DeepSeek V3’s downloadable weights.\nRepository access, model licenses, hardware requirements, and inference fees differ by tool. The visual examples are illustrative.\n\nOfficial resources\nChatDev: https://github.com/OpenBMB/ChatDev\nCodeGeeX for VS Code: https://marketplace.visualstudio.com/items?itemName=aminer.codegeex\nDeepSeek V3 original weights: https://huggingface.co/deepseek-ai/DeepSeek-V3",
+  "tags": [
+    "AI developer tools",
+    "ChatDev",
+    "CodeGeeX",
+    "DeepSeek V3",
+    "multi-agent workflow",
+    "VS Code coding assistant",
+    "open weights"
+  ],
+  "pinned_comment": "Official resources\nChatDev: https://github.com/OpenBMB/ChatDev\nCodeGeeX for VS Code: https://marketplace.visualstudio.com/items?itemName=aminer.codegeex\nDeepSeek V3 original weights: https://huggingface.co/deepseek-ai/DeepSeek-V3",
+  "cover": {
+    "headline": "PICK THE|RIGHT AI TOOL",
+    "palette": "violet",
+    "design": "steps",
+    "labels": [
+      "ChatDev",
+      "CodeGeeX",
+      "DeepSeek V3"
+    ],
+    "layout": "Numbered comparison with headline above UI overlay region"
+  },
+  "upload": {
+    "privacyStatus": "private",
+    "categoryId": "28",
+    "defaultLanguage": "hi",
+    "defaultAudioLanguage": "hi",
+    "captions": {
+      "language": "en",
+      "format": "burned-in"
+    },
+    "selfDeclaredMadeForKids": null,
+    "containsSyntheticMedia": null
+  },
+  "cover_file": "cover-2.png"
+}

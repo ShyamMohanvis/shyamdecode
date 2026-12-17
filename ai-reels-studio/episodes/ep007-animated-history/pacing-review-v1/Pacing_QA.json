@@ -1,0 +1,288 @@
+{
+  "source_frames": 2018,
+  "output_frames": 1779,
+  "frame_rate": 30,
+  "output_seconds": 59.3,
+  "playback_tempo": 1.12,
+  "deleted_frame_ranges": [
+    [
+      91,
+      93
+    ],
+    [
+      138,
+      140
+    ],
+    [
+      243,
+      248
+    ],
+    [
+      560,
+      562
+    ],
+    [
+      1230,
+      1234
+    ],
+    [
+      1443,
+      1449
+    ],
+    [
+      1708,
+      1710
+    ],
+    [
+      1926,
+      1928
+    ]
+  ],
+  "deleted_seconds": 0.8333333333333334,
+  "all_aligned_words_preserved_before_tempo": true,
+  "word_count": 188,
+  "caption_count": 38,
+  "spans": [
+    {
+      "before_frames": [
+        0,
+        91
+      ],
+      "after_frames_nominal": [
+        0.0,
+        81.24999999999999
+      ]
+    },
+    {
+      "before_frames": [
+        93,
+        138
+      ],
+      "after_frames_nominal": [
+        81.24999999999999,
+        121.42857142857142
+      ]
+    },
+    {
+      "before_frames": [
+        140,
+        243
+      ],
+      "after_frames_nominal": [
+        121.42857142857142,
+        213.3928571428571
+      ]
+    },
+    {
+      "before_frames": [
+        248,
+        560
+      ],
+      "after_frames_nominal": [
+        213.3928571428571,
+        491.96428571428567
+      ]
+    },
+    {
+      "before_frames": [
+        562,
+        1230
+      ],
+      "after_frames_nominal": [
+        491.96428571428567,
+        1088.392857142857
+      ]
+    },
+    {
+      "before_frames": [
+        1234,
+        1443
+      ],
+      "after_frames_nominal": [
+        1088.392857142857,
+        1274.9999999999998
+      ]
+    },
+    {
+      "before_frames": [
+        1449,
+        1708
+      ],
+      "after_frames_nominal": [
+        1274.9999999999998,
+        1506.2499999999998
+      ]
+    },
+    {
+      "before_frames": [
+        1710,
+        1926
+      ],
+      "after_frames_nominal": [
+        1506.2499999999998,
+        1699.1071428571427
+      ]
+    },
+    {
+      "before_frames": [
+        1928,
+        2018
+      ],
+      "after_frames_nominal": [
+        1699.1071428571427,
+        1779.4642857142856
+      ]
+    }
+  ],
+  "pause_candidates": [
+    {
+      "left": "भाई",
+      "right": "ऐसी",
+      "gap_seconds": 0.8139999999999998,
+      "removed_frames": null
+    },
+    {
+      "left": "documentary",
+      "right": "वो",
+      "gap_seconds": 0.371,
+      "removed_frames": [
+        91,
+        93
+      ]
+    },
+    {
+      "left": "की।",
+      "right": "Summer",
+      "gap_seconds": 1.1769999999999987,
+      "removed_frames": [
+        138,
+        140
+      ]
+    },
+    {
+      "left": "793.",
+      "right": "Ships",
+      "gap_seconds": 1.1436666666666664,
+      "removed_frames": [
+        243,
+        248
+      ]
+    },
+    {
+      "left": "sea.",
+      "right": "The",
+      "gap_seconds": 0.37100000000000044,
+      "removed_frames": null
+    },
+    {
+      "left": "sky.",
+      "right": "Claude",
+      "gap_seconds": 1.1150000000000002,
+      "removed_frames": null
+    },
+    {
+      "left": "भी।",
+      "right": "आओ",
+      "gap_seconds": 0.8130000000000024,
+      "removed_frames": null
+    },
+    {
+      "left": "हूं।",
+      "right": "उससे",
+      "gap_seconds": 1.289000000000005,
+      "removed_frames": [
+        560,
+        562
+      ]
+    },
+    {
+      "left": "हैं।",
+      "right": "और",
+      "gap_seconds": 0.6216666666666697,
+      "removed_frames": null
+    },
+    {
+      "left": "होगा",
+      "right": "और",
+      "gap_seconds": 0.4059999999999988,
+      "removed_frames": null
+    },
+    {
+      "left": "है।",
+      "right": "अब",
+      "gap_seconds": 0.5873333333333335,
+      "removed_frames": null
+    },
+    {
+      "left": "चीजें।",
+      "right": "एक",
+      "gap_seconds": 0.35999999999999943,
+      "removed_frames": [
+        1230,
+        1234
+      ]
+    },
+    {
+      "left": "Kokoro",
+      "right": "जो",
+      "gap_seconds": 0.4059999999999988,
+      "removed_frames": null
+    },
+    {
+      "left": "है",
+      "right": "और",
+      "gap_seconds": 0.35999999999999943,
+      "removed_frames": null
+    },
+    {
+      "left": "है",
+      "right": "और",
+      "gap_seconds": 0.4060000000000059,
+      "removed_frames": [
+        1443,
+        1449
+      ]
+    },
+    {
+      "left": "model",
+      "right": "जैसे",
+      "gap_seconds": 0.42466666666666697,
+      "removed_frames": null
+    },
+    {
+      "left": "Gemini",
+      "right": "तुम्हारे",
+      "gap_seconds": 0.5883333333333383,
+      "removed_frames": null
+    },
+    {
+      "left": "हो",
+      "right": "और",
+      "gap_seconds": 0.4833333333333272,
+      "removed_frames": [
+        1708,
+        1710
+      ]
+    },
+    {
+      "left": "हो।",
+      "right": "इसकी",
+      "gap_seconds": 0.4236666666666622,
+      "removed_frames": null
+    },
+    {
+      "left": "हैं।",
+      "right": "इसके",
+      "gap_seconds": 0.6499999999999915,
+      "removed_frames": [
+        1926,
+        1928
+      ]
+    }
+  ],
+  "status": "CREATIVE_REVIEW_REQUIRED",
+  "listening": "NOT VERIFIED",
+  "audio_envelope_checks": 29,
+  "max_measured_envelope_offset_ms": 10,
+  "retained_near_silent_gaps_over_350ms": 4
+}

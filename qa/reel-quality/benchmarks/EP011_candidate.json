@@ -1,0 +1,268 @@
+{
+  "schema": "reelqa/2",
+  "episode": "EP011",
+  "video": "Shyam_Decode_EP011_verified_review.mp4",
+  "video_sha256": "c81110b1ef82169649aa2bfb8a3f375f553c0d5e2901c743158577ad617e5644",
+  "policy_sha256": "dc426eded9a61994d974f214713393e073f88fd0677c4f97993c7baeec1d39d9",
+  "policy_version": "2.0.0",
+  "engine_sha256": "0d6f0871adb90694422c17d09f6dce2cd40491034ff38a5a8be8891933ef5b31",
+  "caption_sha256": "50f63834990f363f9c2414392f342539fd9e8ae79a2ec666b758a2cc5090a772",
+  "review_sha256": null,
+  "checks": [
+    {
+      "id": "dimensions",
+      "status": "PASS",
+      "detail": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "id": "frame_rate",
+      "status": "PASS",
+      "detail": 30.0
+    },
+    {
+      "id": "duration",
+      "status": "PASS",
+      "detail": 27.0
+    },
+    {
+      "id": "encoding",
+      "status": "PASS",
+      "detail": [
+        "h264",
+        "yuv420p"
+      ]
+    },
+    {
+      "id": "audio_present",
+      "status": "PASS",
+      "detail": "Audio stream"
+    },
+    {
+      "id": "av_drift",
+      "status": "PASS",
+      "detail": {
+        "start_delta": 0.0,
+        "end_delta": 0.0,
+        "max_delta": 0.0
+      }
+    },
+    {
+      "id": "video_decode",
+      "status": "PASS",
+      "detail": {
+        "decoded": 810,
+        "container_frames": 810,
+        "error": ""
+      }
+    },
+    {
+      "id": "black_frames",
+      "status": "PASS",
+      "detail": {
+        "count": 0,
+        "first_indices": []
+      }
+    },
+    {
+      "id": "audio_decode",
+      "status": "PASS",
+      "detail": "FFmpeg loudness pass"
+    },
+    {
+      "id": "loudness",
+      "status": "PASS",
+      "detail": -15.55
+    },
+    {
+      "id": "true_peak",
+      "status": "PASS",
+      "detail": -0.97
+    },
+    {
+      "id": "caption_readability",
+      "status": "PASS",
+      "detail": "All SRT cues meet policy"
+    },
+    {
+      "id": "hook_proof",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "claim_evidence",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "real_execution",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "narration_complete",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "caption_alignment",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "caption_render_match",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "mobile_layout",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "motion_purpose",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "brand_consistency",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "audio_listening",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "privacy_rights",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    },
+    {
+      "id": "cta_fulfillment",
+      "status": "UNKNOWN",
+      "detail": "Review missing or bound to a different export"
+    }
+  ],
+  "metrics": {
+    "duration": 27.0,
+    "fps": 30.0,
+    "decoded_frames": 810,
+    "black_frames": 0,
+    "audio": {
+      "lufs": -15.55,
+      "true_peak_dbtp": -0.97,
+      "stream_hash": "SHA256=70b1be0260d9bdf5a8990b3483515785f015fb6a65ee8c4606484289af9c08c5"
+    },
+    "motion": {
+      "sample_interval": 0.5,
+      "sample_intervals": 53,
+      "low_change_fraction": 0.6037735849056604,
+      "major_changes": 18,
+      "review_holds": [
+        [
+          20.5,
+          22.5
+        ]
+      ],
+      "note": "Pixel differences are diagnostic only. Intentional holds and meaningful motion need review."
+    },
+    "captions": {
+      "cue_count": 12,
+      "max_cps": 16.842,
+      "violation_count": 0,
+      "cues": [
+        {
+          "cue": 1,
+          "start": 0.0,
+          "end": 1.667,
+          "cps": 14.397,
+          "text": "Interview ka email aaya…"
+        },
+        {
+          "cue": 2,
+          "start": 1.667,
+          "end": 4.267,
+          "cps": 9.615,
+          "text": "Gemini ka naya Task Mode!"
+        },
+        {
+          "cue": 3,
+          "start": 4.267,
+          "end": 7.4,
+          "cps": 10.533,
+          "text": "Emails se important dates nikalo."
+        },
+        {
+          "cue": 4,
+          "start": 7.4,
+          "end": 10.3,
+          "cps": 15.517,
+          "text": "Permission se Calendar mein\nadd kar sakte ho."
+        },
+        {
+          "cue": 5,
+          "start": 10.3,
+          "end": 11.667,
+          "cps": 12.436,
+          "text": "Bas Gemini kholo."
+        },
+        {
+          "cue": 6,
+          "start": 11.667,
+          "end": 13.067,
+          "cps": 12.143,
+          "text": "Task select karo."
+        },
+        {
+          "cue": 7,
+          "start": 13.067,
+          "end": 14.967,
+          "cps": 16.842,
+          "text": "Gmail aur Calendar connect karo."
+        },
+        {
+          "cue": 8,
+          "start": 14.967,
+          "end": 16.0,
+          "cps": 11.617,
+          "text": "Phir likho —"
+        },
+        {
+          "cue": 9,
+          "start": 16.0,
+          "end": 19.567,
+          "cps": 13.176,
+          "text": "Deadlines dhoondho.\nAdd karne se pehle poochho."
+        },
+        {
+          "cue": 10,
+          "start": 19.567,
+          "end": 22.667,
+          "cps": 10.323,
+          "text": "Interviews, exams aur deadlines…"
+        },
+        {
+          "cue": 11,
+          "start": 22.667,
+          "end": 24.267,
+          "cps": 15.0,
+          "text": "Tracking can get easier."
+        },
+        {
+          "cue": 12,
+          "start": 24.267,
+          "end": 27.0,
+          "cps": 8.782,
+          "text": "India mein free rollout!"
+        }
+      ]
+    }
+  },
+  "release": "BLOCKED",
+  "audience_validation": "UNTESTED",
+  "review_note": "PASS review entries are human/agent attestations with evidence, not independent proof."
+}

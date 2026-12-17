@@ -1,0 +1,13 @@
+[
+  {
+    "experiment_id": "EXP-EP002-COVER-TEST",
+    "episode_id": "ep004-open-ai-tools",
+    "created_at": "2026-11-20T19:43:10.558587+00:00",
+    "hypothesis": "Cover 1 (Stack design) achieves higher click-through than Cover 2 (Steps comparison) on developer feeds.",
+    "variant_a": "Cover 1 Stack Design: 3 AI TOOLS FOR DEVELOPERS",
+    "variant_b": "Cover 2 Steps Design: PICK THE RIGHT AI TOOL",
+    "metric_tracked": "impressions_to_view_ratio",
+    "status": "PLANNED",
+    "result": null
+  }
+]

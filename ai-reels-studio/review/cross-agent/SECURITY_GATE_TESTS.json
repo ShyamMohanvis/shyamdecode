@@ -1,0 +1,12 @@
+{
+  "missing_authorization": "PASS",
+  "forged_exact_environment_hash": "PASS",
+  "repeated_denial": "PASS",
+  "alternate_paths": "PASS",
+  "legacy_overwrite_denied": "PASS",
+  "credential_error_redaction": "PASS",
+  "authorized_paid_fixture": "BLOCKED",
+  "expiry_and_atomic_consumption": "NOT_APPLICABLE",
+  "independent_owner_boundary": "BLOCKED",
+  "agent_native": "NOT_VERIFIED"
+}

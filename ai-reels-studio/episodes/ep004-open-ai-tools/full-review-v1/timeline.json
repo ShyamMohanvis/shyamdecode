@@ -1,0 +1,167 @@
+{
+  "source": "narration\\bbfcc535743b73c42c0c834b467c5b5c21c229f5b4e1c85c8a7148501d432bf6\\listening.wav",
+  "frames": 2681,
+  "scene_starts": [
+    0,
+    278,
+    443,
+    714,
+    1029,
+    1181,
+    1561,
+    1678,
+    1770,
+    2093,
+    2208,
+    2339
+  ],
+  "captions": [
+    {
+      "frame": 0,
+      "lines": [
+        "An AI team to run your workflow."
+      ]
+    },
+    {
+      "frame": 94,
+      "lines": [
+        "A coding assistant to save time."
+      ]
+    },
+    {
+      "frame": 166,
+      "lines": [
+        "An AI model with weights",
+        "you can download yourself."
+      ]
+    },
+    {
+      "frame": 278,
+      "lines": [
+        "Three tools every developer",
+        "should know."
+      ]
+    },
+    {
+      "frame": 443,
+      "lines": [
+        "Number one: ChatDev."
+      ]
+    },
+    {
+      "frame": 539,
+      "lines": [
+        "You have an app idea.",
+        "You\u2019re managing the workflow alone."
+      ]
+    },
+    {
+      "frame": 714,
+      "lines": [
+        "Connect agents on a visual canvas."
+      ]
+    },
+    {
+      "frame": 871,
+      "lines": [
+        "Plan, design, code, and test."
+      ]
+    },
+    {
+      "frame": 1029,
+      "lines": [
+        "One screen for the whole workflow."
+      ]
+    },
+    {
+      "frame": 1181,
+      "lines": [
+        "Number two: CodeGeeX."
+      ]
+    },
+    {
+      "frame": 1282,
+      "lines": [
+        "Work in VS Code?",
+        "Here\u2019s something to try."
+      ]
+    },
+    {
+      "frame": 1366,
+      "lines": [
+        "Get code suggestions and completion."
+      ]
+    },
+    {
+      "frame": 1432,
+      "lines": [
+        "It can help translate code",
+        "between languages."
+      ]
+    },
+    {
+      "frame": 1561,
+      "lines": [
+        "Turn a Python function",
+        "into JavaScript."
+      ]
+    },
+    {
+      "frame": 1678,
+      "lines": [
+        "Always test the generated code."
+      ]
+    },
+    {
+      "frame": 1770,
+      "lines": [
+        "Number three: DeepSeek V3."
+      ]
+    },
+    {
+      "frame": 1867,
+      "lines": [
+        "It\u2019s a large language model."
+      ]
+    },
+    {
+      "frame": 1987,
+      "lines": [
+        "671 billion parameters in total."
+      ]
+    },
+    {
+      "frame": 2093,
+      "lines": [
+        "Only some experts activate",
+        "for each token."
+      ]
+    },
+    {
+      "frame": 2208,
+      "lines": [
+        "Download the original model weights."
+      ]
+    },
+    {
+      "frame": 2339,
+      "lines": [
+        "Want the official links",
+        "and setup checklist?"
+      ]
+    },
+    {
+      "frame": 2415,
+      "lines": [
+        "Comment \u201cAI TOOLS\u201d."
+      ]
+    },
+    {
+      "frame": 2502,
+      "lines": [
+        "Share this with a developer friend."
+      ]
+    }
+  ],
+  "outro_frame": 2609
+}

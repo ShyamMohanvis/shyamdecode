@@ -1,0 +1,97 @@
+{
+  "candidate": "D:\\AI Reel\\ai-reels-studio\\episodes\\ep004-open-ai-tools\\cole-review\\After.mp4",
+  "technical_status": "PASS",
+  "checks": {
+    "unit_tests": {
+      "status": "PASS",
+      "evidence": [
+        "test_brand_intro_does_not_replace_the_opening_frame (test_brand.LogoRevealTests.test_brand_intro_does_not_replace_the_opening_frame) ... ok",
+        "test_every_phone_width_frame_has_visible_artwork (test_brand.LogoRevealTests.test_every_phone_width_frame_has_visible_artwork) ... ok",
+        "test_final_lockup_holds_without_motion (test_brand.LogoRevealTests.test_final_lockup_holds_without_motion) ... ok",
+        "test_handle_is_separate_and_matches_required_username (test_brand.LogoRevealTests.test_handle_is_separate_and_matches_required_username) ... ok",
+        "test_lockup_fits_vertical_and_square_safe_areas (test_brand.LogoRevealTests.test_lockup_fits_vertical_and_square_safe_areas) ... ok",
+        "test_logo_frames_are_deterministic (test_brand.LogoRevealTests.test_logo_frames_are_deterministic) ... ok",
+        "test_signal_to_wordmark_has_no_blank_transition_frames (test_brand.LogoRevealTests.test_signal_to_wordmark_has_no_blank_transition_frames) ... ok",
+        "test_complete_copy_and_limits (test_distribution.DistributionTests.test_complete_copy_and_limits) ... ok",
+        "test_invalid_claims_duplicate_titles_and_wrong_resource (test_distribution.DistributionTests.test_invalid_claims_duplicate_titles_and_wrong_resource) ... ok",
+        "test_marketplace_identity_in_source_citations (test_distribution.DistributionTests.test_marketplace_identity_in_source_citations) ... ok",
+        "test_missing_asset_and_missing_metrics (test_distribution.DistributionTests.test_missing_asset_and_missing_metrics) ... ok",
+        "test_offline_state_and_idempotency (test_distribution.DistributionTests.test_offline_state_and_idempotency) ... ok",
+        "test_rate_limit_and_api_failure (test_distribution.DistributionTests.test_rate_limit_and_api_failure) ... ok",
+        "test_approval_and_silent_proof_limits (test_editorial.EditorialTests.test_approval_and_silent_proof_limits) ... ok",
+        "test_caption_orphan_and_outro_suppression (test_editorial.EditorialTests.test_caption_orphan_and_outro_suppression) ... ok",
+        "test_devanagari_shaping_path (test_editorial.EditorialTests.test_devanagari_shaping_path) ... ok",
+        "test_education_rejects_branding (test_editorial.EditorialTests.test_education_rejects_branding) ... ok",
+        "test_object_continuity_and_determinism (test_editorial.EditorialTests.test_object_continuity_and_determinism) ... ok",
+        "test_grade_is_deterministic_and_rolls_highlights (test_editorial_grading.GradingTests.test_grade_is_deterministic_and_rolls_highlights) ... ok",
+        "test_light_moves_and_rim_composites (test_editorial_grading.GradingTests.test_light_moves_and_rim_composites) ... ok",
+        "test_multistop_linear_interpolation (test_editorial_grading.GradingTests.test_multistop_linear_interpolation) ... ok",
+        "test_audio_partition_at_dock (test_episode_timeline.TimelineTest.test_audio_partition_at_dock) ... ok",
+        "test_first_token_and_successor (test_episode_timeline.TimelineTest.test_first_token_and_successor) ... ok",
+        "test_frame_order_and_cue (test_episode_timeline.TimelineTest.test_frame_order_and_cue) ... ok",
+        "test_internal_cut_after_anchor_and_shifted_object (test_sound_remapping.SoundEditing.test_internal_cut_after_anchor_and_shifted_object) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 25 tests in 9.013s",
+        "",
+        "OK"
+      ]
+    },
+    "frozen_sources": {
+      "status": "PASS",
+      "evidence": {
+        "pins": 7,
+        "original_inventory_entries": 25
+      }
+    },
+    "alignment_rights_voice": {
+      "status": "PASS",
+      "evidence": {
+        "aligned_words": 157,
+        "caption_cues": 14,
+        "original_sound_assets": 2,
+        "original_sfx_local_frames": [
+          71,
+          229
+        ]
+      }
+    },
+    "distribution_gate": {
+      "status": "PASS",
+      "evidence": {
+        "status": "BLOCKED",
+        "reasons": [
+          "Public guide URL absent or invalid",
+          "Spoken DM promise requires confirmed delivery",
+          "Public guide access is unverified",
+          "Claim needs verification: Exact transcript implies blanket free access",
+          "Video overlay and caption placement review pending"
+        ],
+        "allowed_operations": [
+          "local private review"
+        ]
+      }
+    },
+    "media_decode_and_voice": {
+      "status": "PASS",
+      "evidence": {
+        "decoded_frames": 302,
+        "fps": 30,
+        "decoded_pcm": "SHA256=e522c7160870efc8529093212d3aad09136081d2442769967968fbb25aa8a644",
+        "source": "episodes\\ep004-open-ai-tools\\sound-review-v3\\A.mp4"
+      }
+    },
+    "frame_and_caption_regression": {
+      "status": "PASS",
+      "evidence": {
+        "changed_frames": 211,
+        "yuv_sha256": "8e6543ebc8e9a3cb24c9575d8d995fca17c800b1c96fe13d36190be7b1efbecd",
+        "exact_unchanged": "captions, headlines, outside demonstration, frames 211 through 301"
+      }
+    }
+  },
+  "publication": "BLOCKED",
+  "artistic_approval": "CREATIVE_REVIEW_REQUIRED",
+  "listening": "NOT VERIFIED",
+  "scope": "Private CodeGeeX repair. Spoken-word preservation is relative to the frozen A audio."
+}

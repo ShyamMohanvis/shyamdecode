@@ -1,0 +1,114 @@
+{
+  "fps": 30,
+  "sample_rate": 44100,
+  "half_open": true,
+  "source_sha256": "59d11b6be01fa0e3ef460a4b8edca801b94dd44ba50c00927c6eb7bd6acef719",
+  "gaps": [
+    {
+      "before": "AI",
+      "after": "एजेंट्स",
+      "gap_seconds": 1.033,
+      "removed_frames": [
+        641,
+        647
+      ],
+      "decision": "shorten quiet interior"
+    },
+    {
+      "before": "हो",
+      "after": "नंबर",
+      "gap_seconds": 0.754,
+      "removed_frames": null,
+      "decision": "retain: protected hold or insufficient quiet, static interior"
+    },
+    {
+      "before": "थ्री",
+      "after": "डीप",
+      "gap_seconds": 0.65,
+      "removed_frames": null,
+      "decision": "retain: protected hold or insufficient quiet, static interior"
+    },
+    {
+      "before": "वाले",
+      "after": "इस",
+      "gap_seconds": 1.207,
+      "removed_frames": [
+        1285,
+        1293
+      ],
+      "decision": "shorten quiet interior"
+    },
+    {
+      "before": "लिंक",
+      "after": "इनको",
+      "gap_seconds": 0.65,
+      "removed_frames": [
+        1442,
+        1450
+      ],
+      "decision": "shorten quiet interior"
+    }
+  ],
+  "spans": [
+    {
+      "source_frames": [
+        0,
+        641
+      ],
+      "output_frames": [
+        0,
+        641
+      ],
+      "source_samples": [
+        0,
+        942270
+      ]
+    },
+    {
+      "source_frames": [
+        647,
+        1285
+      ],
+      "output_frames": [
+        641,
+        1279
+      ],
+      "source_samples": [
+        951090,
+        1888950
+      ]
+    },
+    {
+      "source_frames": [
+        1293,
+        1442
+      ],
+      "output_frames": [
+        1279,
+        1428
+      ],
+      "source_samples": [
+        1900710,
+        2119740
+      ]
+    },
+    {
+      "source_frames": [
+        1450,
+        1841
+      ],
+      "output_frames": [
+        1428,
+        1819
+      ],
+      "source_samples": [
+        2131500,
+        2706270
+      ]
+    }
+  ],
+  "protected_outro": [
+    1760,
+    1841
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "resource": {
+    "episode": "ep004-open-ai-tools",
+    "keyword": "AI TOOLS",
+    "title": "AI Tools Setup Checklist",
+    "mode": "dm",
+    "test_status": "pending",
+    "public_url": null,
+    "public_access_verified": false,
+    "local_pdf": "exact-transcript-review/AI_Tools_Setup_Checklist.pdf"
+  },
+  "official_links": [
+    {
+      "title": "ChatDev",
+      "url": "https://github.com/OpenBMB/ChatDev"
+    },
+    {
+      "title": "CodeGeeX for VS Code",
+      "url": "https://marketplace.visualstudio.com/items?itemName=aminer.codegeex"
+    },
+    {
+      "title": "DeepSeek V3 original weights",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3"
+    }
+  ],
+  "guide_sha256": "721372b50a8c2f3b26e37dbd1e20a774d74a56c315040a25e4486d36739ebc8e",
+  "proposal": {
+    "keyword": "AI TOOLS",
+    "enabled": false,
+    "test": [
+      "Confirm authorized account and supported trigger",
+      "Verify public guide on mobile",
+      "Test actual delivery with an eligible account",
+      "Check duplicate suppression and opt-out"
+    ]
+  }
+}

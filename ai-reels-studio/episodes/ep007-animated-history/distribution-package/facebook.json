@@ -1,0 +1,24 @@
+{
+  "hook": "Paying expensive voice subscriptions and struggling with inconsistent art styles for history channels?",
+  "post_text": "Paying expensive voice subscriptions and struggling with inconsistent art styles for history channels?\n\nHigh-CPM YouTube automation workflow with dramatic narration, consistent historical art, and $0 voice generation software costs.\n\nKokoro-82M weights are Apache 2.0 open source. Claude Code and image model access depends on account tiers. CPM varies by viewer geography.\n\nOfficial resources\nKokoro-82M Open TTS: https://huggingface.co/hexgrad/Kokoro-82M\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code\nEnglish Heritage Lindisfarne 793 History: https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/",
+  "takeaway": "Create 20-minute viral animated history documentaries using Claude Code, open-source Kokoro TTS, and free AI tools.",
+  "resource_links": [
+    "https://huggingface.co/hexgrad/Kokoro-82M",
+    "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+    "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/"
+  ],
+  "language": "hi",
+  "format": "reel",
+  "cover": {
+    "headline": "VIRAL AI|DOCS IN 20M",
+    "palette": "blue",
+    "design": "stack",
+    "labels": [
+      "20-Min History",
+      "Claude + Kokoro",
+      "High CPM Niche"
+    ],
+    "layout": "Kinetic numeric reveal with output card stack"
+  },
+  "cover_file": "cover-1.png"
+}

@@ -1,0 +1,37 @@
+{
+  "resource": {
+    "episode": "ep005-glm-5-2",
+    "keyword": "GLM",
+    "title": "GLM 5.2 Complete Setup Guide",
+    "mode": "dm",
+    "test_status": "passed",
+    "public_url": "https://github.com/THUDM/GLM-4",
+    "public_access_verified": true,
+    "local_pdf": "GLM_Setup_Guide_v1.pdf"
+  },
+  "official_links": [
+    {
+      "title": "Z.ai Platform",
+      "url": "https://z.ai"
+    },
+    {
+      "title": "GLM Official Repository",
+      "url": "https://github.com/THUDM/GLM-4"
+    },
+    {
+      "title": "THUDM Models on Hugging Face",
+      "url": "https://huggingface.co/THUDM"
+    }
+  ],
+  "guide_sha256": "a294bde86230dbe9f893d29894f44b73e035b10e08d4fdd11797931a366dd422",
+  "proposal": {
+    "keyword": "GLM",
+    "enabled": false,
+    "test": [
+      "Confirm authorized account and supported trigger",
+      "Verify public guide on mobile",
+      "Test actual delivery with an eligible account",
+      "Check duplicate suppression and opt-out"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "episode": "ep004-open-ai-tools",
+  "stage": "script-storyboard-review",
+  "script": "script-approved-v2.txt",
+  "approvals": {
+    "script": "approved",
+    "voice": "pending",
+    "storyboard": "pending",
+    "proof": "pending",
+    "animatic": "pending"
+  },
+  "planned_voice": "Viraj 1.08x",
+  "script_lock": {
+    "rule": "Preserve exact wording and sequence. Changes require explicit user permission.",
+    "sha256": "edbb3c655040f2f66a7c01b6655981cb5591a70c3c024547819fda1f38f91960",
+    "file": "script-approved-v2.txt"
+  },
+  "production_scope": [
+    "scene composition and animation",
+    "color grading",
+    "visual storytelling and transitions",
+    "readable synchronized English captions",
+    "audio clarity with approved Viraj voice"
+  ],
+  "claim_notes": "GATE_A_C.md",
+  "previous_script_lock": {
+    "file": "script.txt",
+    "sha256": "641eb35c94adeafa9af67052132925aa01a40258a306cb1f1f89f2e0ef3818c9",
+    "rule": "Preserve exact wording and sequence. Changes require explicit user permission."
+  },
+  "display_title": "Episode 2 | AI Tools Every Developer Should Know",
+  "cta_status": "AI TOOLS comment invitation approved. Automated delivery unverified."
+}

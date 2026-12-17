@@ -1,0 +1,5 @@
+हर single day 300 million free tokens मिल रहे हैं। और जिस model के बारे में कोई बात नहीं कर रहा, उससे मिलो। GLM 5.2 इसमें 744 billion parameters हैं। ये MIT licensed है और completely free to use है।
+
+बस z.aicli पर login करो और आपको मिलते हैं 300 million tokens per day. No credit card, no waitlist और coding benchmarks में ये Claude Opus से सिर्फ 0.1 point पीछे है, जबकि आप 0.7 points के लिए $200 per month pay कर रहे हो।
+
+Comment में GLM लिखो और मैं तुम्हें exact GLM 5.2 setup guide सीधा DM कर दूंगा।

@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "extends": "shyam_brand.v1.json",
+  "working_space": "linear-sRGB",
+  "delivery": {"primaries": "bt709", "transfer": "iec61966-2-1", "matrix": "bt709", "range": "tv"},
+  "palette": {"deep_ink": "#101426", "midnight_violet": "#231746", "electric_cyan": "#43D9F0", "soft_magenta": "#C35FFF", "warm_orange": "#FF9859", "off_white": "#F5F3F8", "warning_coral": "#FF656C"},
+  "grade": {"exposure": 0, "contrast": 1, "saturation": 1, "rolloff": 0, "shadow_depth": 0, "temperature": 0, "tint": 0, "black": 0, "white": 1, "accent": "#43D9F0", "accent_amount": 0, "dither": 0.8, "grain": 0.35}
+}

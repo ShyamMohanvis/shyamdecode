@@ -1,0 +1,78 @@
+{
+  "episode": "EP011",
+  "release": "BLOCKED",
+  "actions": [
+    {
+      "check": "hook_proof",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Show a truthful tangible result early, then establish scope."
+    },
+    {
+      "check": "claim_evidence",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Map every factual claim to actual logs/screens/records; qualify or remove unsupported claims."
+    },
+    {
+      "check": "real_execution",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Capture authorized genuine UI interaction; label diagrams/mockups."
+    },
+    {
+      "check": "narration_complete",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Compare approved script, ASR and audible final phrase; re-record or trim at a complete thought."
+    },
+    {
+      "check": "caption_alignment",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Transcribe actual final audio; validate word/phrase timing by listening; record timing evidence."
+    },
+    {
+      "check": "caption_render_match",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Compare rendered overlay with SRT and final audio, including first and last cue."
+    },
+    {
+      "check": "mobile_layout",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Inspect actual encoded frames at phone size, platform overlays, crop edges, safe zones and glyphs."
+    },
+    {
+      "check": "motion_purpose",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Inspect flagged holds; add relevant reveals/actions, never motion merely to raise MAD."
+    },
+    {
+      "check": "brand_consistency",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Use approved warm cream/red editorial hierarchy, no ghost type or avatar; inspect encoded frames."
+    },
+    {
+      "check": "audio_listening",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Listen for truncation, distortion, music masking and pronunciation."
+    },
+    {
+      "check": "privacy_rights",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Verify rights, redact identifiers/secrets and confirm authorized test accounts."
+    },
+    {
+      "check": "cta_fulfillment",
+      "status": "UNKNOWN",
+      "observed": "Review missing or bound to a different export",
+      "action": "Test keyword, eligible/ineligible follow gate and actual delivery using authorized test accounts."
+    }
+  ]
+}

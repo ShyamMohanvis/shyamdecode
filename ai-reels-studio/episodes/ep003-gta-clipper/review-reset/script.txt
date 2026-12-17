@@ -1,0 +1,19 @@
+GTA 6 की दो घंटे की gameplay… और Reel चाहिए सिर्फ़ तीस सेकंड की?
+
+अब पूरी recording बैठकर edit कौन करेगा?
+
+GitHub पर एक open-source tool है — SharkyClips.
+
+ये gameplay से interesting moments ढूँढने में मदद कर सकता है।
+
+फिर चुने हुए clips को vertical format में बदलकर captions के साथ export कर सकते हो।
+
+मतलब घंटों की recording से Shorts बनाने का काफी काम automate!
+
+लेकिन AI हमेशा best moment नहीं चुनेगा। Final clip तुम्हें खुद check करनी होगी।
+
+और हाँ, ये कोई guaranteed viral trick नहीं है।
+
+Tool का GitHub link और setup guide चाहिए?
+
+Comment करो “GTA”।

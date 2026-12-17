@@ -1,0 +1,43 @@
+{
+  "titles": [
+    "Video Use: Turn 2-Hour Streams into 32 Vertical Clips in 20 Mins: Start Here",
+    "3 Tools. 3 Different Jobs.",
+    "Spending hours manually scrubbing timelines or paying $30/month for clipping SaaS tools?"
+  ],
+  "caption": "Make 32 vertical clips from a 2-hour stream in under 20 minutes automatically using open-source AI.\n\nAutomatic 9:16 vertical reframing, facecam detection, burned-in captions, and descriptive moment filenames with $0 subscription costs.\n\nExplore the official setup docs in the resource list.",
+  "long_caption": "Spending hours manually scrubbing timelines or paying $30/month for clipping SaaS tools?\n\nMake 32 vertical clips from a 2-hour stream in under 20 minutes automatically using open-source AI.\n\nAutomatic 9:16 vertical reframing, facecam detection, burned-in captions, and descriptive moment filenames with $0 subscription costs.\n\nOpen-source video pipeline running locally via Claude Code. Processing speed depends on local GPU hardware and stream length.\n\nOfficial resources\nVideo Use Official Repository: https://github.com/browser-use/video-use\nWhisperX Speech Alignment: https://github.com/m-bain/whisperX\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+  "hashtags": [
+    "#VideoUse",
+    "#AIVideoEditor",
+    "#StreamToShorts",
+    "#ClaudeCode",
+    "#ShyamDecode"
+  ],
+  "keywords": [
+    "Video Use",
+    "AI video clipper",
+    "Stream to Shorts",
+    "Claude Code",
+    "Opus Clip alternative",
+    "Open Source AI",
+    "automated video editing",
+    "Twitch highlights AI",
+    "vertical video automation",
+    "free video clipper"
+  ],
+  "pinned_comment": "Official resources\nVideo Use Official Repository: https://github.com/browser-use/video-use\nWhisperX Speech Alignment: https://github.com/m-bain/whisperX\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+  "reply_draft": "Start with the official setup documentation listed in the pinned comment.",
+  "resource_cta": "See official setup docs.",
+  "cover": {
+    "headline": "32 CLIPS|IN 20 MIN",
+    "palette": "blue",
+    "design": "stack",
+    "labels": [
+      "32 Vertical Clips",
+      "Facecam + Captions",
+      "Free & Open Source"
+    ],
+    "layout": "Kinetic numeric reveal with output card stack"
+  },
+  "cover_file": "cover-1.png"
+}

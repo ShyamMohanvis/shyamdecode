@@ -1,0 +1,218 @@
+{
+  "episode": "EP011",
+  "same_video": false,
+  "baseline_sha256": "1ae637c2f42a77972feabce4c323c3ce1fb88b05ddd77d591473cc1200da3167",
+  "candidate_sha256": "c81110b1ef82169649aa2bfb8a3f375f553c0d5e2901c743158577ad617e5644",
+  "release": "BLOCKED",
+  "regressions": [],
+  "resolved_checks": [],
+  "newly_verified_checks": [
+    "caption_readability"
+  ],
+  "newly_detected_failures": [],
+  "checks": [
+    {
+      "id": "dimensions",
+      "baseline": "PASS",
+      "candidate": "PASS",
+      "change": "unchanged"
+    },
+    {
+      "id": "frame_rate",
+      "baseline": "PASS",
+      "candidate": "PASS",
+      "change": "unchanged"
+    },
+    {
+      "id": "duration",
+      "baseline": "PASS",
+      "candidate": "PASS",
+      "change": "unchanged"
+    },
+    {
+      "id": "encoding",
+      "baseline": "PASS",
+      "candidate": "PASS",
+      "change": "unchanged"
+    },
+    {
+      "id": "audio_present",
+      "baseline": "PASS",
+      "candidate": "PASS",
+      "change": "unchanged"
+    },
+    {
+      "id": "av_drift",
+      "baseline": "PASS",
+      "candidate": "PASS",
+      "change": "unchanged"
+    },
+    {
+      "id": "video_decode",
+      "baseline": "PASS",
+      "candidate": "PASS",
+      "change": "unchanged"
+    },
+    {
+      "id": "black_frames",
+      "baseline": "PASS",
+      "candidate": "PASS",
+      "change": "unchanged"
+    },
+    {
+      "id": "audio_decode",
+      "baseline": "PASS",
+      "candidate": "PASS",
+      "change": "unchanged"
+    },
+    {
+      "id": "loudness",
+      "baseline": "PASS",
+      "candidate": "PASS",
+      "change": "unchanged"
+    },
+    {
+      "id": "true_peak",
+      "baseline": "PASS",
+      "candidate": "PASS",
+      "change": "unchanged"
+    },
+    {
+      "id": "caption_readability",
+      "baseline": "UNKNOWN",
+      "candidate": "PASS",
+      "change": "newly_verified"
+    },
+    {
+      "id": "hook_proof",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    },
+    {
+      "id": "claim_evidence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    },
+    {
+      "id": "real_execution",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    },
+    {
+      "id": "narration_complete",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    },
+    {
+      "id": "caption_alignment",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    },
+    {
+      "id": "caption_render_match",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    },
+    {
+      "id": "mobile_layout",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    },
+    {
+      "id": "motion_purpose",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    },
+    {
+      "id": "brand_consistency",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    },
+    {
+      "id": "audio_listening",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    },
+    {
+      "id": "privacy_rights",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    },
+    {
+      "id": "cta_fulfillment",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "change": "unchanged"
+    }
+  ],
+  "metrics": [
+    {
+      "metric": "duration",
+      "baseline": 27.0,
+      "candidate": 27.0,
+      "delta": 0.0
+    },
+    {
+      "metric": "decoded_frames",
+      "baseline": 810,
+      "candidate": 810,
+      "delta": 0
+    },
+    {
+      "metric": "black_frames",
+      "baseline": 0,
+      "candidate": 0,
+      "delta": 0
+    },
+    {
+      "metric": "audio.lufs",
+      "baseline": -15.55,
+      "candidate": -15.55,
+      "delta": 0.0
+    },
+    {
+      "metric": "audio.true_peak_dbtp",
+      "baseline": -0.97,
+      "candidate": -0.97,
+      "delta": 0.0
+    },
+    {
+      "metric": "captions.max_cps",
+      "baseline": null,
+      "candidate": 16.842,
+      "delta": null
+    },
+    {
+      "metric": "captions.violation_count",
+      "baseline": null,
+      "candidate": 0,
+      "delta": null
+    },
+    {
+      "metric": "motion.low_change_fraction",
+      "baseline": 0.7735849056603774,
+      "candidate": 0.6037735849056604,
+      "delta": -0.16981
+    },
+    {
+      "metric": "motion.major_changes",
+      "baseline": 11,
+      "candidate": 18,
+      "delta": 7
+    }
+  ],
+  "audio_hash_equal": true,
+  "decision": "PARTIAL_VERIFICATION_NOT_RELEASED",
+  "note": "Report comparison is not tamper-proof; use release command to re-audit current files and pin baseline/policy. Unknown is not a pass. Newly verified means coverage improved, not necessarily the video. Motion deltas and duration are not engagement scores. Audience efficacy separate."
+}

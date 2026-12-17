@@ -1,0 +1,34 @@
+[
+  {
+    "id": "soft",
+    "file": "soft.mp3",
+    "creator": "bigmonmulgrew",
+    "title": "mechanical key soft.wav",
+    "source": "https://freesound.org/people/bigmonmulgrew/sounds/378083/",
+    "media": "https://cdn.freesound.org/previews/378/378083_6260145-hq.mp3",
+    "discovery": "Openverse audio search",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial": true,
+    "attribution_required": false,
+    "share_alike": false,
+    "edits_permitted": true,
+    "sha256": "a347dc90986db8b8ee90fc01b0657501b3f549e04545c1743bf1a0623e7d279e"
+  },
+  {
+    "id": "medium",
+    "file": "medium.mp3",
+    "creator": "bigmonmulgrew",
+    "title": "mechanical key medium.wav",
+    "source": "https://freesound.org/people/bigmonmulgrew/sounds/378084/",
+    "media": "https://cdn.freesound.org/previews/378/378084_6260145-hq.mp3",
+    "discovery": "Openverse audio search",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial": true,
+    "attribution_required": false,
+    "share_alike": false,
+    "edits_permitted": true,
+    "sha256": "0d77e862bf86e23525154344b1131446261d686d1a5f361d1528d10c22d357b2"
+  }
+]

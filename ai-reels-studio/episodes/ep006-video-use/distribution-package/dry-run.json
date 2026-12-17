@@ -1,0 +1,164 @@
+{
+  "lifecycle": [
+    "DRAFT",
+    "QA_READY",
+    "APPROVED",
+    "SCHEDULED",
+    "PUBLISHED",
+    "VERIFIED"
+  ],
+  "requested_publication_date": "2026-11-21",
+  "video_sha256": "8b21a588638958e30253766df6f4b4829127ec8ec69e1da52ef52c3eca488616",
+  "size": [
+    720,
+    1280
+  ],
+  "seconds": 50.233333,
+  "script_sha256": "298e9d5aae5a6e80c24f742dcdb2aa7d132db7a2b2a9fc3f31b04363ac65af17",
+  "platforms": [
+    {
+      "platform": "instagram",
+      "state": "QA_READY",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "69e1984863830c31e977ed0daa588379b22ced004acfbc6ae2770fa724a76f7d",
+      "blockers": [],
+      "metadata": {
+        "titles": [
+          "Video Use: Turn 2-Hour Streams into 32 Vertical Clips in 20 Mins: Start Here",
+          "3 Tools. 3 Different Jobs.",
+          "Spending hours manually scrubbing timelines or paying $30/month for clipping SaaS tools?"
+        ],
+        "caption": "Make 32 vertical clips from a 2-hour stream in under 20 minutes automatically using open-source AI.\n\nAutomatic 9:16 vertical reframing, facecam detection, burned-in captions, and descriptive moment filenames with $0 subscription costs.\n\nExplore the official setup docs in the resource list.",
+        "long_caption": "Spending hours manually scrubbing timelines or paying $30/month for clipping SaaS tools?\n\nMake 32 vertical clips from a 2-hour stream in under 20 minutes automatically using open-source AI.\n\nAutomatic 9:16 vertical reframing, facecam detection, burned-in captions, and descriptive moment filenames with $0 subscription costs.\n\nOpen-source video pipeline running locally via Claude Code. Processing speed depends on local GPU hardware and stream length.\n\nOfficial resources\nVideo Use Official Repository: https://github.com/browser-use/video-use\nWhisperX Speech Alignment: https://github.com/m-bain/whisperX\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+        "hashtags": [
+          "#VideoUse",
+          "#AIVideoEditor",
+          "#StreamToShorts",
+          "#ClaudeCode",
+          "#ShyamDecode"
+        ],
+        "keywords": [
+          "Video Use",
+          "AI video clipper",
+          "Stream to Shorts",
+          "Claude Code",
+          "Opus Clip alternative",
+          "Open Source AI",
+          "automated video editing",
+          "Twitch highlights AI",
+          "vertical video automation",
+          "free video clipper"
+        ],
+        "pinned_comment": "Official resources\nVideo Use Official Repository: https://github.com/browser-use/video-use\nWhisperX Speech Alignment: https://github.com/m-bain/whisperX\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+        "reply_draft": "Start with the official setup documentation listed in the pinned comment.",
+        "resource_cta": "See official setup docs.",
+        "cover": {
+          "headline": "32 CLIPS|IN 20 MIN",
+          "palette": "blue",
+          "design": "stack",
+          "labels": [
+            "32 Vertical Clips",
+            "Facecam + Captions",
+            "Free & Open Source"
+          ],
+          "layout": "Kinetic numeric reveal with output card stack"
+        },
+        "cover_file": "cover-1.png"
+      }
+    },
+    {
+      "platform": "youtube",
+      "state": "QA_READY",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "d0147583bb590ed02c175f0d7712239b82cf210e4b9ddc9748a75a529d4cb03a",
+      "blockers": [],
+      "metadata": {
+        "titles": [
+          "Video Use: Turn 2-Hour Streams into 32 Vertical Clips in 20 Mins",
+          "Video Use, Claude Code, WhisperX Explained",
+          "How to Choose Between Video Use, Claude Code, WhisperX",
+          "3 Developer Tools for Different Jobs",
+          "Build a Workflow, Write Code, or Run a Model"
+        ],
+        "description": "Make 32 vertical clips from a 2-hour stream in under 20 minutes automatically using open-source AI.\n\nAutomatic 9:16 vertical reframing, facecam detection, burned-in captions, and descriptive moment filenames with $0 subscription costs.\nOpen-source video pipeline running locally via Claude Code. Processing speed depends on local GPU hardware and stream length.\n\nOfficial resources\nVideo Use Official Repository: https://github.com/browser-use/video-use\nWhisperX Speech Alignment: https://github.com/m-bain/whisperX\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+        "tags": [
+          "Video Use",
+          "AI video clipper",
+          "Stream to Shorts",
+          "Claude Code",
+          "Opus Clip alternative",
+          "Open Source AI",
+          "automated video editing",
+          "Twitch highlights AI",
+          "vertical video automation",
+          "free video clipper"
+        ],
+        "pinned_comment": "Official resources\nVideo Use Official Repository: https://github.com/browser-use/video-use\nWhisperX Speech Alignment: https://github.com/m-bain/whisperX\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+        "cover": {
+          "headline": "STREAM TO|SHORTS AUTO",
+          "palette": "violet",
+          "design": "steps",
+          "labels": [
+            "Clone Video Use",
+            "Ask Claude Code",
+            "32 Auto Clips"
+          ],
+          "layout": "Numbered 3-step automation workflow"
+        },
+        "upload": {
+          "privacyStatus": "private",
+          "categoryId": "28",
+          "defaultLanguage": "hi",
+          "defaultAudioLanguage": "hi",
+          "captions": {
+            "language": "en",
+            "format": "burned-in"
+          },
+          "selfDeclaredMadeForKids": null,
+          "containsSyntheticMedia": null
+        },
+        "cover_file": "cover-2.png"
+      }
+    },
+    {
+      "platform": "facebook",
+      "state": "QA_READY",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "d16a2bc44ded781c7825b8d3d1f06cc3f9f2627050813bbfc0838cce5e565461",
+      "blockers": [],
+      "metadata": {
+        "hook": "Spending hours manually scrubbing timelines or paying $30/month for clipping SaaS tools?",
+        "post_text": "Spending hours manually scrubbing timelines or paying $30/month for clipping SaaS tools?\n\nAutomatic 9:16 vertical reframing, facecam detection, burned-in captions, and descriptive moment filenames with $0 subscription costs.\n\nOpen-source video pipeline running locally via Claude Code. Processing speed depends on local GPU hardware and stream length.\n\nOfficial resources\nVideo Use Official Repository: https://github.com/browser-use/video-use\nWhisperX Speech Alignment: https://github.com/m-bain/whisperX\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+        "takeaway": "Make 32 vertical clips from a 2-hour stream in under 20 minutes automatically using open-source AI.",
+        "resource_links": [
+          "https://github.com/browser-use/video-use",
+          "https://github.com/m-bain/whisperX",
+          "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code"
+        ],
+        "language": "hi",
+        "format": "reel",
+        "cover": {
+          "headline": "32 CLIPS|IN 20 MIN",
+          "palette": "blue",
+          "design": "stack",
+          "labels": [
+            "32 Vertical Clips",
+            "Facecam + Captions",
+            "Free & Open Source"
+          ],
+          "layout": "Kinetic numeric reveal with output card stack"
+        },
+        "cover_file": "cover-1.png"
+      }
+    }
+  ]
+}

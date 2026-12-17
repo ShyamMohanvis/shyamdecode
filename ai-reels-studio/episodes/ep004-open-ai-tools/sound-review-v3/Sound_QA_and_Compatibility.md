@@ -1,0 +1,30 @@
+# EP002 sound design review
+
+Compare A.mp4 and B.mp4 at the same device volume. Both contain exactly the same 302 picture frames from global review frames 825–1126. The first frame introduces CodeGeeX. Listen at 2.37 seconds as the implementation switches to JavaScript and at 7.63 seconds as the last matching output appears. The first sound is a soft switch press, the second a firmer mechanical contact. The intervening rows and the outgoing hold are deliberately quiet.
+
+## Evidence
+
+Existing review audio is the narration source. A retains its level. B sums that exact extracted stem with two trimmed mono recordings. PCM subtraction recovers the voice within float rounding. Each event starts in the exact target frame with a zero-valued edge, a 2 ms attack fade and an 18 ms tail fade. No repeated event, bed, music or outro sound. The dry source is the previous voice-only repair. A and B both underwent the same AAC encode. Matched hashes against all 302 source picture frames, full decode, A/V duration and black-frame checks passed. Source correlation after encoding exceeded 0.99998 in both.
+
+| Decoded measurement | A | B |
+|---|---:|---:|
+| Integrated loudness | −20.77 LUFS | −20.77 LUFS |
+| True peak | −4.08 dBTP | −4.08 dBTP |
+| Loudness range | 2.9 LU | 2.9 LU |
+
+The initial placement mix gave effect-to-voice RMS differences of −38.4 and −34.9 dB over the cue windows. One level pass raised the two effects by 10 and 8 dB. They remain 28.4 and 26.9 dB below concurrent voice RMS. The brief transients peak higher than these averages. The comparison preserves source loudness. Reaching −16 LUFS with gain alone would exceed the peak target. This review does not establish a delivery master level.
+
+No independent listening assessment was available. Perceived realism, audibility on phone speakers, masking, click perception, and whether B improves comprehension are **NOT VERIFIED**. Timing and amplitude checks cannot settle those questions. The two cue clips derive from creator-posted CC0 recordings; source MP3 previews, cut metadata and license records are available locally. The complete episode and silent outro were outside this excerpt and were not rendered.
+
+## Integration and reproduction
+
+The renderer and sound export now share codegeex_frames in src/audio/sound_events.py. Current review caption anchors incorporate the episode cut map. Event offsets below the anchor apply within the uncut CodeGeeX section. Future edits inside the section require remapping individual visual events through the edit list. sound_mix.py checks asset hashes, allows verified CC0 records, rejects duplicate IDs and occupied frame/object/action keys, applies source trims, optional SFX-only pitch variation, gain and fades, and confines placements to the allowed frame range. Duration-based playback supports a sufficiently long source; no auto-loop or automatic baked-sound recognition is claimed. Pass occupied events when reusing a non-dry track. The proof builder is episodes/ep004-open-ai-tools/sound_proof.py. It refuses to overwrite its media outputs.
+
+## Audit and resource measurements
+
+- **Openverse**. Its public HTTPS audio API returned the soft and medium recordings. The foreign landing pages on Freesound identified bigmonmulgrew and CC0 1.0 before downloading the HQ MP3 previews. Commercial use and edits are allowed; attribution and share-alike are not required. Courtesy attribution ships with this proof. No API key, account, local server or installation was necessary. WordPress/openverse repository reported activity on 2026-11-20. Discovery metadata and software licenses are separate from asset rights. [API](https://api.openverse.org/v1/) · [Documentation](https://docs.openverse.org/) · [Soft press](https://freesound.org/people/bigmonmulgrew/sounds/378083/) · [Medium press](https://freesound.org/people/bigmonmulgrew/sounds/378084/)
+- **Real SFX**. Reviewed the skill, script inventory and setup implementation. The cue-list approach works with the project's Python frame clock. Setup uses Python and FFmpeg, optional filesystem scanning and indexing, local configuration writes and an optional npm download. Windows path examples are provided. Upstream cross-platform execution was not tested. GitHub reported a Nov 11 push and no repository-level license. No implementation was copied, installed or executed. The local subsystem implements only the needed placement behavior. [Workflow and source](https://github.com/Clipwing/skills/tree/main/skills/real-sfx)
+- **earshot**. Tested checkout 4ac3d2ac2b151e1c23376f9ce7f3047a17050013, v0.4.1, MIT, last push reported Nov 19 UTC. Python ≥3.10, OS-independent classifier and Windows install guidance. Numerical/audio and ML dependencies include NumPy, SciPy, librosa, soundfile, soxr, torch and transformers. The production project uses Python 3.15, outside the package's listed 3.10–3.12 classifiers. Used a temporary venv with read access to installed NumPy and isolated cache. No global install. Tested its actual audio.load on the soft recording. It decoded 28,422 mono samples at 48 kHz twice identically. Single decode 0.068 s wall; Python process CPU 0.313 s including startup, peak working set 31,408,128 bytes excluding FFmpeg. These measurements apply only to this decode. CLI match failed on missing huggingface_hub; Forge recipe inventory returned missing-module errors. No semantic rank, synthesis result or realism judgment obtained. Model fetch would require the documented 776 MB weights plus dependencies and working memory; actual full-model RAM unmeasured. Downloaded model bytes: zero. No MCP server, remote LLM, model installer or optional npm setup enabled. Local FFmpeg and two rights-checked recordings suffice for this proof. [Source and installation](https://github.com/Leonxlnx/earshot)
+- Final A/B creation plus decoded validation took 10.79 s wall on this host. Whole-build CPU and peak process-tree memory were not instrumented. No dependency was added to the production environment.
+
+**CREATIVE_REVIEW_REQUIRED.** Playback comparison is the outstanding acceptance test.

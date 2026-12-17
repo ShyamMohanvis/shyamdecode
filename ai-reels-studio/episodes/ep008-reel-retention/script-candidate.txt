@@ -1,0 +1,11 @@
+Reel flop हुई? पहले ये देखो कि लोग गए कहाँ।
+
+अपने Reel Insights से retention graph और average watch time लो। इन्हें अपनी script के साथ Claude में डालो।
+
+अगर लोग पहले तीन सेकंड में निकल रहे हैं, तो अगली edit में result पहले दिखाओ।
+
+अगर graph बीच में गिर रहा है, तो उस timestamp पर देखो क्या चल रहा था। हो सकता है setup लंबा हो, या demo आने में देर हो रही हो।
+
+फिर एक ही चीज़ बदलो। नया version Trial Reel में डालो और अगले दिन देखो कैसा चला।
+
+इस audit का prompt चाहिए? Comment में GROW लिखो।

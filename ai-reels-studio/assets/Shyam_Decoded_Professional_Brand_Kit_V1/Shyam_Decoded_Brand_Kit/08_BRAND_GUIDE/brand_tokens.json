@@ -1,0 +1,53 @@
+{
+  "brand": "Shyam.Decoded",
+  "handle": "@shyam.decode",
+  "style": "editorial minimalism; typography before effects",
+  "colors": {
+    "ink": "#171B1C",
+    "paper": "#F5F4EE",
+    "accent_lime": "#C7ED73",
+    "muted": "#737B77",
+    "soft_line": "#E5E7DB",
+    "white": "#FFFFFF",
+    "deep_ink": "#101415"
+  },
+  "fonts": {
+    "headlines": "Inter Display Bold",
+    "body": "Inter Regular",
+    "backup_devanagari": "Noto Sans Devanagari"
+  },
+  "design": {
+    "stroke": "crisp geometric marks; no decorative neon glows",
+    "logo": "abstract corner brackets + diagonal decode slash; lime registration dot",
+    "reel_outro_sec": 2.4,
+    "reel_outro_fps": 30,
+    "outro_text": "@shyam.decode",
+    "educational_watermark": false
+  },
+  "social_sizes": {
+    "youtube_banner": [
+      2560,
+      1440
+    ],
+    "youtube_safe_zone": [
+      1544,
+      423
+    ],
+    "facebook_cover": [
+      1640,
+      624
+    ],
+    "instagram_story": [
+      1080,
+      1920
+    ],
+    "instagram_reel_cover": [
+      1080,
+      1920
+    ],
+    "profile_avatar": [
+      1024,
+      1024
+    ]
+  }
+}

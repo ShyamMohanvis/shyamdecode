@@ -1,0 +1,164 @@
+{
+  "lifecycle": [
+    "DRAFT",
+    "QA_READY",
+    "APPROVED",
+    "SCHEDULED",
+    "PUBLISHED",
+    "VERIFIED"
+  ],
+  "requested_publication_date": "2026-11-21",
+  "video_sha256": "32150a2479086e7a1cc6f20e8009afde86cf38c7e289bbbc9bbcea8c41398240",
+  "size": [
+    720,
+    1280
+  ],
+  "seconds": 57.566667,
+  "script_sha256": "c388d27d0349ed1134f174c26b306cc7abaea70ffeda65dd16844cd7151f1a06",
+  "platforms": [
+    {
+      "platform": "instagram",
+      "state": "QA_READY",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "c9d212c6d3827fe21b6ea9cb8f674f742eb800100b3a7bc06fa8ea9ddcdb185f",
+      "blockers": [],
+      "metadata": {
+        "titles": [
+          "Make 20-Minute Viral AI History Documentaries with Claude Code & Kokoro: Start Here",
+          "3 Tools. 3 Different Jobs.",
+          "Paying expensive voice subscriptions and struggling with inconsistent art styles for history channels?"
+        ],
+        "caption": "Create 20-minute viral animated history documentaries using Claude Code, open-source Kokoro TTS, and free AI tools.\n\nHigh-CPM YouTube automation workflow with dramatic narration, consistent historical art, and $0 voice generation software costs.\n\nExplore the official setup docs in the resource list.",
+        "long_caption": "Paying expensive voice subscriptions and struggling with inconsistent art styles for history channels?\n\nCreate 20-minute viral animated history documentaries using Claude Code, open-source Kokoro TTS, and free AI tools.\n\nHigh-CPM YouTube automation workflow with dramatic narration, consistent historical art, and $0 voice generation software costs.\n\nKokoro-82M weights are Apache 2.0 open source. Claude Code and image model access depends on account tiers. CPM varies by viewer geography.\n\nOfficial resources\nKokoro-82M Open TTS: https://huggingface.co/hexgrad/Kokoro-82M\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code\nEnglish Heritage Lindisfarne 793 History: https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/",
+        "hashtags": [
+          "#AIHistory",
+          "#ClaudeCode",
+          "#KokoroTTS",
+          "#YouTubeAutomation",
+          "#ShyamDecode"
+        ],
+        "keywords": [
+          "AI history documentary",
+          "Claude Code",
+          "Kokoro TTS",
+          "faceless YouTube channel",
+          "AI video generator",
+          "viral animated documentary",
+          "high CPM YouTube automation",
+          "open source text to speech",
+          "Viking history AI",
+          "free AI documentary maker"
+        ],
+        "pinned_comment": "Official resources\nKokoro-82M Open TTS: https://huggingface.co/hexgrad/Kokoro-82M\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code\nEnglish Heritage Lindisfarne 793 History: https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/",
+        "reply_draft": "Start with the official setup documentation listed in the pinned comment.",
+        "resource_cta": "See official setup docs.",
+        "cover": {
+          "headline": "VIRAL AI|DOCS IN 20M",
+          "palette": "blue",
+          "design": "stack",
+          "labels": [
+            "20-Min History",
+            "Claude + Kokoro",
+            "High CPM Niche"
+          ],
+          "layout": "Kinetic numeric reveal with output card stack"
+        },
+        "cover_file": "cover-1.png"
+      }
+    },
+    {
+      "platform": "youtube",
+      "state": "QA_READY",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "32339b7ddf465d1884dad4cc8b5a0124d55fcf758cc97709dd9c2ff3e4e0e7a3",
+      "blockers": [],
+      "metadata": {
+        "titles": [
+          "Make 20-Minute Viral AI History Documentaries with Claude Code & Kokoro",
+          "Claude Code, Kokoro TTS, Gemini API Explained",
+          "How to Choose Between Claude Code, Kokoro TTS, Gemini API",
+          "3 Developer Tools for Different Jobs",
+          "Build a Workflow, Write Code, or Run a Model"
+        ],
+        "description": "Create 20-minute viral animated history documentaries using Claude Code, open-source Kokoro TTS, and free AI tools.\n\nHigh-CPM YouTube automation workflow with dramatic narration, consistent historical art, and $0 voice generation software costs.\nKokoro-82M weights are Apache 2.0 open source. Claude Code and image model access depends on account tiers. CPM varies by viewer geography.\n\nOfficial resources\nKokoro-82M Open TTS: https://huggingface.co/hexgrad/Kokoro-82M\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code\nEnglish Heritage Lindisfarne 793 History: https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/",
+        "tags": [
+          "AI history documentary",
+          "Claude Code",
+          "Kokoro TTS",
+          "faceless YouTube channel",
+          "AI video generator",
+          "viral animated documentary",
+          "high CPM YouTube automation",
+          "open source text to speech",
+          "Viking history AI",
+          "free AI documentary maker"
+        ],
+        "pinned_comment": "Official resources\nKokoro-82M Open TTS: https://huggingface.co/hexgrad/Kokoro-82M\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code\nEnglish Heritage Lindisfarne 793 History: https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/",
+        "cover": {
+          "headline": "ANIMATED|HISTORY AI",
+          "palette": "violet",
+          "design": "steps",
+          "labels": [
+            "Claude Script",
+            "Kokoro Voice",
+            "Gemini Art"
+          ],
+          "layout": "Numbered 3-step automation workflow"
+        },
+        "upload": {
+          "privacyStatus": "private",
+          "categoryId": "28",
+          "defaultLanguage": "hi",
+          "defaultAudioLanguage": "hi",
+          "captions": {
+            "language": "en",
+            "format": "burned-in"
+          },
+          "selfDeclaredMadeForKids": null,
+          "containsSyntheticMedia": null
+        },
+        "cover_file": "cover-2.png"
+      }
+    },
+    {
+      "platform": "facebook",
+      "state": "QA_READY",
+      "mode": "dry-run",
+      "upload_called": false,
+      "post_id": null,
+      "published_url": null,
+      "idempotency_key": "4b721bbd76ad3fe4bf251b98e147e4e39c8f488d70a95be59c20670094f86bdb",
+      "blockers": [],
+      "metadata": {
+        "hook": "Paying expensive voice subscriptions and struggling with inconsistent art styles for history channels?",
+        "post_text": "Paying expensive voice subscriptions and struggling with inconsistent art styles for history channels?\n\nHigh-CPM YouTube automation workflow with dramatic narration, consistent historical art, and $0 voice generation software costs.\n\nKokoro-82M weights are Apache 2.0 open source. Claude Code and image model access depends on account tiers. CPM varies by viewer geography.\n\nOfficial resources\nKokoro-82M Open TTS: https://huggingface.co/hexgrad/Kokoro-82M\nClaude Code CLI Documentation: https://docs.anthropic.com/en/docs/agents-and-tools/claude-code\nEnglish Heritage Lindisfarne 793 History: https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/",
+        "takeaway": "Create 20-minute viral animated history documentaries using Claude Code, open-source Kokoro TTS, and free AI tools.",
+        "resource_links": [
+          "https://huggingface.co/hexgrad/Kokoro-82M",
+          "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code",
+          "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/"
+        ],
+        "language": "hi",
+        "format": "reel",
+        "cover": {
+          "headline": "VIRAL AI|DOCS IN 20M",
+          "palette": "blue",
+          "design": "stack",
+          "labels": [
+            "20-Min History",
+            "Claude + Kokoro",
+            "High CPM Niche"
+          ],
+          "layout": "Kinetic numeric reveal with output card stack"
+        },
+        "cover_file": "cover-1.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "episode": "ep004-open-ai-tools",
+  "topic": "AI Tools Every Developer Should Know",
+  "audience": "Developers evaluating AI tools",
+  "promise": "Three developer tools for three different jobs: agent workflows, coding assistance, and model inference.",
+  "benefit": "Compare ChatDev’s visual workflows, CodeGeeX in VS Code, and DeepSeek V3’s downloadable weights.",
+  "problem": "Which AI tool fits your next development task",
+  "qualification": "Repository access, model licenses, hardware requirements, and inference fees differ by tool. The visual examples are illustrative.",
+  "tools": [
+    "ChatDev",
+    "CodeGeeX",
+    "DeepSeek V3"
+  ],
+  "keywords": [
+    "AI developer tools",
+    "ChatDev",
+    "CodeGeeX",
+    "DeepSeek V3"
+  ],
+  "alternate_terms": [
+    "multi-agent workflow",
+    "VS Code coding assistant",
+    "open weights"
+  ],
+  "hashtags": [
+    "#ChatDev",
+    "#CodeGeeX",
+    "#DeepSeek",
+    "#DeveloperTools"
+  ],
+  "publication_date": null,
+  "cta_keyword": "AI TOOLS",
+  "approvals": {},
+  "safe_area_review": false,
+  "script": "exact-transcript-review/script-exact.txt",
+  "script_sha256": "275f7f9f197327584d408a143182ca1bc6a7e6f28f3e2ccefb8c57e2b13766ea",
+  "video": "visual-review-v5/EP002_AI_Tools_Editorial_Review.mp4",
+  "video_status": "review-only",
+  "resource": {
+    "episode": "ep004-open-ai-tools",
+    "keyword": "AI TOOLS",
+    "title": "AI Tools Setup Checklist",
+    "mode": "dm",
+    "test_status": "pending",
+    "public_url": null,
+    "public_access_verified": false,
+    "local_pdf": "exact-transcript-review/AI_Tools_Setup_Checklist.pdf"
+  },
+  "official_resources": [
+    {
+      "title": "ChatDev",
+      "url": "https://github.com/OpenBMB/ChatDev"
+    },
+    {
+      "title": "CodeGeeX for VS Code",
+      "url": "https://marketplace.visualstudio.com/items?itemName=aminer.codegeex"
+    },
+    {
+      "title": "DeepSeek V3 original weights",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3"
+    }
+  ],
+  "claims": [
+    {
+      "text": "ChatDev 2.0 offers visual multi-agent workflows and needs a configured model",
+      "status": "documented",
+      "source": "https://github.com/OpenBMB/ChatDev",
+      "date": "2026-11-20",
+      "license": "Apache-2.0 code",
+      "availability": "public repo; local or hosted backend",
+      "prerequisites": "compatible model; hosted usage may cost",
+      "test": "documented only"
+    },
+    {
+      "text": "CodeGeeX lists code completion and translation in its VS Code extension",
+      "status": "documented",
+      "source": "https://marketplace.visualstudio.com/items?itemName=aminer.codegeex",
+      "date": "2026-11-20",
+      "license": "CodeGeeX4 Apache-2.0 code; separate weight terms",
+      "availability": "Marketplace",
+      "prerequisites": "current extension onboarding/service terms",
+      "test": "documented only"
+    },
+    {
+      "text": "Original DeepSeek V3 checkpoint has 671B parameters, 37B active per token",
+      "status": "documented",
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
+      "date": "2026-11-20",
+      "license": "separate original model terms",
+      "availability": "downloadable checkpoint",
+      "prerequisites": "substantial compatible hardware or metered hosted alternative",
+      "test": "conceptual diagram, benchmark not run"
+    },
+    {
+      "text": "Exact transcript implies blanket free access",
+      "status": "pending",
+      "source": "https://github.com/OpenBMB/ChatDev",
+      "date": "2026-11-20"
+    }
+  ],
+  "covers": [
+    {
+      "headline": "3 AI TOOLS|FOR DEVELOPERS",
+      "palette": "blue",
+      "design": "stack",
+      "labels": [
+        "Workflow",
+        "Code",
+        "Model"
+      ],
+      "layout": "Headline and diagonal tool slabs inside mobile-safe region"
+    },
+    {
+      "headline": "PICK THE|RIGHT AI TOOL",
+      "palette": "violet",
+      "design": "steps",
+      "labels": [
+        "ChatDev",
+        "CodeGeeX",
+        "DeepSeek V3"
+      ],
+      "layout": "Numbered comparison with headline above UI overlay region"
+    }
+  ]
+}
