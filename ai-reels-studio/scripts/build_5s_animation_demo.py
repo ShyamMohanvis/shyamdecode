@@ -1,3 +1,7 @@
+import sys as _sys
+from pathlib import Path as _Path
+if str(_Path(__file__).resolve().parents[2]) not in _sys.path:
+    _sys.path.insert(0, str(_Path(__file__).resolve().parents[2]))
 """
 Generate a refined 5-second (150 frames @ 30 FPS) vertical demo applying the upgraded animation skills:
 - 12 Principles (Squash & Stretch, Anticipation, Staging, Overlapping Action, Slow-In/Out, Secondary Action)
@@ -33,8 +37,7 @@ DARK_CARD = (15, 23, 42)  # #0F172A
 
 @lru_cache(maxsize=32)
 def font(size, bold=True):
-    path = "C:/Windows/Fonts/segoeuib.ttf" if bold else "C:/Windows/Fonts/segoeui.ttf"
-    return ImageFont.truetype(path, size)
+    return __import__("shared.fonts", fromlist=["load_font"]).load_font("sans_bold" if bold else "sans", size)
 
 # Math & Easing Functions
 def ease_out_cubic(t):

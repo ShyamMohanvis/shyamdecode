@@ -1,3 +1,7 @@
+import sys as _sys
+from pathlib import Path as _Path
+if str(_Path(__file__).resolve().parents[2]) not in _sys.path:
+    _sys.path.insert(0, str(_Path(__file__).resolve().parents[2]))
 """
 Generate Episode 001 5-second teaser demo applying all newly upgraded skills:
 - shyam-reels-scripting: Evidence-backed high retention hook & pacing
@@ -37,8 +41,7 @@ CORAL = (255, 88, 104)
 
 @lru_cache(maxsize=32)
 def font(size, bold=True):
-    path = "C:/Windows/Fonts/segoeuib.ttf" if bold else "C:/Windows/Fonts/segoeui.ttf"
-    return ImageFont.truetype(path, size)
+    return __import__("shared.fonts", fromlist=["load_font"]).load_font("sans_bold" if bold else "sans", size)
 
 # Math & Easing Functions
 def ease_out_cubic(t):

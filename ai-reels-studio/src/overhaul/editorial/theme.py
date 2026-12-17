@@ -29,7 +29,14 @@ def progress(frame, preset, duration=None):
 @lru_cache(maxsize=96)
 def font(size):
     path = Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts" / BRAND["type"]["file"]
-    return ImageFont.truetype(str(path), size, index=1)
+    if path.is_file():
+        return ImageFont.truetype(str(path), size, index=1)
+    import sys
+    repo_root = Path(__file__).resolve().parents[4]
+    if str(repo_root) not in sys.path:
+        sys.path.insert(0, str(repo_root))
+    from shared.fonts import load_font
+    return load_font("sans_bold", size)
 
 
 @lru_cache(maxsize=192)

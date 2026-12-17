@@ -53,9 +53,10 @@ export function findChrome() {
   for (const pwLinux of [path.join(homeDir, '.cache', 'ms-playwright'), '/root/.cache/ms-playwright']) {
     try {
       for (const dir of fs.readdirSync(pwLinux).sort().reverse()) {
-        if (/^chromium-\d+/.test(dir)) {
+        if (/^chromium(?:_headless_shell)?-\d+/.test(dir)) {
           c.push(path.join(pwLinux, dir, 'chrome-linux', 'chrome'));
           c.push(path.join(pwLinux, dir, 'chrome-linux64', 'chrome'));
+          c.push(path.join(pwLinux, dir, 'chrome-headless-shell-linux64', 'chrome-headless-shell'));
         }
       }
     } catch {}

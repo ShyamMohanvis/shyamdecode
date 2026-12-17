@@ -48,7 +48,7 @@ def parse_frontmatter(text: str) -> dict:
 def compute_folder_hash(folder: Path) -> str:
     h = hashlib.sha256()
     for root, dirs, files in os.walk(folder):
-        dirs[:] = [d for d in sorted(dirs) if d not in {".git", "__pycache__", "node_modules", ".pytest_cache"}]
+        dirs[:] = [d for d in sorted(dirs) if d not in {".git", "__pycache__", "node_modules", ".pytest_cache", "dist"}]
         for fname in sorted(files):
             if fname.endswith(".pyc") or fname == ".DS_Store":
                 continue
@@ -56,7 +56,10 @@ def compute_folder_hash(folder: Path) -> str:
             rel = fpath.relative_to(folder).as_posix()
             h.update(rel.encode("utf-8"))
             try:
-                h.update(fpath.read_bytes())
+                raw = fpath.read_bytes()
+                if b"\x00" not in raw:
+                    raw = raw.replace(b"\r\n", b"\n")
+                h.update(raw)
             except Exception:
                 pass
     return h.hexdigest()

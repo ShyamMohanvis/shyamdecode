@@ -10,7 +10,10 @@ Supports:
 
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor, as_completed
+import hashlib
 import json
+import os
 import subprocess
 from pathlib import Path
 from typing import Any
@@ -70,6 +73,20 @@ def build_audio_mix(
     return out_wav
 
 
+def _available_mem_gb() -> float | None:
+    meminfo = Path("/proc/meminfo")
+    if meminfo.is_file():
+        for line in meminfo.read_text(encoding="utf-8", errors="ignore").splitlines():
+            if line.startswith("MemAvailable:"):
+                return int(line.split()[1]) / (1024 * 1024)
+    return None
+
+
+def _scene_cache_key(sc: dict[str, Any], fmt: str, draft: bool) -> str:
+    payload = json.dumps({"scene": sc, "fmt": fmt, "draft": draft}, sort_keys=True)
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
+
+
 def render_v4_reel(
     spec: dict[str, Any],
     vo_wav: Path,
@@ -79,6 +96,8 @@ def render_v4_reel(
     fmt: str = "jpeg",
     draft: bool = False,
     scenes_filter: list[str] | None = None,
+    concurrency: int = 2,
+    resume: bool = True,
 ) -> dict[str, Any]:
     """Build + render a Shyam Decode Editorial Motion V4 reel."""
     require_experimental_enabled("shyam-decode")
@@ -116,37 +135,61 @@ def render_v4_reel(
             "artifacts": {k: str(v) for k, v in artifacts.items()},
         }
 
-    # Selective scene re-render & FFmpeg stitch
+    # Selective / incremental scene render & FFmpeg stitch (memory-aware concurrency <= 2)
     seg_dir = out_dir / "segments"
     seg_dir.mkdir(parents=True, exist_ok=True)
     seg_list_file = seg_dir / "concat.txt"
     seg_profiles: list[dict[str, Any]] = []
     concat_lines: list[str] = []
 
-    wanted = set(scenes_filter)
+    eff_concurrency = max(1, min(int(concurrency), 2))
+    avail_gb = _available_mem_gb()
+    fallback_reason = None
+    if avail_gb is not None and avail_gb < 2.5 and eff_concurrency > 1:
+        eff_concurrency = 1
+        fallback_reason = f"low_memory ({avail_gb:.2f} GiB available < 2.50 GiB)"
+
+    wanted = set(scenes_filter or [])
+    to_render: list[tuple[dict[str, Any], Path, Path, Path, Path, str]] = []
     for sc in spec["scenes"]:
         sid = sc["id"]
         seg_mp4 = seg_dir / f"{sid}.mp4"
-        must_render = (sid in wanted) or (not seg_mp4.exists())
+        hash_file = seg_dir / f"{sid}.sha256"
+        ckey = _scene_cache_key(sc, fmt, draft)
+        cached_ok = resume and seg_mp4.exists() and seg_mp4.stat().st_size > 0 and hash_file.exists() and hash_file.read_text(encoding="utf-8").strip() == ckey
+        must_render = (sid in wanted) or (not cached_ok)
         if must_render:
-            seg_prof = seg_dir / f"{sid}_profile.json"
-            seg_insp = seg_dir / f"{sid}_inspect.json"
-            cmd = [
-                "node", str(RENDERER_MJS),
-                str(artifacts["index_html"]),
-                str(seg_mp4),
-                "--fps", "30",
-                "--format", fmt,
-                "--from", f"{sc['start']:.3f}",
-                "--to", f"{sc['end']:.3f}",
-                "--inspect-out", str(seg_insp),
-                "--profile-out", str(seg_prof),
-            ]
-            if draft:
-                cmd.append("--draft")
-            subprocess.run(cmd, check=True)
-            seg_profiles.append({"scene": sid, **json.loads(seg_prof.read_text(encoding="utf-8"))})
+            to_render.append((sc, seg_mp4, seg_dir / f"{sid}_profile.json", seg_dir / f"{sid}_inspect.json", hash_file, ckey))
         concat_lines.append(f"file '{seg_mp4.as_posix()}'")
+
+    def _run_scene(item: tuple[dict[str, Any], Path, Path, Path, Path, str]) -> dict[str, Any]:
+        sc, seg_mp4, seg_prof, seg_insp, hash_file, ckey = item
+        cmd = [
+            "node", str(RENDERER_MJS),
+            str(artifacts["index_html"]),
+            str(seg_mp4),
+            "--fps", "30",
+            "--format", fmt,
+            "--from", f"{sc['start']:.3f}",
+            "--to", f"{sc['end']:.3f}",
+            "--inspect-out", str(seg_insp),
+            "--profile-out", str(seg_prof),
+        ]
+        if draft:
+            cmd.append("--draft")
+        subprocess.run(cmd, check=True)
+        hash_file.write_text(ckey, encoding="utf-8")
+        return {"scene": sc["id"], **json.loads(seg_prof.read_text(encoding="utf-8"))}
+
+    if to_render:
+        if eff_concurrency <= 1 or len(to_render) == 1:
+            for item in to_render:
+                seg_profiles.append(_run_scene(item))
+        else:
+            with ThreadPoolExecutor(max_workers=eff_concurrency) as pool:
+                futs = [pool.submit(_run_scene, item) for item in to_render]
+                for fut in as_completed(futs):
+                    seg_profiles.append(fut.result())
 
     seg_list_file.write_text("\n".join(concat_lines) + "\n", encoding="utf-8")
     silent_concat = out_dir / "_silent_concat.mp4"
@@ -155,16 +198,22 @@ def render_v4_reel(
         "-c", "copy", "-loglevel", "error", str(silent_concat),
     ], check=True)
     part_out = out_mp4.with_suffix(".stitch.part.mp4")
-    subprocess.run([
-        "ffmpeg", "-y", "-i", str(silent_concat), "-i", str(mixed_wav),
-        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest",
-        "-movflags", "+faststart", "-loglevel", "error", str(part_out),
-    ], check=True)
-    part_out.replace(out_mp4)
-    silent_concat.unlink(missing_ok=True)
+    try:
+        subprocess.run([
+            "ffmpeg", "-y", "-i", str(silent_concat), "-i", str(mixed_wav),
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest",
+            "-movflags", "+faststart", "-loglevel", "error", str(part_out),
+        ], check=True)
+        part_out.replace(out_mp4)
+    finally:
+        silent_concat.unlink(missing_ok=True)
+        part_out.unlink(missing_ok=True)
     return {
         "mode": "selective_scenes",
-        "re_rendered_scenes": sorted(wanted),
+        "concurrency_used": eff_concurrency,
+        "fallback_reason": fallback_reason,
+        "re_rendered_scenes": [item[0]["id"] for item in to_render],
+        "cached_scenes": [sc["id"] for sc in spec["scenes"] if sc["id"] not in {i[0]["id"] for i in to_render}],
         "mp4": str(out_mp4),
         "segment_profiles": seg_profiles,
         "artifacts": {k: str(v) for k, v in artifacts.items()},
