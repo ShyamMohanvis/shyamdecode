@@ -1,0 +1,360 @@
+{
+  "brand": {
+    "name": "AI Reels Studio",
+    "tagline": "AI Made Simple, Visual & Practical",
+    "handle": "@aireelsstudio",
+    "personality": "Friendly expert, practical, curious, trustworthy",
+    "targetAudience": "Indian students, developers, creators, tech enthusiasts",
+    "language": "Hinglish (Hindi + English)",
+    "contentPillars": [
+      "AI Tool Discovery",
+      "Free AI Resources",
+      "AI Workflows & Automation",
+      "Developer AI & Coding Agents",
+      "AI Concepts Explained Simply",
+      "AI Claims vs Reality",
+      "Build with AI Tutorials"
+    ]
+  },
+  "colors": {
+    "background": {
+      "primary": "#F5F0FF",
+      "secondary": "#FFFFFF",
+      "tertiary": "#F0FFF4",
+      "gradient": "linear(135deg, #F5F0FF 0%, #FFFFFF 50%, #F0FFF4 100%)"
+    },
+    "text": {
+      "primary": "#1A1A2E",
+      "secondary": "#3D3D5C",
+      "tertiary": "#6B6B8A",
+      "accent": "#8B1538",
+      "accentLight": "#C44569",
+      "onDark": "#FFFFFF"
+    },
+    "ui": {
+      "cardBg": "#FFFFFF",
+      "cardBorder": "#E8E0F0",
+      "cardShadow": "rgba(139, 21, 56, 0.08)",
+      "buttonPrimary": "#8B1538",
+      "buttonPrimaryHover": "#A61A42",
+      "buttonSecondary": "#F5F0FF",
+      "buttonSecondaryText": "#8B1538",
+      "inputBg": "#FAF8FF",
+      "inputBorder": "#D8D0E8",
+      "focusRing": "rgba(139, 21, 56, 0.25)"
+    },
+    "status": {
+      "success": "#0D7A3E",
+      "successBg": "#E8F8EF",
+      "warning": "#B87A00",
+      "warningBg": "#FFF8E1",
+      "error": "#C41E3A",
+      "errorBg": "#FDECEE",
+      "info": "#1E6BB8",
+      "infoBg": "#E8F2FF"
+    },
+    "avatar": {
+      "skin": "#F5D8C4",
+      "skinShadow": "#E8C4A8",
+      "hair": "#2D2D3A",
+      "hairHighlight": "#4A4A5E",
+      "shirt": "#1A1A2E",
+      "shirtAccent": "#8B1538",
+      "eyes": "#2D2D3A",
+      "eyesWhite": "#FFFFFF"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": {
+        "family": "Space Grotesk",
+        "fallback": "system-ui, sans-serif",
+        "weights": [500, 600, 700]
+      },
+      "body": {
+        "family": "DM Sans",
+        "fallback": "system-ui, sans-serif",
+        "weights": [400, 500, 600]
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "fallback": "ui-monospace, SFMono-Regular, monospace",
+        "weights": [400, 500]
+      },
+      "accent": {
+        "family": "Poppins",
+        "fallback": "system-ui, sans-serif",
+        "weights": [600, 700, 800]
+      }
+    },
+    "scale": {
+      "hero": { "size": "clamp(56px, 7vw, 84px)", "lineHeight": 1.1, "weight": 700, "letterSpacing": "-0.02em" },
+      "heading1": { "size": "clamp(40px, 5.5vw, 64px)", "lineHeight": 1.15, "weight": 700, "letterSpacing": "-0.01em" },
+      "heading2": { "size": "clamp(32px, 4.5vw, 48px)", "lineHeight": 1.2, "weight": 600 },
+      "heading3": { "size": "clamp(24px, 3.5vw, 36px)", "lineHeight": 1.25, "weight": 600 },
+      "bodyLarge": { "size": "clamp(20px, 2.8vw, 28px)", "lineHeight": 1.4, "weight": 500 },
+      "body": { "size": "clamp(18px, 2.3vw, 24px)", "lineHeight": 1.5, "weight": 400 },
+      "bodySmall": { "size": "clamp(16px, 2vw, 20px)", "lineHeight": 1.5, "weight": 400 },
+      "caption": { "size": "clamp(14px, 1.6vw, 18px)", "lineHeight": 1.4, "weight": 400 },
+      "technical": { "size": "clamp(13px, 1.4vw, 16px)", "lineHeight": 1.4, "weight": 400 },
+      "subtitle": { "size": "clamp(16px, 2vw, 20px)", "lineHeight": 1.5, "weight": 500 }
+    },
+    "accentStyle": {
+      "highlight": { "color": "#8B1538", "background": "transparent" },
+      "highlightBg": { "color": "#FFFFFF", "background": "#8B1538", "padding": "0.1em 0.3em", "borderRadius": "4px" }
+    }
+  },
+  "spacing": {
+    "base": 8,
+    "scale": [0, 4, 8, 12, 16, 24, 32, 48, 64, 96, 128],
+    "section": "clamp(48px, 6vw, 80px)",
+    "component": "clamp(16px, 2vw, 24px)",
+    "element": "clamp(8px, 1vw, 12px)"
+  },
+  "borderRadius": {
+    "none": 0,
+    "sm": 4,
+    "md": 8,
+    "lg": 12,
+    "xl": 16,
+    "full": 9999,
+    "card": 16,
+    "button": 10,
+    "input": 8
+  },
+  "shadows": {
+    "none": "none",
+    "xs": "0 1px 2px rgba(26, 26, 46, 0.04)",
+    "sm": "0 2px 8px rgba(26, 26, 46, 0.06)",
+    "md": "0 8px 24px rgba(26, 26, 46, 0.08)",
+    "lg": "0 16px 48px rgba(26, 26, 46, 0.10)",
+    "xl": "0 24px 64px rgba(26, 26, 46, 0.12)",
+    "inner": "inset 0 2px 4px rgba(26, 26, 46, 0.04)",
+    "card": "0 4px 20px rgba(139, 21, 56, 0.08)",
+    "elevated": "0 12px 40px rgba(139, 21, 56, 0.12)"
+  },
+  "animation": {
+    "durations": {
+      "instant": 50,
+      "fast": 150,
+      "normal": 300,
+      "slow": 500,
+      "slower": 800,
+      "entrance": 400,
+      "exit": 250,
+      "stagger": 60
+    },
+    "easings": {
+      "linear": "linear",
+      "easeOut": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "easeIn": "cubic-bezier(0.7, 0, 0.84, 0)",
+      "easeInOut": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "easeOutBack": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+      "easeOutExpo": "cubic-bezier(0.19, 1, 0.22, 1)",
+      "spring": "cubic-bezier(0.175, 0.885, 0.32, 1.275)"
+    },
+    "stagger": {
+      "word": 40,
+      "line": 80,
+      "element": 100,
+      "card": 120
+    }
+  },
+  "avatar": {
+    "name": "Arjun",
+    "description": "Friendly tech presenter, mid-20s, approachable expert",
+    "position": {
+      "default": { "x": "10%", "y": "72%" },
+      "compact": { "x": "8%", "y": "78%" },
+      "centered": { "x": "50%", "y": "80%" },
+      "right": { "x": "85%", "y": "72%" }
+    },
+    "scale": {
+      "default": 0.38,
+      "compact": 0.28,
+      "large": 0.5
+    },
+    "layers": [
+      "body",
+      "torso",
+      "head",
+      "hair",
+      "face",
+      "eyes",
+      "eyebrows",
+      "nose",
+      "mouth",
+      "mouthShapes",
+      "accessories"
+    ],
+    "expressions": {
+      "idle": { "eyes": "normal", "mouth": "closed", "brows": "neutral" },
+      "speak": { "eyes": "normal", "mouth": "animated", "brows": "neutral" },
+      "blink": { "eyes": "closed", "mouth": "maintain", "brows": "neutral" },
+      "surprised": { "eyes": "wide", "mouth": "open", "brows": "raised" },
+      "thinking": { "eyes": "focused", "mouth": "slight", "brows": "furrowed" },
+      "explaining": { "eyes": "normal", "mouth": "animated", "brows": "slight_raised" },
+      "pointing": { "eyes": "directional", "mouth": "closed", "brows": "neutral" },
+      "excited": { "eyes": "bright", "mouth": "smile", "brows": "raised" },
+      "confident": { "eyes": "normal", "mouth": "slight_smile", "brows": "neutral" },
+      "curious": { "eyes": "wide", "mouth": "slight_open", "brows": "one_raised" }
+    },
+    "gestures": {
+      "idle": { "arms": "rest", "hands": "rest" },
+      "explain": { "arms": "forward", "hands": "open" },
+      "point": { "arms": "extended", "hands": "point_index" },
+      "emphasize": { "arms": "wide", "hands": "emphasis" },
+      "count": { "arms": "forward", "hands": "count_fingers" },
+      "welcome": { "arms": "wide", "hands": "wave" },
+      "think": { "arms": "chin", "hands": "fist_chin" },
+      "celebrate": { "arms": "up", "hands": "fists" }
+    },
+    "mouthShapes": {
+      "closed": { "width": 0.15, "height": 0.04, "teeth": false },
+      "slight": { "width": 0.18, "height": 0.08, "teeth": false },
+      "open": { "width": 0.22, "height": 0.18, "teeth": false },
+      "wide": { "width": 0.28, "height": 0.25, "teeth": true },
+      "rounded": { "width": 0.16, "height": 0.22, "teeth": false },
+      "smile": { "width": 0.35, "height": 0.12, "teeth": true },
+      "neutral": { "width": 0.2, "height": 0.06, "teeth": false }
+    },
+    "blink": {
+      "interval": { "min": 3000, "max": 6000 },
+      "duration": 150,
+      "doubleBlinkChance": 0.15
+    },
+    "breathing": {
+      "enabled": true,
+      "cycleDuration": 4000,
+      "amplitude": 0.008
+    }
+  },
+  "layout": {
+    "canvas": { "width": 1080, "height": 1920 },
+    "safeArea": {
+      "top": 120,
+      "bottom": 280,
+      "left": 60,
+      "right": 60
+    },
+    "zones": {
+      "avatar": { "x": "10%", "y": "72%", "width": "35%", "height": "35%" },
+      "mainContent": { "x": "50%", "y": "40%", "width": "85%", "height": "55%" },
+      "heading": { "x": "50%", "y": "22%", "width": "85%" },
+      "subtext": { "x": "50%", "y": "35%", "width": "85%" },
+      "demo": { "x": "50%", "y": "55%", "width": "80%", "height": "35%" },
+      "subtitle": { "x": "50%", "y": "88%", "width": "85%" },
+      "cta": { "x": "50%", "y": "82%", "width": "85%" }
+    },
+    "grid": {
+      "columns": 12,
+      "gutters": 24,
+      "margins": 48
+    }
+  },
+  "components": {
+    "card": {
+      "padding": 24,
+      "radius": 16,
+      "shadow": "card",
+      "border": "1px solid #E8E0F0",
+      "hoverShadow": "elevated"
+    },
+    "badge": {
+      "padding": "6px 12px",
+      "radius": 20,
+      "fontSize": "clamp(12px, 1.3vw, 14px)",
+      "weight": 600
+    },
+    "button": {
+      "padding": "14px 28px",
+      "radius": 10,
+      "fontSize": "clamp(16px, 1.8vw, 18px)",
+      "weight": 600
+    },
+    "counter": {
+      "fontSize": "clamp(48px, 6vw, 72px)",
+      "weight": 700,
+      "fontFamily": "Space Grotesk",
+      "color": "#1A1A2E"
+    },
+    "progressBar": {
+      "height": 8,
+      "radius": 4,
+      "bgColor": "#E8E0F0",
+      "fillColor": "#8B1538"
+    },
+    "icon": {
+      "size": 24,
+      "strokeWidth": 2,
+      "color": "#3D3D5C"
+    }
+  },
+  "effects": {
+    "particles": {
+      "enabled": true,
+      "count": 15,
+      "colors": ["#8B1538", "#C44569", "#F5F0FF"],
+      "sizeRange": [2, 8],
+      "opacityRange": [0.3, 0.8]
+    },
+    "glow": {
+      "accent": "0 0 30px rgba(139, 21, 56, 0.3)",
+      "subtle": "0 0 15px rgba(139, 21, 56, 0.15)"
+    },
+    "gradientText": {
+      "primary": "linear-gradient(135deg, #1A1A2E 0%, #8B1538 100%)",
+      "accent": "linear-gradient(135deg, #8B1538 0%, #C44569 100%)"
+    }
+  },
+  "audio": {
+    "voice": {
+      "provider": "kokoro",
+      "voiceId": "hm_omega",
+      "language": "hi",
+      "speed": 1.0,
+      "pitch": 1.0,
+      "sampleRate": 24000
+    },
+    "music": {
+      "volume": 0.12,
+      "fadeIn": 1000,
+      "fadeOut": 2000,
+      "style": "ambient-tech"
+    },
+    "sfx": {
+      "volume": 0.25,
+      "types": ["whoosh", "click", "pop", "notification", "success", "transition"]
+    },
+    "mastering": {
+      "targetLoudness": -16,
+      "truePeak": -1.0,
+      "normalize": true
+    }
+  },
+  "output": {
+    "video": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "codec": "libx264",
+      "preset": "medium",
+      "crf": 20,
+      "pixFmt": "yuv420p",
+      "profile": "high",
+      "level": "4.1"
+    },
+    "audio": {
+      "codec": "aac",
+      "bitrate": "128k",
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    "container": "mp4",
+    "thumbnail": {
+      "width": 1080,
+      "height": 1920,
+      "format": "png"
+    }
+  }
+}
