@@ -57,25 +57,42 @@ def _find_browser() -> str | None:
         "/usr/bin/chromium-browser",
     ]
     home = Path.home()
-    for pw_root in [
+    pw_roots = [
+        Path(os.environ["PLAYWRIGHT_BROWSERS_PATH"]) if os.environ.get("PLAYWRIGHT_BROWSERS_PATH") else None,
+        REPO_ROOT / ".cache" / "ms-playwright",
         home / ".cache" / "ms-playwright",
         Path("/root/.cache/ms-playwright"),
-        Path(os.environ.get("LOCALAPPDATA", "")) / "ms-playwright",
-    ]:
-        if pw_root.is_dir():
-            for d in sorted(pw_root.iterdir(), reverse=True):
-                if d.name.startswith("chromium") or d.name.startswith("chromium_headless_shell"):
-                    for exe in [
-                        d / "chrome-linux" / "chrome",
-                        d / "chrome-linux64" / "chrome",
-                        d / "chrome-headless-shell-linux64" / "chrome-headless-shell",
-                        d / "chrome-win64" / "chrome.exe",
-                    ]:
+        Path(os.environ.get("LOCALAPPDATA", "")) / "ms-playwright" if os.environ.get("LOCALAPPDATA") else None,
+    ]
+    for pw_root in pw_roots:
+        if not pw_root:
+            continue
+        try:
+            if not pw_root.is_dir():
+                continue
+            dirs = sorted(pw_root.iterdir(), reverse=True)
+        except OSError:
+            continue
+        for d in dirs:
+            if d.name.startswith("chromium") or d.name.startswith("chromium_headless_shell"):
+                for exe in [
+                    d / "chrome-linux" / "chrome",
+                    d / "chrome-linux64" / "chrome",
+                    d / "chrome-headless-shell-linux64" / "chrome-headless-shell",
+                    d / "chrome-win64" / "chrome.exe",
+                ]:
+                    try:
                         if exe.is_file():
                             candidates.append(str(exe))
+                    except OSError:
+                        pass
     for c in candidates:
-        if c and Path(c).exists():
-            return str(c)
+        if c:
+            try:
+                if Path(c).exists():
+                    return str(c)
+            except OSError:
+                pass
     return None
 
 
