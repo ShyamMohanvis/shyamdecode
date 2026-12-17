@@ -162,21 +162,21 @@ def cmd_intel(args: argparse.Namespace) -> int:
     return subprocess.run(cmd, check=False).returncode
 
 
-def cmd_research(args: argparse.Namespace) -> int:
-    cmd = [sys.executable, str(REPO_ROOT / "scripts" / "competitor_intel.py"), *args.rest]
+def cmd_research(args: argparse.Namespace, extra: list[str]) -> int:
+    cmd = [sys.executable, str(REPO_ROOT / "scripts" / "competitor_intel.py"), *args.rest, *extra]
     return subprocess.run(cmd, check=False).returncode
 
 
-def cmd_trends(args: argparse.Namespace) -> int:
+def cmd_trends(args: argparse.Namespace, extra: list[str]) -> int:
     studio_src = REPO_ROOT / "ai-reels-studio"
     env = dict(os.environ, PYTHONPATH=str(studio_src))
-    cmd = [sys.executable, "-m", "src.distribution.topic_intelligence", *args.rest]
+    cmd = [sys.executable, "-m", "src.distribution.topic_intelligence", *args.rest, *extra]
     return subprocess.run(cmd, cwd=str(studio_src), env=env, check=False).returncode
 
 
-def cmd_script(args: argparse.Namespace) -> int:
+def cmd_script(args: argparse.Namespace, extra: list[str]) -> int:
     target = "pre_script_brief.py" if args.mode == "brief" else "script_engine.py"
-    cmd = [sys.executable, str(REPO_ROOT / "retention_studio" / target), *args.rest]
+    cmd = [sys.executable, str(REPO_ROOT / "retention_studio" / target), *args.rest, *extra]
     return subprocess.run(cmd, cwd=str(REPO_ROOT), check=False).returncode
 
 
@@ -260,9 +260,9 @@ def cmd_qa(args: argparse.Namespace) -> int:
     return 0 if (r1 == 0 and r2 == 0 and r3 == 0) else 1
 
 
-def cmd_learn(args: argparse.Namespace) -> int:
+def cmd_learn(args: argparse.Namespace, extra: list[str]) -> int:
     studio_dir = REPO_ROOT / "ai-reels-studio"
-    cmd = [sys.executable, "-m", "tools.skill_learning", *args.rest]
+    cmd = [sys.executable, "-m", "tools.skill_learning", *args.rest, *extra]
     return subprocess.run(cmd, cwd=str(studio_dir), check=False).returncode
 
 
@@ -317,18 +317,18 @@ def main() -> int:
     p_lr = sub.add_parser("learn", help="Record or retrieve skill-learning lessons")
     p_lr.add_argument("rest", nargs=argparse.REMAINDER)
 
-    args = ap.parse_args()
+    args, extra = ap.parse_known_args()
+    if args.cmd in {"research", "trends", "script", "learn"}:
+        return {"research": cmd_research, "trends": cmd_trends, "script": cmd_script, "learn": cmd_learn}[args.cmd](args, extra)
+    if extra:
+        ap.error(f"unrecognized arguments: {' '.join(extra)}")
     handlers = {
         "preflight": cmd_preflight,
         "route": cmd_route,
         "intel": cmd_intel,
-        "research": cmd_research,
-        "trends": cmd_trends,
-        "script": cmd_script,
         "storyboard": cmd_storyboard,
         "render": cmd_render,
         "qa": cmd_qa,
-        "learn": cmd_learn,
     }
     return handlers[args.cmd](args)
 
