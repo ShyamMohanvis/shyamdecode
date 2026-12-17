@@ -48,7 +48,7 @@ def parse_frontmatter(text: str) -> dict:
 def compute_folder_hash(folder: Path) -> str:
     h = hashlib.sha256()
     for root, dirs, files in os.walk(folder):
-        dirs[:] = [d for d in sorted(dirs) if d not in {".git", "__pycache__", "node_modules", ".pytest_cache"}]
+        dirs[:] = [d for d in sorted(dirs) if d not in {".git", "__pycache__", "node_modules", ".pytest_cache", "dist"}]
         for fname in sorted(files):
             if fname.endswith(".pyc") or fname == ".DS_Store":
                 continue
