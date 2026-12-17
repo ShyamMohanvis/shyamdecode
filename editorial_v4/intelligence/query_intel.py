@@ -33,6 +33,7 @@ def retrieve_scene_techniques(
     query: str,
     domain: str | None = None,
     code_only: bool = True,
+    status: str | None = None,
     limit: int = 4,
     db_path: Path = DB_PATH,
 ) -> list[dict[str, Any]]:
@@ -52,12 +53,16 @@ def retrieve_scene_techniques(
     if domain:
         clauses.append("(t.primary_domain = ? OR t.secondary_domains_json LIKE ?)")
         params.extend([domain, f'%"{domain}"%'])
+    if status:
+        clauses.append("t.implementation_status = ?")
+        params.append(status)
 
     sql = f"""
     SELECT
         t.id, t.title, t.primary_domain, t.secondary_domains_json, t.tech_tags_json,
         t.principles, t.implementation_recipe, t.attribution_author, t.source_repo,
-        t.source_url, t.license_note, bm25(techniques_fts) AS rank
+        t.source_url, t.license_note, COALESCE(t.implementation_status, 'experimental') AS implementation_status,
+        bm25(techniques_fts) AS rank
     FROM techniques_fts
     JOIN techniques t ON t.id = techniques_fts.id
     WHERE {' AND '.join(clauses)}
@@ -104,6 +109,7 @@ def retrieve_scene_techniques(
             "source_repo": row["source_repo"],
             "source_url": row["source_url"],
             "license_note": row["license_note"],
+            "implementation_status": row["implementation_status"] if "implementation_status" in row.keys() else "experimental",
         })
         if len(out) >= limit:
             break
@@ -115,6 +121,7 @@ def main() -> None:
     parser.add_argument("query", help="Scene topic, description, or keywords")
     parser.add_argument("--domain", default=None, help="Optional filter domain")
     parser.add_argument("--limit", type=int, default=4, help="Techniques to return (3-5 recommended)")
+    parser.add_argument("--status", choices=["implemented", "verified", "experimental", "reference-only"], default=None)
     parser.add_argument("--include-external", action="store_true", help="Include entries needing external assets")
     args = parser.parse_args()
 
@@ -122,6 +129,7 @@ def main() -> None:
         args.query,
         domain=args.domain,
         code_only=not args.include_external,
+        status=args.status,
         limit=args.limit,
     )
     print(json.dumps(res, indent=2, ensure_ascii=False))

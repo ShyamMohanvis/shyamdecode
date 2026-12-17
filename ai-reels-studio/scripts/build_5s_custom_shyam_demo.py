@@ -1,3 +1,7 @@
+import sys as _sys
+from pathlib import Path as _Path
+if str(_Path(__file__).resolve().parents[2]) not in _sys.path:
+    _sys.path.insert(0, str(_Path(__file__).resolve().parents[2]))
 """
 Customized 5-Second Reel Master for @shyam.decode
 Built on the Locked Viral Motion Engine & Anti-Slop Guidelines
@@ -25,17 +29,15 @@ TOTAL_FRAMES = 150  # 5.0 seconds
 
 @lru_cache(maxsize=32)
 def font_sans(size, bold=True):
-    path = "C:/Windows/Fonts/segoeuib.ttf" if bold else "C:/Windows/Fonts/segoeui.ttf"
-    return ImageFont.truetype(path, size)
+    return __import__("shared.fonts", fromlist=["load_font"]).load_font("sans_bold" if bold else "sans", size)
 
 @lru_cache(maxsize=32)
 def font_mono(size, bold=True):
-    path = "C:/Windows/Fonts/consolab.ttf" if bold else "C:/Windows/Fonts/consola.ttf"
-    return ImageFont.truetype(path, size)
+    return __import__("shared.fonts", fromlist=["load_font"]).load_font("mono_bold" if bold else "mono", size)
 
 @lru_cache(maxsize=32)
 def font_serif_italic(size):
-    return ImageFont.truetype("C:/Windows/Fonts/georgiai.ttf", size)
+    return __import__("shared.fonts", fromlist=["load_font"]).load_font("serif_italic", size)
 
 def ease_out_cubic(t):
     t = max(0.0, min(1.0, t))

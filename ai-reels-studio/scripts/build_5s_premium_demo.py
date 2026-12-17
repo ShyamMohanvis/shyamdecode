@@ -1,3 +1,7 @@
+import sys as _sys
+from pathlib import Path as _Path
+if str(_Path(__file__).resolve().parents[2]) not in _sys.path:
+    _sys.path.insert(0, str(_Path(__file__).resolve().parents[2]))
 """
 Premium Redesign of 5-Second Reel Demo.
 Eliminates AI-slop tropes:
@@ -37,13 +41,11 @@ GLOW_CYAN = (0, 180, 220)
 
 @lru_cache(maxsize=32)
 def font_sans(size, bold=True):
-    path = "C:/Windows/Fonts/segoeuib.ttf" if bold else "C:/Windows/Fonts/segoeui.ttf"
-    return ImageFont.truetype(path, size)
+    return __import__("shared.fonts", fromlist=["load_font"]).load_font("sans_bold" if bold else "sans", size)
 
 @lru_cache(maxsize=32)
 def font_mono(size, bold=True):
-    path = "C:/Windows/Fonts/consolab.ttf" if bold else "C:/Windows/Fonts/consola.ttf"
-    return ImageFont.truetype(path, size)
+    return __import__("shared.fonts", fromlist=["load_font"]).load_font("mono_bold" if bold else "mono", size)
 
 # Math & Easing Functions
 def ease_out_cubic(t):

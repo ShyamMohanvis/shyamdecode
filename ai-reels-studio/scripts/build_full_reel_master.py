@@ -1,3 +1,7 @@
+import sys as _sys
+from pathlib import Path as _Path
+if str(_Path(__file__).resolve().parents[2]) not in _sys.path:
+    _sys.path.insert(0, str(_Path(__file__).resolve().parents[2]))
 """
 Full Reel Production Master — Shyam.Decoded Snappy & Pronunciation-Perfect Edition
 Synchronized with approved channel voice: Viraj (eleven_multilingual_v2 @ 1.15x + silence clamp)
@@ -32,17 +36,15 @@ S6_START, S6_END = 707, 851     # 4.80s (cum: 28.37s)
 # Typography Cache
 @lru_cache(maxsize=32)
 def font_sans(size, bold=True):
-    path = "C:/Windows/Fonts/segoeuib.ttf" if bold else "C:/Windows/Fonts/segoeui.ttf"
-    return ImageFont.truetype(path, size)
+    return __import__("shared.fonts", fromlist=["load_font"]).load_font("sans_bold" if bold else "sans", size)
 
 @lru_cache(maxsize=32)
 def font_mono(size, bold=True):
-    path = "C:/Windows/Fonts/consolab.ttf" if bold else "C:/Windows/Fonts/consola.ttf"
-    return ImageFont.truetype(path, size)
+    return __import__("shared.fonts", fromlist=["load_font"]).load_font("mono_bold" if bold else "mono", size)
 
 @lru_cache(maxsize=32)
 def font_serif_italic(size):
-    return ImageFont.truetype("C:/Windows/Fonts/georgiai.ttf", size)
+    return __import__("shared.fonts", fromlist=["load_font"]).load_font("serif_italic", size)
 
 # Easing Formulas
 def ease_out_cubic(t):

@@ -3,7 +3,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 W, H = 720, 1280
-test_path = Path("d:/AI Reel/ai-reels-studio/deliverables/demo-5s-skills/test_frame_render.png")
+test_path = Path(__import__("os").environ.get("SHYAM_DECODE_ROOT", Path(__file__).resolve().parents[2])) / "ai-reels-studio/deliverables/demo-5s-skills/test_frame_render.png"
 test_path.parent.mkdir(parents=True, exist_ok=True)
 
 im = Image.new("RGBA", (W, H), (8, 10, 16, 255))
@@ -17,13 +17,13 @@ for y in range(0, H, 72):
     d.line((0, y, W, y), fill=grid_color, width=1)
 
 # Fonts
-f_sans_b = ImageFont.truetype("C:/Windows/Fonts/segoeuib.ttf", 34)
-f_sans_r = ImageFont.truetype("C:/Windows/Fonts/segoeui.ttf", 34)
-f_card_title = ImageFont.truetype("C:/Windows/Fonts/segoeuib.ttf", 22)
-f_badge = ImageFont.truetype("C:/Windows/Fonts/segoeuib.ttf", 13)
-f_label = ImageFont.truetype("C:/Windows/Fonts/consola.ttf", 13)
-f_stat_num = ImageFont.truetype("C:/Windows/Fonts/segoeuib.ttf", 26)
-f_stat_lbl = ImageFont.truetype("C:/Windows/Fonts/segoeui.ttf", 13)
+f_sans_b = __import__("shared.fonts", fromlist=["load_font"]).load_font("sans_bold", 34)
+f_sans_r = __import__("shared.fonts", fromlist=["load_font"]).load_font("sans", 34)
+f_card_title = __import__("shared.fonts", fromlist=["load_font"]).load_font("sans_bold", 22)
+f_badge = __import__("shared.fonts", fromlist=["load_font"]).load_font("sans_bold", 13)
+f_label = __import__("shared.fonts", fromlist=["load_font"]).load_font("mono", 13)
+f_stat_num = __import__("shared.fonts", fromlist=["load_font"]).load_font("sans_bold", 26)
+f_stat_lbl = __import__("shared.fonts", fromlist=["load_font"]).load_font("sans", 13)
 
 # 2. Top caption: "find out why your reel [flopped]"
 cap_text_pre = "find out why your reel "
